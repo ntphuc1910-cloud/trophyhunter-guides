@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "clair_obscur",
+    "title": "Clair Obscur: Expedition 33",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-04-24",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/clair-obscur-expedition-33-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Clair Obscur",
+      "Expedition 33"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 60,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ, 50–70 giờ, một lần chơi, độ khó không ảnh hưởng trophy. Có 5 trophy bỏ lỡ, phần lớn nằm ở Prologue.",
+    "warnings_vi": [
+      "Game chỉ autosave (21 ô). Về màn hình chính sẽ buộc autosave.",
+      "Ở Prologue: lấy Old Key ở lễ hội và đánh con Mime (trophy và đĩa nhạc chỉ có ở đó)."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 5,
+      "bronze": 48,
+      "total": 56
+    },
+    "hidden_count": 18,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Prologue",
+      "note_vi": "Lấy Old Key, hạ Mime ở Prologue, nhặt đĩa nhạc và nhật ký theo hướng dẫn.",
+      "trophies": [
+        "lumiere",
+        "follow_the_trail",
+        "connoisseur",
+        "time_to_spill_some_ink",
+        "a_peculiar_encounter"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Act 1–2",
+      "note_vi": "Đi cốt truyện, nhặt đĩa nhạc ở trại Act 2; để dành một boss Chromatic để lấy Professional.",
+      "trophies": [
+        "spring_meadows",
+        "flying_waters",
+        "ancient_sanctuary",
+        "gestral_village",
+        "esquie_s_nest",
+        "stone_wave_cliffs",
+        "forgotten_battlefield",
+        "monoco_s_station",
+        "old_lumiere",
+        "first_axon",
+        "second_axon",
+        "monolith",
+        "paintress",
+        "back_to_lumiere",
+        "weapon_upgrade",
+        "lumina",
+        "expeditioner",
+        "overcharge",
+        "perfect_flow",
+        "synergy",
+        "maximisation",
+        "perfection",
+        "wheel_control",
+        "expedition_33",
+        "chroma_proficiency",
+        "paint_cage",
+        "professional",
+        "curious",
+        "legend"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Act 3 & hậu game",
+      "note_vi": "Chọn \"(Truth)\" với Maelle, làm khu phụ, boss tùy chọn, Endless Tower, Simon.",
+      "trophies": [
+        "the_greatest_expedition_in_history",
+        "the_end",
+        "plane_train_and_submarine",
+        "aiding_the_enemy",
+        "peace_at_last",
+        "gestral_games",
+        "clea",
+        "endless",
+        "lost_gestrals",
+        "a_on",
+        "sprong",
+        "noir_et_blanc",
+        "sciel",
+        "monoco",
+        "maelle",
+        "lune",
+        "esquie",
+        "weapon_mastery",
+        "trailbreaker",
+        "survivor",
+        "carreau_parfait",
+        "feet_collection"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_greatest_expedition_in_history",
+      "name": "The Greatest Expedition in History",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "lumiere",
+      "name": "Lumière",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Prologue.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "spring_meadows",
+      "name": "Spring Meadows",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Spring Meadows.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "flying_waters",
+      "name": "Flying Waters",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Flying Waters.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "ancient_sanctuary",
+      "name": "Ancient Sanctuary",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Ancient Sanctuary.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "gestral_village",
+      "name": "Gestral Village",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Gestral Village.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "esquie_s_nest",
+      "name": "Esquie's Nest",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Esquie's Nest.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "stone_wave_cliffs",
+      "name": "Stone Wave Cliffs",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Stone Wave Cliffs.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "forgotten_battlefield",
+      "name": "Forgotten Battlefield",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Forgotten Battlefield.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "monoco_s_station",
+      "name": "Monoco's Station",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Monoco's Station.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "old_lumiere",
+      "name": "Old Lumière",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Old Lumière.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "first_axon",
+      "name": "First Axon",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Axon thứ nhất.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "second_axon",
+      "name": "Second Axon",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Axon thứ hai.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "monolith",
+      "name": "Monolith",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Monolith.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "paintress",
+      "name": "Paintress",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Paintress.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "back_to_lumiere",
+      "name": "Back to Lumière",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trở lại Lumière ở Act 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "the_end",
+      "name": "The End",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ trùm cuối ở Old Lumière.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "plane_train_and_submarine",
+      "name": "Plane, Train, and Submarine",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở mọi khả năng của Esquie.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Khả năng cuối cần thân thiết với Esquie cấp 6."
+    },
+    {
+      "id": "follow_the_trail",
+      "name": "Follow The Trail",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ 49 nhật ký.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 49,
+      "missable": {
+        "deadline_vi": "Cần Old Key lấy ở Prologue.",
+        "how_to_avoid_vi": "Lấy Old Key ở lễ hội đầu game."
+      }
+    },
+    {
+      "id": "aiding_the_enemy",
+      "name": "Aiding the Enemy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi nhiệm vụ Nevron.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Nói hết thoại với từng Nevron."
+    },
+    {
+      "id": "peace_at_last",
+      "name": "Peace At Last",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ Simon.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss tùy chọn cuối game."
+    },
+    {
+      "id": "gestral_games",
+      "name": "Gestral Games",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng cả 5 trò chơi Gestral.",
+      "tags": [],
+      "step": 3,
+      "counter": 5,
+      "tip_vi": "Raft Volley chơi mức thường là đủ."
+    },
+    {
+      "id": "clea",
+      "name": "Clea",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Clea.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss tùy chọn ở Flying Manor (Act 3)."
+    },
+    {
+      "id": "endless",
+      "name": "\"Endless\"",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thắng cả 33 trận ở Endless Tower.",
+      "tags": [],
+      "step": 3,
+      "counter": 33
+    },
+    {
+      "id": "lost_gestrals",
+      "name": "Lost Gestrals",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm đủ 9 Gestral thất lạc.",
+      "tags": [],
+      "step": 3,
+      "counter": 9
+    },
+    {
+      "id": "a_on",
+      "name": "À On",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Serpenphare.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss thế giới tùy chọn."
+    },
+    {
+      "id": "sprong",
+      "name": "Sprong",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Sprong.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss thế giới tùy chọn."
+    },
+    {
+      "id": "noir_et_blanc",
+      "name": "Noir et Blanc",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải xong Painting Workshop.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "sciel",
+      "name": "Sciel",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thân thiết với Sciel cấp 7.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "monoco",
+      "name": "Monoco",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thân thiết với Monoco cấp 7.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "maelle",
+      "name": "Maelle",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thân thiết với Maelle cấp 7.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Lựa chọn thoại ở Act 3.",
+        "how_to_avoid_vi": "Chọn \"(Truth)\"."
+      }
+    },
+    {
+      "id": "lune",
+      "name": "Lune",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thân thiết với Lune cấp 7.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "esquie",
+      "name": "Esquie",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thân thiết với Esquie cấp 7.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "weapon_upgrade",
+      "name": "Weapon Upgrade",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp vũ khí một lần.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Gặp Curator ở trại."
+    },
+    {
+      "id": "weapon_mastery",
+      "name": "Weapon Mastery",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một vũ khí.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần Perfect Chroma Catalyst."
+    },
+    {
+      "id": "lumina",
+      "name": "Lumina",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng một điểm Lumina.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dùng vật phẩm Colour of Lumina."
+    },
+    {
+      "id": "expeditioner",
+      "name": "Expeditioner",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 33.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "trailbreaker",
+      "name": "Trailbreaker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 66.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "survivor",
+      "name": "Survivor",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 99.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cày ở Gestral Merchant."
+    },
+    {
+      "id": "overcharge",
+      "name": "Overcharge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá giáp địch bằng Overcharge nạp đầy.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dễ nhất với Mime ở Prologue."
+    },
+    {
+      "id": "perfect_flow",
+      "name": "Perfect Flow",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lune dùng Stain 4 lượt liên tiếp.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "synergy",
+      "name": "Synergy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Maelle dùng Percée lên địch bị Mark ở thế Virtuose.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "maximisation",
+      "name": "Maximisation",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sciel dùng 20 Foretell một lần ở thế Twilight.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "perfection",
+      "name": "Perfection",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Verso đạt hạng S.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dùng Perfect Break dễ nhất."
+    },
+    {
+      "id": "wheel_control",
+      "name": "Wheel Control",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Monoco dùng kỹ năng nâng cấp 4 lượt liên tiếp.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "carreau_parfait",
+      "name": "Carreau Parfait",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Chromatic Pétank.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss thế giới tùy chọn."
+    },
+    {
+      "id": "feet_collection",
+      "name": "Feet Collection",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có mọi kỹ năng của Monoco.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "expedition_33",
+      "name": "Expedition 33",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Mở mọi nhân vật chơi được.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "chroma_proficiency",
+      "name": "Chroma Proficiency",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Gradient Attack cấp 3.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "connoisseur",
+      "name": "Connoisseur",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm đủ 33 đĩa nhạc.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 33,
+      "missable": {
+        "deadline_vi": "Đĩa của Mime ở Prologue và đĩa ở trại Act 2.",
+        "how_to_avoid_vi": "Theo danh sách đĩa nhạc từ đầu game."
+      }
+    },
+    {
+      "id": "paint_cage",
+      "name": "Paint Cage",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá một Paint Cage.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cái đầu tiên ở Flying Waters."
+    },
+    {
+      "id": "time_to_spill_some_ink",
+      "name": "Time to Spill Some Ink",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá giáp (break) một địch.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một boss mà không mất máu.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Nên để dành một boss Chromatic dễ.",
+        "how_to_avoid_vi": "Thử với boss Chromatic tùy chọn."
+      }
+    },
+    {
+      "id": "curious",
+      "name": "Curious",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xem một cảnh tùy chọn ở trại.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chọn \"Check up on the others\" bên đống lửa."
+    },
+    {
+      "id": "legend",
+      "name": "Legend",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Mở khóa Esquie.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "a_peculiar_encounter",
+      "name": "A Peculiar Encounter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ con Mime ở Prologue.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Mime chỉ có ở Prologue.",
+        "how_to_avoid_vi": "Tìm và hạ nó trước khi rời Lumière."
+      }
+    }
+  ]
+}

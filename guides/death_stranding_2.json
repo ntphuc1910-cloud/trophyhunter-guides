@@ -1,0 +1,720 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "death_stranding_2",
+    "title": "Death Stranding 2: On the Beach",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-06-26",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/death-stranding-2-on-the-beach-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Death Stranding 2",
+      "DS2"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 85,
+    "min_playthroughs": 1,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ nhưng dài (70–100 giờ), không có trophy bỏ lỡ, không cần NG+. 2–3 trophy cần kết nối mạng (không cần PS Plus).",
+    "warnings_vi": [
+      "Seasoned Porter (30 hạng S) cần độ khó Casual trở lên."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 6,
+      "bronze": 46,
+      "total": 55
+    },
+    "hidden_count": 17,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Đi hết 16 episode, kết nối các cơ sở phụ trên đường.",
+      "trophies": [
+        "lou_can_you_hear_me_can_you_see_me",
+        "time_to_start_a_new_journey",
+        "help_us_bring_australia_into_the_network",
+        "we_ll_show_the_world_the_hope_in_your_rain",
+        "did_he_say_nirvana",
+        "to_our_little_family",
+        "sam_the_man_in_the_dark_about_everything",
+        "his_name_is_neil_neil_vana",
+        "i_don_t_break_that_easily",
+        "you_will_never_ever_be_alone",
+        "keep_lou_safe",
+        "to_help_you_find_the_strength_to_carry_on",
+        "to_forsake_our_flesh_and_our_freedom",
+        "we_have_to_get_tomorrow_back",
+        "i_ll_always_be_with_you",
+        "death_can_t_tear_us_apart",
+        "standard_porter",
+        "helping_people_to_connect",
+        "promising_signs",
+        "my_first_structure",
+        "starting_point",
+        "self_improvement",
+        "it_s_like_that",
+        "my_first_training_session",
+        "a_first_glimpse_of_the_sss",
+        "making_it_your_own"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Kết nối",
+      "note_vi": "Sau cốt truyện: kết nối đủ 42 cơ sở và nâng tất cả lên cấp 5.",
+      "trophies": [
+        "keep_on_connecting",
+        "connecting_hearts_and_minds",
+        "emergency_worker",
+        "porters_make_the_world_go_round",
+        "a_private_show",
+        "showdown_at_the_tar_lake",
+        "savior_of_terminal_fort_knot",
+        "the_scars_left_by_the_giants",
+        "bt_s_best_friend",
+        "conqueror_of_the_golden_cc"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Công trình, suối nước nóng, đường/monorail, 30 hạng S và các trophy lẻ.",
+      "trophies": [
+        "homo_liberans_the_savior_of_humanity",
+        "seasoned_porter",
+        "master_builder",
+        "a_life_well_liked",
+        "a_porter_at_peak_popularity",
+        "creature_comforter",
+        "rare_specimen_rescuer",
+        "road_restorer",
+        "dig_dig_dig",
+        "rail_restorer",
+        "spring_into_life",
+        "written_in_the_stars",
+        "so_you_re_the_pizza_chef",
+        "the_headless_riders_unmasked",
+        "the_real_story_of_the_ghost_hunter",
+        "a_premier_porter",
+        "compulsive_cargo_carrier",
+        "heavy_lifter",
+        "long_distance_lugger"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "homo_liberans_the_savior_of_humanity",
+      "name": "Homo Liberans: The Savior of Humanity",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "lou_can_you_hear_me_can_you_see_me",
+      "name": "Lou? Can you hear me? Can you see me?",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "time_to_start_a_new_journey",
+      "name": "Time to Start a New Journey",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "help_us_bring_australia_into_the_network",
+      "name": "Help us Bring Australia into the Network",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "we_ll_show_the_world_the_hope_in_your_rain",
+      "name": "We'll Show the World the Hope in Your Rain",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 4.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "did_he_say_nirvana",
+      "name": "Did He Say Nirvana?",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 5.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "to_our_little_family",
+      "name": "To Our Little Family",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 6.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "sam_the_man_in_the_dark_about_everything",
+      "name": "Sam the Man—In the Dark About Everything",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 7.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "his_name_is_neil_neil_vana",
+      "name": "His Name is Neil. Neil Vana",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 8.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_don_t_break_that_easily",
+      "name": "I Don't Break That Easily",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 9.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "you_will_never_ever_be_alone",
+      "name": "You Will Never, Ever Be Alone",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 10.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "keep_lou_safe",
+      "name": "Keep Lou Safe…",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 11.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "to_help_you_find_the_strength_to_carry_on",
+      "name": "To Help You Find the Strength to Carry On",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 12.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "to_forsake_our_flesh_and_our_freedom",
+      "name": "To Forsake Our Flesh and Our Freedom",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 13.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "we_have_to_get_tomorrow_back",
+      "name": "We Have to Get Tomorrow Back",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 14.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_ll_always_be_with_you",
+      "name": "I'll Always Be With You",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 15.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "death_can_t_tear_us_apart",
+      "name": "Death Can't Tear Us Apart",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 16.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "standard_porter",
+      "name": "Standard Porter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một đơn hàng thường.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "seasoned_porter",
+      "name": "Seasoned Porter",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "30 hạng S ở đơn hàng thường (10 mỗi loại: giao hàng, thu hồi, tiêu diệt/phá hủy).",
+      "tags": [
+        "grind"
+      ],
+      "step": 3,
+      "counter": 30,
+      "tip_vi": "Độ khó Casual trở lên. Trophy khó nhất."
+    },
+    {
+      "id": "helping_people_to_connect",
+      "name": "Helping People to Connect",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một yêu cầu hỗ trợ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "promising_signs",
+      "name": "Promising Signs",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đặt một biển yêu cầu hỗ trợ online.",
+      "tags": [
+        "online"
+      ],
+      "step": 1
+    },
+    {
+      "id": "my_first_structure",
+      "name": "My First Structure",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xây một công trình bất kỳ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "master_builder",
+      "name": "Master Builder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xây đủ 18 loại công trình.",
+      "tags": [],
+      "step": 3,
+      "counter": 18,
+      "tip_vi": "Cầu và Safe House phải hoàn thành bằng vật liệu của chính mình."
+    },
+    {
+      "id": "starting_point",
+      "name": "Starting Point",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Kết nối một cơ sở bằng Q-pid.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "keep_on_connecting",
+      "name": "Keep on Connecting",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Kết nối đủ 42 cơ sở bằng Q-pid.",
+      "tags": [],
+      "step": 2,
+      "counter": 42
+    },
+    {
+      "id": "connecting_hearts_and_minds",
+      "name": "Connecting Hearts and Minds",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 5 với cả 42 cơ sở.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 42
+    },
+    {
+      "id": "self_improvement",
+      "name": "Self-Improvement",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kích hoạt một nâng cấp APAS.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "it_s_like_that",
+      "name": "It's Like That",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gửi một lượt like.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_life_well_liked",
+      "name": "A Life Well Liked",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận 2.400 like từ đơn hàng.",
+      "tags": [],
+      "step": 3,
+      "counter": 2400
+    },
+    {
+      "id": "a_porter_at_peak_popularity",
+      "name": "A Porter at Peak Popularity",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận 50.000 like từ đơn hàng.",
+      "tags": [],
+      "step": 3,
+      "counter": 50000
+    },
+    {
+      "id": "my_first_training_session",
+      "name": "My First Training Session",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một bài huấn luyện VR.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_first_glimpse_of_the_sss",
+      "name": "A First Glimpse of the SSS",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở SSS và đọc một bài đăng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "making_it_your_own",
+      "name": "Making It Your Own",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đặt ảnh Photo Mode làm tranh tường phòng riêng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "creature_comforter",
+      "name": "Creature Comforter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đưa một con thú hoang tới Animal Shelter.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "rare_specimen_rescuer",
+      "name": "Rare Specimen Rescuer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đưa một con thú bạch tạng tới Animal Shelter.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "road_restorer",
+      "name": "Road Restorer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khôi phục một đoạn đường.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "dig_dig_dig",
+      "name": "Dig, Dig, Dig!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khôi phục 3 mỏ.",
+      "tags": [],
+      "step": 3,
+      "counter": 3
+    },
+    {
+      "id": "rail_restorer",
+      "name": "Rail Restorer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khôi phục hoàn toàn một tuyến monorail.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "emergency_worker",
+      "name": "Emergency Worker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một yêu cầu hỗ trợ khẩn cấp.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "spring_into_life",
+      "name": "Spring into Life",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đào một suối nước nóng.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "written_in_the_stars",
+      "name": "Written in the Stars",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ngắm sao từ suối nước nóng.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "porters_make_the_world_go_round",
+      "name": "Porters Make the World Go Round",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trao đổi với một porter NPC.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_private_show",
+      "name": "A Private Show!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xem Dollman biểu diễn trong phòng riêng.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "so_you_re_the_pizza_chef",
+      "name": "So YOU'RE the Pizza Chef!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khám phá sự thật về Pizza Chef.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "showdown_at_the_tar_lake",
+      "name": "Showdown at the Tar Lake",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Lord of the Tar Lake.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_headless_riders_unmasked",
+      "name": "The Headless Riders Unmasked",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải bí ẩn những kỵ sĩ không đầu.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "savior_of_terminal_fort_knot",
+      "name": "Savior of Terminal Fort Knot",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Ngăn vụ voidout ở Terminal Fort Knot.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_scars_left_by_the_giants",
+      "name": "The Scars Left by the Giants",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tới miệng hố F3.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_real_story_of_the_ghost_hunter",
+      "name": "The Real Story of the Ghost Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao hàng cho Ghost Hunter khi bật Q-pid của Drawbridge.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "bt_s_best_friend",
+      "name": "BT's Best Friend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt một BT lớn bằng EX Capture Grenade.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "conqueror_of_the_golden_cc",
+      "name": "Conqueror of the Golden CC",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một chiral creature vàng.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_premier_porter",
+      "name": "A Premier Porter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt cấp porter 40 ở mọi mục đánh giá.",
+      "tags": [
+        "online",
+        "grind"
+      ],
+      "step": 3,
+      "counter": 40
+    },
+    {
+      "id": "compulsive_cargo_carrier",
+      "name": "Compulsive Cargo Carrier",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao tổng 500 kiện hàng.",
+      "tags": [],
+      "step": 3,
+      "counter": 500
+    },
+    {
+      "id": "heavy_lifter",
+      "name": "Heavy Lifter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao tổng 2 tấn hàng.",
+      "tags": [],
+      "step": 3,
+      "counter": 2000
+    },
+    {
+      "id": "long_distance_lugger",
+      "name": "Long-Distance Lugger",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đi tổng 80 km.",
+      "tags": [],
+      "step": 3,
+      "counter": 80
+    }
+  ]
+}

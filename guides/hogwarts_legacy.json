@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "hogwarts_legacy",
+    "title": "Hogwarts Legacy",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2023-02-10",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/hogwarts-legacy-trophy-guide-roadmap/",
+      "https://www.gamerguides.com/hogwarts-legacy/guide/trophy-guide/trophy-list"
+    ],
+    "aliases": [
+      "Hogwarts Legacy Deluxe Edition"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 70,
+    "min_playthroughs": 4,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ, 60–80 giờ. Một lần chơi 100% cộng 3 lần chơi ngắn (khoảng 2 giờ mỗi lần) để lấy trophy Map Chamber của 3 nhà còn lại.",
+    "warnings_vi": [
+      "4 trophy Map Chamber (mỗi nhà một cái) chỉ lấy được bằng cách chơi lại và chọn nhà khác ở lễ phân loại.",
+      "Collector's Edition và The Good Samaritan có báo lỗi hiếm gặp; nên giữ nhiều save."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 15,
+      "bronze": 28,
+      "total": 46
+    },
+    "hidden_count": 13,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo, dùng Ancient Magic lên mọi loại địch mới gặp.",
+      "trophies": [
+        "the_sort_who_makes_an_entrance",
+        "first_class_student",
+        "troll_with_the_punches",
+        "that_s_a_keeper",
+        "grappling_with_a_graphorn",
+        "the_one_who_mastered_memories",
+        "the_hallowed_hero",
+        "the_hero_of_hogwarts",
+        "the_defender_of_dragons",
+        "a_keen_sense_of_spell",
+        "loom_for_improvement",
+        "a_talent_for_spending",
+        "coasting_along"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "100%",
+      "note_vi": "Mở đủ phép, Alohomora cấp 3 (tượng Demiguise), mọi nhiệm vụ phụ, bộ sưu tập, thử thách.",
+      "trophies": [
+        "rising_from_the_ashes",
+        "the_seeker_of_knowledge",
+        "the_avenging_gazelle",
+        "beast_friends",
+        "a_sallow_grave",
+        "flight_the_good_flight",
+        "the_good_samaritan",
+        "challenge_accepted",
+        "collector_s_edition",
+        "the_root_of_the_problem",
+        "the_nature_of_the_beast",
+        "going_through_the_potions",
+        "put_down_roots",
+        "third_time_s_a_charm",
+        "savvy_spender",
+        "room_with_a_view",
+        "spilled_milk",
+        "floo_around_the_world",
+        "followed_the_butterflies",
+        "rise_to_the_challenges",
+        "merlin_s_beard",
+        "the_intrepid_explorer",
+        "demiguise_dread",
+        "the_ends_petrify_the_means",
+        "raising_expectations",
+        "finishing_touches",
+        "the_spell_master",
+        "a_forte_for_achievement"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Map Chamber ×3",
+      "note_vi": "Chơi lại phần mở đầu với 3 nhà còn lại tới Map Chamber (dùng save cloud ở lễ phân loại).",
+      "trophies": [
+        "trophy_triumph",
+        "the_toast_of_the_town",
+        "the_auror_s_apprentice",
+        "the_gryffindor_in_the_graveyard",
+        "the_wise_owl"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "trophy_triumph",
+      "name": "Trophy Triumph",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_sort_who_makes_an_entrance",
+      "name": "The Sort Who Makes an Entrance",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Xong phần mở đầu và lễ phân loại nhà.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_toast_of_the_town",
+      "name": "The Toast of the Town",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Map Chamber khi ở nhà Slytherin.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Theo nhà đã chọn.",
+        "how_to_avoid_vi": "Chơi lại và chọn Slytherin."
+      }
+    },
+    {
+      "id": "the_auror_s_apprentice",
+      "name": "The Auror's Apprentice",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Map Chamber khi ở nhà Hufflepuff.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Theo nhà đã chọn.",
+        "how_to_avoid_vi": "Chơi lại và chọn Hufflepuff."
+      }
+    },
+    {
+      "id": "the_gryffindor_in_the_graveyard",
+      "name": "The Gryffindor in the Graveyard",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Map Chamber khi ở nhà Gryffindor.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Theo nhà đã chọn.",
+        "how_to_avoid_vi": "Chơi lại và chọn Gryffindor."
+      }
+    },
+    {
+      "id": "the_wise_owl",
+      "name": "The Wise Owl",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Map Chamber khi ở nhà Ravenclaw.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Theo nhà đã chọn.",
+        "how_to_avoid_vi": "Chơi lại và chọn Ravenclaw."
+      }
+    },
+    {
+      "id": "first_class_student",
+      "name": "First Class Student",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dự tiết học đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "troll_with_the_punches",
+      "name": "Troll with the Punches",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Sống sót sau vụ troll tấn công Hogsmeade.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "that_s_a_keeper",
+      "name": "That's a Keeper",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Gặp Charles Rookwood trong Map Chamber.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "rising_from_the_ashes",
+      "name": "Rising From the Ashes",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải cứu phượng hoàng.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chuỗi 3 nhiệm vụ phụ của Deek."
+    },
+    {
+      "id": "grappling_with_a_graphorn",
+      "name": "Grappling with a Graphorn",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thuần phục Lord of the Shore.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_one_who_mastered_memories",
+      "name": "The One Who Mastered Memories",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Xem mọi ký ức Pensieve.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_hallowed_hero",
+      "name": "The Hallowed Hero",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cầm một Bảo bối Tử thần.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_hero_of_hogwarts",
+      "name": "The Hero of Hogwarts",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Ranrok.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_seeker_of_knowledge",
+      "name": "The Seeker of Knowledge",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Giành Cúp Nhà.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Sau cốt truyện, cần cấp 34. Thiếu cấp thì cày Battle Arena."
+    },
+    {
+      "id": "the_avenging_gazelle",
+      "name": "The Avenging Gazelle",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi thân thiết với Natty (7 nhiệm vụ).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_defender_of_dragons",
+      "name": "The Defender of Dragons",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cứu một con rồng.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "beast_friends",
+      "name": "Beast Friends",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi thân thiết với Poppy (8 nhiệm vụ).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_sallow_grave",
+      "name": "A Sallow Grave",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi thân thiết với Sebastian (9 nhiệm vụ).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "flight_the_good_flight",
+      "name": "Flight the Good Flight",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thắng cả 3 cuộc đua chổi với thời gian của Imelda.",
+      "tags": [],
+      "step": 2,
+      "counter": 3,
+      "tip_vi": "Mua chổi giá 600."
+    },
+    {
+      "id": "the_good_samaritan",
+      "name": "The Good Samaritan",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi nhiệm vụ phụ.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 2,
+      "glitch_vi": "Hiếm khi nhiệm vụ phụ bị lỗi; giữ nhiều save."
+    },
+    {
+      "id": "challenge_accepted",
+      "name": "Challenge Accepted",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi bậc của một thử thách.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "collector_s_edition",
+      "name": "Collector's Edition",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi bộ sưu tập.",
+      "tags": [
+        "glitch",
+        "grind"
+      ],
+      "step": 2,
+      "glitch_vi": "Có báo lỗi bộ đếm; giữ nhiều save."
+    },
+    {
+      "id": "a_keen_sense_of_spell",
+      "name": "A Keen Sense of Spell",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Ancient Magic lần đầu.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "loom_for_improvement",
+      "name": "Loom for Improvement",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp một món trang bị.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_root_of_the_problem",
+      "name": "The Root of the Problem",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm choáng 10 loại địch khác nhau bằng Mandrake.",
+      "tags": [],
+      "step": 2,
+      "counter": 10,
+      "tip_vi": "Trồng Mandrake ở bàn trồng cây."
+    },
+    {
+      "id": "the_nature_of_the_beast",
+      "name": "The Nature of the Beast",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhân giống mọi loại thú.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "going_through_the_potions",
+      "name": "Going Through the Potions",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Pha mọi loại thuốc.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "put_down_roots",
+      "name": "Put Down Roots",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trồng mọi loại cây.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "third_time_s_a_charm",
+      "name": "Third Time's a Charm",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng một món trang bị 3 lần ở Enchanted Loom.",
+      "tags": [],
+      "step": 2,
+      "counter": 3,
+      "tip_vi": "Cần nguyên liệu từ thú huyền thoại."
+    },
+    {
+      "id": "a_talent_for_spending",
+      "name": "A Talent for Spending",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tiêu 5 điểm tài năng.",
+      "tags": [],
+      "step": 1,
+      "counter": 5
+    },
+    {
+      "id": "savvy_spender",
+      "name": "Savvy Spender",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tiêu hết điểm tài năng.",
+      "tags": [],
+      "step": 2,
+      "counter": 36,
+      "tip_vi": "Cần cấp 40."
+    },
+    {
+      "id": "room_with_a_view",
+      "name": "Room with a View",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lên phòng làm việc tầng trên của Hiệu trưởng.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần Alohomora cấp 3."
+    },
+    {
+      "id": "spilled_milk",
+      "name": "Spilled Milk",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Flipendo hất bò 10 lần.",
+      "tags": [],
+      "step": 2,
+      "counter": 10,
+      "tip_vi": "Mở Flipendo qua bài tập 2 của Giáo sư Garlick."
+    },
+    {
+      "id": "floo_around_the_world",
+      "name": "Floo Around the World",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở mọi Floo Flame.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 2,
+      "glitch_vi": "Có báo lỗi hiếm gặp."
+    },
+    {
+      "id": "followed_the_butterflies",
+      "name": "Followed the Butterflies",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Theo đàn bướm tới rương báu.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dùng Revelio để thấy rương."
+    },
+    {
+      "id": "rise_to_the_challenges",
+      "name": "Rise to the Challenges",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ địch ở mọi Battle Arena.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "merlin_s_beard",
+      "name": "Merlin's Beard!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Merlin Trial.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 95
+    },
+    {
+      "id": "the_intrepid_explorer",
+      "name": "The Intrepid Explorer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khám phá mọi hầm cairn.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "coasting_along",
+      "name": "Coasting Along",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Poidsear Coast.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "demiguise_dread",
+      "name": "Demiguise Dread",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi tượng Demiguise.",
+      "tags": [],
+      "step": 2,
+      "counter": 33
+    },
+    {
+      "id": "the_ends_petrify_the_means",
+      "name": "The Ends Petrify the Means",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch bằng Petrificus Totalus khi đang tàng hình.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "raising_expectations",
+      "name": "Raising Expectations",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt combo 100.",
+      "tags": [],
+      "step": 2,
+      "counter": 100,
+      "tip_vi": "Dễ ở Battle Arena."
+    },
+    {
+      "id": "finishing_touches",
+      "name": "Finishing Touches",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dùng Ancient Magic lên mọi loại địch.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "34 trong 69 loại là đủ tính."
+    },
+    {
+      "id": "the_spell_master",
+      "name": "The Spell Master",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Học mọi phép.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Không cần Lời nguyền Không thể tha thứ."
+    },
+    {
+      "id": "a_forte_for_achievement",
+      "name": "A Forte for Achievement",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 40.",
+      "tags": [],
+      "step": 2
+    }
+  ]
+}

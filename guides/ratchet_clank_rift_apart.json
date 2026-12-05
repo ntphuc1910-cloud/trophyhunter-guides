@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "ratchet_clank_rift_apart",
+    "title": "Ratchet & Clank: Rift Apart",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2021-06-11",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/ratchet-clank-rift-apart-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Ratchet and Clank Rift Apart",
+      "Rift Apart"
+    ]
+  },
+  "platinum": {
+    "difficulty": 2,
+    "hours_estimate": 10,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Rất dễ, khoảng 10 giờ. Một lần chơi + Challenge Mode (NG+) để mua 2 vũ khí cuối. Chỉ 1 trophy có thể bỏ lỡ.",
+    "warnings_vi": [
+      "Extinction Event: hạ 5 Grunthor ở lần đầu ghé Sargasso (chúng hồi sinh trong đầm lầy)."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 3,
+      "silver": 7,
+      "bronze": 36,
+      "total": 47
+    },
+    "hidden_count": 12,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo ở độ khó bất kỳ, lấy Extinction Event.",
+      "trophies": [
+        "rift_apart_get_separated_in_nefarious_city",
+        "hide_n_seekerpede",
+        "victory",
+        "hey_lombax_dj",
+        "this_crystal_is_my_things",
+        "don_t_you_walk_away_from_me",
+        "it_s_loose",
+        "emotional_support_robot",
+        "rated_aaarrr",
+        "return_to_sender",
+        "no_bones_about_it",
+        "i_m_the_warden_now",
+        "2_fuzz_2_nefarious",
+        "quantum_mechanic",
+        "full_rack",
+        "extinction_event",
+        "must_go_faster"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Sau credits chọn \"Resume\" để nhặt sưu tầm và làm trophy lẻ.",
+      "trophies": [
+        "can_t_stop_me",
+        "more_than_lint",
+        "sartorial_steel",
+        "does_this_make_my_tail_look_big",
+        "shiny",
+        "nooks_and_crannies",
+        "they_blow_up_so_fast",
+        "there_s_even_a_cupholder",
+        "glitch_uh_finds_a_way",
+        "shifty_character",
+        "boing",
+        "max_relax",
+        "lombax_and_chill",
+        "alert_the_sponsors",
+        "icebreaker",
+        "no_need_for_multiball",
+        "return_policy",
+        "hole_puncher",
+        "life_of_the_party",
+        "extreme_gardening",
+        "it_s_so_fluffy",
+        "unbearably_awesome",
+        "just_stay_down",
+        "planning_some_destruction",
+        "aim_to_misbehave",
+        "feeding_friendsy",
+        "sweet_sweet_victory",
+        "might_ve_broken_something"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Challenge Mode",
+      "note_vi": "Mua Bouncer và Pixelizer để có đủ 20 vũ khí.",
+      "trophies": [
+        "masters_of_the_multiverse",
+        "fully_stacked"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "masters_of_the_multiverse",
+      "name": "Masters of the Multiverse",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "rift_apart_get_separated_in_nefarious_city",
+      "name": "Rift Apart: Get Separated in Nefarious City",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Bị chia cắt ở thành phố Nefarious.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "hide_n_seekerpede",
+      "name": "Hide 'N Seekerpede",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Seekerpede.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "victory",
+      "name": "Victory!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một thử thách Battleplex.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "can_t_stop_me",
+      "name": "Can't Stop Me",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một thử thách Battleplex hạng Gold.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Mở sau cốt truyện; độ khó thấp nhất vẫn được."
+    },
+    {
+      "id": "hey_lombax_dj",
+      "name": "Hey Lombax DJ",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bật 3 bài ở máy hát của Zurkie.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Bấm Tam giác khi đứng gần, không phải nhảy."
+    },
+    {
+      "id": "this_crystal_is_my_things",
+      "name": "This Crystal Is My Things",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy Phase Quartz.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "don_t_you_walk_away_from_me",
+      "name": "Don't You Walk Away From Me",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Archives.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "it_s_loose",
+      "name": "It's Loose!",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thả Juice tự do.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "emotional_support_robot",
+      "name": "Emotional Support Robot",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Gặp Fixer.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "rated_aaarrr",
+      "name": "Rated Aaarrr!",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cho Bubbles ăn.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "return_to_sender",
+      "name": "Return to Sender",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đánh chìm Mothership.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "no_bones_about_it",
+      "name": "No Bones About It",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy Dimensional Map.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_m_the_warden_now",
+      "name": "I'm the Warden Now",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đột nhập và thoát khỏi nhà tù.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "2_fuzz_2_nefarious",
+      "name": "2 Fuzz 2 Nefarious",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Doctor và Emperor Nefarious.",
+      "tags": [
+        "story",
+        "glitch"
+      ],
+      "step": 1,
+      "glitch_vi": "Có báo hiếm khi không mở; tải lại save."
+    },
+    {
+      "id": "more_than_lint",
+      "name": "More Than Lint",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vào một Pocket Dimension ẩn.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cổng tím."
+    },
+    {
+      "id": "sartorial_steel",
+      "name": "Sartorial Steel",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có một món giáp.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "does_this_make_my_tail_look_big",
+      "name": "Does This Make My Tail Look Big?",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trang bị đủ giáp đầu, thân và chân.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "shiny",
+      "name": "Shiny!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt một Gold Bolt.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "nooks_and_crannies",
+      "name": "Nooks and Crannies",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt 5 Gold Bolt.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "quantum_mechanic",
+      "name": "Quantum Mechanic",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sửa một Dimensional Anomaly.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Dùng Skip Puzzle cũng được."
+    },
+    {
+      "id": "they_blow_up_so_fast",
+      "name": "They Blow Up So Fast",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lên vũ khí cấp 5.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dùng Blast Pistol."
+    },
+    {
+      "id": "there_s_even_a_cupholder",
+      "name": "There's Even a Cupholder",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một vũ khí.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Blast Pistol cần 31 Raritanium."
+    },
+    {
+      "id": "full_rack",
+      "name": "Full Rack",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lấp đầy vòng vũ khí.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Tự có khi đủ 8 vũ khí."
+    },
+    {
+      "id": "fully_stacked",
+      "name": "Fully Stacked",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có đủ 20 vũ khí.",
+      "tags": [],
+      "step": 3,
+      "counter": 20,
+      "tip_vi": "Cần RYNO và vũ khí bán trong Challenge Mode."
+    },
+    {
+      "id": "glitch_uh_finds_a_way",
+      "name": "Glitch, Uh, Finds a Way",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả 5 thử thách Glitch.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "shifty_character",
+      "name": "Shifty Character",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 29/30 Blizon Crystal.",
+      "tags": [],
+      "step": 2,
+      "counter": 29,
+      "tip_vi": "Từ bản vá 1.001.002 chỉ cần 29 viên."
+    },
+    {
+      "id": "boing",
+      "name": "BOING!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhảy trên 3 loại bóng bay.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Bóng Clank/Qwark trong pocket dimension ở Corson V."
+    },
+    {
+      "id": "max_relax",
+      "name": "Max Relax",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm các robot ngâm suối nước nóng.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Savali, gần Zurkon."
+    },
+    {
+      "id": "lombax_and_chill",
+      "name": "Lombax and Chill",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bật TV trong căn cứ của Rivet.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Sau Seekerpede, ở Sargasso."
+    },
+    {
+      "id": "alert_the_sponsors",
+      "name": "Alert the Sponsors",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "5 cú nhảy kép biểu diễn trên đường ray.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "icebreaker",
+      "name": "Icebreaker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh cận chiến 5 địch đang đóng băng.",
+      "tags": [],
+      "step": 2,
+      "counter": 5,
+      "tip_vi": "Mua Cold Snap."
+    },
+    {
+      "id": "no_need_for_multiball",
+      "name": "No Need for Multiball",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 2 địch bằng một phát Ricochet.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "return_policy",
+      "name": "Return Policy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 10 địch bằng đạn Void Reactor bật lại.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "hole_puncher",
+      "name": "Hole Puncher",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 cú headshot bằng Headhunter.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "life_of_the_party",
+      "name": "Life of the Party",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thả 50 Mr. Fungi.",
+      "tags": [],
+      "step": 2,
+      "counter": 50,
+      "tip_vi": "Bắn hết đạn cả khi không có địch."
+    },
+    {
+      "id": "extreme_gardening",
+      "name": "Extreme Gardening",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 30 địch đã bị Topiary.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "it_s_so_fluffy",
+      "name": "It's So Fluffy!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một CraiggerBear.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "unbearably_awesome",
+      "name": "UnBEARably Awesome",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm đủ 9 CraiggerBear.",
+      "tags": [],
+      "step": 2,
+      "counter": 9,
+      "tip_vi": "Mỗi hành tinh một con."
+    },
+    {
+      "id": "extinction_event",
+      "name": "Extinction Event",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 5 Grunthor.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 5,
+      "missable": {
+        "deadline_vi": "Lần đầu ghé Sargasso.",
+        "how_to_avoid_vi": "Farm Grunthor hồi sinh trong đầm lầy."
+      }
+    },
+    {
+      "id": "just_stay_down",
+      "name": "Just Stay Down",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm văng 30 đầu Trooper.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "must_go_faster",
+      "name": "Must Go Faster",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Nhảy biểu diễn ở tốc độ Hoverboot tối đa.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "planning_some_destruction",
+      "name": "Planning Some Destruction",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt một Spybot.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "aim_to_misbehave",
+      "name": "Aim to Misbehave",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có RYNO.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần đủ 10 Spybot."
+    },
+    {
+      "id": "feeding_friendsy",
+      "name": "Feeding Friendsy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gom Zurpstone cho Trudi.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ phụ ở Sargasso."
+    },
+    {
+      "id": "sweet_sweet_victory",
+      "name": "Sweet, Sweet Victory",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bảo vệ máy làm mật của Chef Tulio.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ phụ ở Blizar Prime."
+    },
+    {
+      "id": "might_ve_broken_something",
+      "name": "Might've Broken Something",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 3 Lorb và nhận nhiệm vụ phụ.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ phụ ở Savali."
+    }
+  ]
+}

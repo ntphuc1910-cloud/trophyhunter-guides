@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:22:16Z",
+  "updated_at": "2026-12-05T15:51:35Z",
   "games": [
     {
       "id": "007_first_light",
@@ -55,6 +55,35 @@
       "ai_generated": false,
       "np_communication_id": null,
       "aliases": []
+    },
+    {
+      "id": "baldurs_gate_3",
+      "title": "Baldur's Gate 3",
+      "file": "guides/baldurs_gate_3.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2023-09-06",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 4,
+        "bronze": 47,
+        "total": 54
+      },
+      "difficulty": 7,
+      "hours_estimate": 150,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "BG3",
+        "Baldur's Gate III"
+      ]
     },
     {
       "id": "black_myth_wukong",
@@ -112,6 +141,35 @@
       "aliases": []
     },
     {
+      "id": "clair_obscur",
+      "title": "Clair Obscur: Expedition 33",
+      "file": "guides/clair_obscur.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-04-24",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 5,
+        "bronze": 48,
+        "total": 56
+      },
+      "difficulty": 3,
+      "hours_estimate": 60,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Clair Obscur",
+        "Expedition 33"
+      ]
+    },
+    {
       "id": "crimson_desert",
       "title": "Crimson Desert",
       "file": "guides/crimson_desert.json",
@@ -167,6 +225,35 @@
       ]
     },
     {
+      "id": "days_gone",
+      "title": "Days Gone",
+      "file": "guides/days_gone.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2019-04-26",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 15,
+        "bronze": 28,
+        "total": 46
+      },
+      "difficulty": 3,
+      "hours_estimate": 70,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Days Gone Remastered"
+      ]
+    },
+    {
       "id": "death_stranding",
       "title": "Death Stranding",
       "file": "guides/death_stranding.json",
@@ -193,6 +280,35 @@
       "np_communication_id": null,
       "aliases": [
         "Death Stranding Director's Cut"
+      ]
+    },
+    {
+      "id": "death_stranding_2",
+      "title": "Death Stranding 2: On the Beach",
+      "file": "guides/death_stranding_2.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-06-26",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 6,
+        "bronze": 46,
+        "total": 55
+      },
+      "difficulty": 3,
+      "hours_estimate": 85,
+      "has_missable": false,
+      "online_required": true,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Death Stranding 2",
+        "DS2"
       ]
     },
     {
@@ -460,6 +576,35 @@
       ]
     },
     {
+      "id": "hogwarts_legacy",
+      "title": "Hogwarts Legacy",
+      "file": "guides/hogwarts_legacy.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2023-02-10",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 15,
+        "bronze": 28,
+        "total": 46
+      },
+      "difficulty": 3,
+      "hours_estimate": 70,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Hogwarts Legacy Deluxe Edition"
+      ]
+    },
+    {
       "id": "horizon_zero_dawn",
       "title": "Horizon Zero Dawn",
       "file": "guides/horizon_zero_dawn.json",
@@ -574,6 +719,35 @@
       "np_communication_id": null,
       "aliases": [
         "Wolverine"
+      ]
+    },
+    {
+      "id": "ratchet_clank_rift_apart",
+      "title": "Ratchet & Clank: Rift Apart",
+      "file": "guides/ratchet_clank_rift_apart.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2021-06-11",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 3,
+        "silver": 7,
+        "bronze": 36,
+        "total": 47
+      },
+      "difficulty": 2,
+      "hours_estimate": 10,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Ratchet and Clank Rift Apart",
+        "Rift Apart"
       ]
     },
     {

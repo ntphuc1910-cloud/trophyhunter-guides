@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "days_gone",
+    "title": "Days Gone",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2019-04-26",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/days-gone-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Days Gone Remastered"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 70,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ, 60–80 giờ, một lần chơi, độ khó không ảnh hưởng. Không có trophy bỏ lỡ: sau cốt truyện vẫn đi tự do được.",
+    "warnings_vi": [
+      "Hai điểm không quay lại tạm thời khóa một số vùng tới khi phá đảo; mở lại khi đi tự do.",
+      "Burnout Apocalypse là trophy khó nhất (nitro và drift cùng lúc 5 giây)."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 15,
+      "bronze": 28,
+      "total": 46
+    },
+    "hidden_count": 13,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo, lục xác người, làm việc ở các trại và hoạt động phụ.",
+      "trophies": [
+        "just_a_flesh_wound",
+        "special_delivery",
+        "the_ends_and_the_means",
+        "lost_and_found",
+        "brothers_in_arm",
+        "take_back_your_name",
+        "riding_nomad",
+        "hold_on_tight",
+        "it_s_getting_cold_outside",
+        "morior_invictus",
+        "i_ve_been_waiting_for_this",
+        "days_done",
+        "ambush_camp_hunter",
+        "infestation_exterminator",
+        "marauder_camp_hunter",
+        "world_s_end",
+        "one_down",
+        "this_is_a_knife",
+        "farewell_original",
+        "first_time_buyer",
+        "finders_keepers",
+        "better_living_through_chemistry",
+        "kitchen_courier",
+        "don_t_stop_me_now"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Sau cốt truyện",
+      "note_vi": "Diệt Horde để đạt tin cậy cấp 3 ở 3 trại và mở đủ 45 kỹ năng.",
+      "trophies": [
+        "farewell_drift",
+        "ghost_of_farewell",
+        "old_reliable",
+        "variety_is_the_spice_of_life",
+        "the_art_of_bike_repair",
+        "you_ve_got_red_on_you",
+        "lend_me_your_ears",
+        "surviving_isn_t_living",
+        "performance_enhanced",
+        "best_friends_forever",
+        "best_friends_forever_for_life",
+        "make_it_rain",
+        "welcome_to_the_party_pal",
+        "i_m_out_of_control",
+        "there_s_no_stopping_me",
+        "mr_fahrenheit",
+        "go_kick_rocks",
+        "d_i_y_oregonian"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Sưu tầm tới 75% và các trophy lẻ (Burnout Apocalypse...).",
+      "trophies": [
+        "one_percenter",
+        "burnout_apocalypse",
+        "wannabe_fortune_hunter",
+        "the_broken_roadshow"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "one_percenter",
+      "name": "One Percenter",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "just_a_flesh_wound",
+      "name": "Just a Flesh Wound",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thoát khỏi Crazy Willie's.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "special_delivery",
+      "name": "Special Delivery",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giao một gói hàng cho Tucker hoặc Copeland.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_ends_and_the_means",
+      "name": "The Ends and the Means",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tìm hiểu chuyện gì xảy ra với Nero.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "lost_and_found",
+      "name": "Lost and Found",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lái xe xuống phía nam cùng Boozer.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "brothers_in_arm",
+      "name": "Brothers in Arm",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Kiểm tra tình hình Boozer.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "take_back_your_name",
+      "name": "Take Back Your Name",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trả ơn.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "riding_nomad",
+      "name": "Riding NOMAD",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đi một mình.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "hold_on_tight",
+      "name": "Hold on Tight",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Gặp lại người quen.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "it_s_getting_cold_outside",
+      "name": "It's Getting Cold Outside",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Nối lại điều đã mất.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "morior_invictus",
+      "name": "Morior Invictus",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Lấy lại thứ thuộc về mình.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_ve_been_waiting_for_this",
+      "name": "I've Been Waiting for This",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trả thù.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "days_done",
+      "name": "Days Done",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "ambush_camp_hunter",
+      "name": "Ambush Camp Hunter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi Ambush Camp.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "infestation_exterminator",
+      "name": "Infestation Exterminator",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi Infestation (đốt mọi tổ).",
+      "tags": [
+        "glitch"
+      ],
+      "step": 1,
+      "glitch_vi": "Có báo lỗi hiếm gặp."
+    },
+    {
+      "id": "marauder_camp_hunter",
+      "name": "Marauder Camp Hunter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi Marauder Camp.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Trại hiện khi lại gần."
+    },
+    {
+      "id": "world_s_end",
+      "name": "World's End",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi World's End (mọi Nero Checkpoint).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "one_down",
+      "name": "One Down",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Horde đầu tiên.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "farewell_drift",
+      "name": "Farewell Drift",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Drift vòng tròn bằng xe máy tổng 10 phút.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Ở trạm xăng O'Leary Mountain."
+    },
+    {
+      "id": "this_is_a_knife",
+      "name": "This is a Knife",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Breaker, Reacher hoặc Rager bằng dao.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đòn cuối bằng Boot Knife."
+    },
+    {
+      "id": "ghost_of_farewell",
+      "name": "Ghost of Farewell",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "100 lần hạ lén.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "old_reliable",
+      "name": "Old Reliable",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 200 địch bằng vũ khí tự chế.",
+      "tags": [],
+      "step": 2,
+      "counter": 200
+    },
+    {
+      "id": "variety_is_the_spice_of_life",
+      "name": "Variety is the Spice of Life",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ địch bằng cả 5 loại tên nỏ.",
+      "tags": [],
+      "step": 2,
+      "counter": 5,
+      "tip_vi": "Tên lửa và tên nổ cần Ambush Camp."
+    },
+    {
+      "id": "farewell_original",
+      "name": "Farewell Original",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng xe mỗi mục Performance, Visual, Paint một lần.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Thợ ở trại Copeland."
+    },
+    {
+      "id": "first_time_buyer",
+      "name": "First Time Buyer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp xe một lần.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "burnout_apocalypse",
+      "name": "Burnout Apocalypse",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vừa nitro vừa drift 5 giây.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần Nitrous cấp 2–3."
+    },
+    {
+      "id": "the_art_of_bike_repair",
+      "name": "The Art of Bike Repair",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng tổng 100 Scrap sửa xe.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "you_ve_got_red_on_you",
+      "name": "You've Got Red on You",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lục 541 món từ xác người.",
+      "tags": [],
+      "step": 2,
+      "counter": 541,
+      "tip_vi": "Để trống túi; túi đầy sẽ không nhặt được."
+    },
+    {
+      "id": "lend_me_your_ears",
+      "name": "Lend Me Your Ears",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu 989 tai Freaker.",
+      "tags": [],
+      "step": 2,
+      "counter": 989,
+      "tip_vi": "Bán tai vẫn tính."
+    },
+    {
+      "id": "finders_keepers",
+      "name": "Finders Keepers",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở khóa món sưu tầm đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "wannabe_fortune_hunter",
+      "name": "Wannabe Fortune Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trên 50% sưu tầm.",
+      "tags": [],
+      "step": 3,
+      "counter": 121
+    },
+    {
+      "id": "the_broken_roadshow",
+      "name": "The Broken Roadshow",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trên 75% sưu tầm.",
+      "tags": [],
+      "step": 3,
+      "counter": 181
+    },
+    {
+      "id": "surviving_isn_t_living",
+      "name": "Surviving isn't Living",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu 10 người sống sót.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "better_living_through_chemistry",
+      "name": "Better Living through Chemistry",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng Health/Stamina/Focus lần đầu.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "performance_enhanced",
+      "name": "Performance Enhanced",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một trong Health/Stamina/Focus.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dồn vào một chỉ số; tiêm NERO."
+    },
+    {
+      "id": "best_friends_forever",
+      "name": "Best Friends Forever",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt tin cậy Allied với một trại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "best_friends_forever_for_life",
+      "name": "Best Friends Forever (For Life)",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt tin cậy Allied với 3 trại.",
+      "tags": [],
+      "step": 2,
+      "counter": 3,
+      "tip_vi": "Diệt Horde để có thêm tin cậy."
+    },
+    {
+      "id": "make_it_rain",
+      "name": "Make it Rain",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tiêu 20.000 credit ở một trại.",
+      "tags": [],
+      "step": 2,
+      "counter": 20000,
+      "tip_vi": "Cộng dồn; trại Iron Mike dễ nhất."
+    },
+    {
+      "id": "welcome_to_the_party_pal",
+      "name": "Welcome to the Party, Pal",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dọn sạch Ambush Camp, Infestation, Nero Checkpoint trong một vùng.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "kitchen_courier",
+      "name": "Kitchen Courier",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bán thịt hoặc cây cho một trại.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "don_t_stop_me_now",
+      "name": "Don't Stop Me Now",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở kỹ năng đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "i_m_out_of_control",
+      "name": "I'm Out of Control",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở 15 kỹ năng.",
+      "tags": [],
+      "step": 2,
+      "counter": 15
+    },
+    {
+      "id": "there_s_no_stopping_me",
+      "name": "There's No Stopping Me",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở 30 kỹ năng.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "mr_fahrenheit",
+      "name": "Mr. Fahrenheit",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở đủ 45 kỹ năng.",
+      "tags": [],
+      "step": 2,
+      "counter": 45,
+      "tip_vi": "Vài điểm cuối cần diệt Horde."
+    },
+    {
+      "id": "go_kick_rocks",
+      "name": "Go Kick Rocks",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đá đổ 12 cột đá Anarchist.",
+      "tags": [],
+      "step": 2,
+      "counter": 12
+    },
+    {
+      "id": "d_i_y_oregonian",
+      "name": "D.I.Y. Oregonian",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo 50 món.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    }
+  ]
+}

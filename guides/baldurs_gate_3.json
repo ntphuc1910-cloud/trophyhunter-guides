@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "baldurs_gate_3",
+    "title": "Baldur's Gate 3",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2023-09-06",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://dotesports.com/baldurs-gate/news/baldurs-gate-3-trophy-guide-all-trophies-for-bg3-on-ps5"
+    ],
+    "aliases": [
+      "BG3",
+      "Baldur's Gate III"
+    ]
+  },
+  "platinum": {
+    "difficulty": 7,
+    "hours_estimate": 150,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Khó và rất dài (khoảng 150 giờ, ±50). Tối thiểu 2 lần chơi: một lần Tactician và một lần Dark Urge (có thể gộp), cộng save dự phòng cho các kết thúc.",
+    "warnings_vi": [
+      "Nhiều trophy \"trong một lần chơi\" (Bookworm, Roleplayer, Jack-of-all-Trades...): đọc kỹ điều kiện.",
+      "Jack-of-all-Trades: không dùng Withers để đổi lớp nhân vật trong lần chơi đó.",
+      "Các kết thúc loại trừ nhau: tạo save tay trước trận cuối."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 4,
+      "bronze": 47,
+      "total": 54
+    },
+    "hidden_count": 16,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần 1: khám phá",
+      "note_vi": "Chơi bình thường, làm nhiệm vụ đồng đội, gom trophy trong từng Act.",
+      "trophies": [
+        "a_grym_fate",
+        "action_surge",
+        "bedrolls_and_breakfast",
+        "bookworm",
+        "bottoms_up",
+        "busker",
+        "crash_landing",
+        "descent_from_avernus",
+        "devil_s_in_the_details",
+        "dig_for_victory",
+        "escapologist",
+        "expand_your_mind",
+        "fancy_footwork",
+        "fetch_quest",
+        "first_blood",
+        "fists_of_fury",
+        "forged_in_blood_and_fire",
+        "homebrewer",
+        "hot_date",
+        "interfectorem_draconis",
+        "jack_of_all_trades",
+        "just_a_nibble",
+        "kill_two_birds_with_one_gnome",
+        "leave_no_one_behind",
+        "loophole",
+        "mind_blown",
+        "no_free_lunches",
+        "no_penny_required",
+        "non_invasive_procedure",
+        "outsourcing",
+        "penny_pincher",
+        "pest_control",
+        "punch_drunk",
+        "repairing_the_weave",
+        "roleplayer",
+        "rude_crude_and_full_of_attitude",
+        "she_cannot_be_caged",
+        "shove_off",
+        "taking_blood",
+        "the_lich_queen_s_wrath",
+        "the_plot_thickens",
+        "the_city_awaits",
+        "to_bloom_in_darkest_night",
+        "under_lock_and_key",
+        "you_have_two_hands_for_a_reason",
+        "all_s_well_that_ends_well"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Lần 2: Dark Urge / Tactician",
+      "note_vi": "Dark Urge trên Tactician: trophy của Bhaal và Critical Hit.",
+      "trophies": [
+        "embrace_your_urge",
+        "murder_in_baldur_s_gate",
+        "critical_hit"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Các kết thúc",
+      "note_vi": "Dùng save trước trận Netherbrain để lấy đủ 4 kết thúc.",
+      "trophies": [
+        "pride_of_baldur_s_gate",
+        "absolute_power_corrupts",
+        "ceremorphosis",
+        "hero_of_the_forgotten_realms",
+        "sins_of_the_father"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "pride_of_baldur_s_gate",
+      "name": "Pride of Baldur's Gate",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "a_grym_fate",
+      "name": "A Grym Fate",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Adamantine Golem mà không dùng Forge Hammer.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "action_surge",
+      "name": "Action Surge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh 5 đòn trong một lượt.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "bedrolls_and_breakfast",
+      "name": "Bedrolls and Breakfast",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nghỉ dài đủ 4 lần trong một lần chơi.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "bookworm",
+      "name": "Bookworm",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đọc 100 cuốn sách khác nhau trong một lần chơi.",
+      "tags": [],
+      "step": 1,
+      "counter": 100
+    },
+    {
+      "id": "bottoms_up",
+      "name": "Bottoms Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nghỉ dài chỉ bằng rượu.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "busker",
+      "name": "Busker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kiếm 100 vàng nhờ chơi nhạc trong một lần chơi.",
+      "tags": [],
+      "step": 1,
+      "counter": 100
+    },
+    {
+      "id": "crash_landing",
+      "name": "Crash Landing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ở Wyrmway, hạ con rồng khi nó đang bay.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "descent_from_avernus",
+      "name": "Descent From Avernus",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chiếm tàu Nautiloid và thoát khỏi Địa ngục.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "devil_s_in_the_details",
+      "name": "Devil's in the Details",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Commander Zhalk trên Nautiloid.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "dig_for_victory",
+      "name": "Dig for Victory",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đào 5 rương chôn trong một lần chơi.",
+      "tags": [],
+      "step": 1,
+      "counter": 5
+    },
+    {
+      "id": "escapologist",
+      "name": "Escapologist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vượt ngục sau khi bị bắt.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "embrace_your_urge",
+      "name": "Embrace Your Urge",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trở thành vũ khí tối thượng của Bhaal.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Chỉ có khi chơi Dark Urge."
+    },
+    {
+      "id": "expand_your_mind",
+      "name": "Expand Your Mind",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng một con ký sinh và mở Illithid Power mới.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fancy_footwork",
+      "name": "Fancy Footwork",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Gortash ở Wyrm's Rock mà không kích hoạt bẫy.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fetch_quest",
+      "name": "Fetch Quest",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chơi ném bắt với Scratch.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "first_blood",
+      "name": "First Blood",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Orin khi tín đồ của cô đang tụng nghi lễ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fists_of_fury",
+      "name": "Fists of Fury",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một nhân vật bằng đòn tay không.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "forged_in_blood_and_fire",
+      "name": "Forged in Blood and Fire",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo một món ở Adamantine Forge.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "homebrewer",
+      "name": "Homebrewer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tạo 3 loại dung dịch giả kim khác nhau trong một lần chơi.",
+      "tags": [],
+      "step": 1,
+      "counter": 3
+    },
+    {
+      "id": "hot_date",
+      "name": "Hot Date",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hẹn hò với Karlach.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "interfectorem_draconis",
+      "name": "Interfectorem Draconis",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Red Dragon ở Upper City.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "jack_of_all_trades",
+      "name": "Jack-of-all-Trades",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đa lớp vào mọi lớp nhân vật trong một lần chơi, không nhờ Withers đổi.",
+      "tags": [],
+      "step": 1,
+      "counter": 12
+    },
+    {
+      "id": "just_a_nibble",
+      "name": "Just a Nibble",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Để Astarion cắn bạn.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "kill_two_birds_with_one_gnome",
+      "name": "Kill Two Birds with One Gnome",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng một địch làm vũ khí đánh địch khác.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "leave_no_one_behind",
+      "name": "Leave No One Behind",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu mọi người tị nạn tiefling có thể trong một lần chơi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Act 1.",
+        "how_to_avoid_vi": "Bảo vệ Emerald Grove và cứu các tiefling bị bắt."
+      }
+    },
+    {
+      "id": "loophole",
+      "name": "Loophole",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá giao ước của Wyll với Mizora.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "mind_blown",
+      "name": "Mind Blown",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hẹn hò với Emperor.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "murder_in_baldur_s_gate",
+      "name": "Murder in Baldur's Gate",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trở thành Unholy Assassin của Bhaal.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Chỉ có khi chơi Dark Urge."
+    },
+    {
+      "id": "no_free_lunches",
+      "name": "No Free Lunches",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Apostle of Myrkul trước khi nó ăn Necromite nào.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "no_penny_required",
+      "name": "No Penny Required",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đọc suy nghĩ người khác bằng Detect Thoughts.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "non_invasive_procedure",
+      "name": "Non-invasive Procedure",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Surgeon trước khi hắn mổ bạn trong trận.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "outsourcing",
+      "name": "Outsourcing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thuê một lính đánh thuê (hireling).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "penny_pincher",
+      "name": "Penny Pincher",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Toll Collector trước khi cô dùng vàng chống lại bạn.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "pest_control",
+      "name": "Pest Control",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Spider Matriarch trước khi trứng nở.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "punch_drunk",
+      "name": "Punch Drunk",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 20 đối thủ khi một nhân vật trong nhóm đang say, trong một lần chơi.",
+      "tags": [],
+      "step": 1,
+      "counter": 20
+    },
+    {
+      "id": "repairing_the_weave",
+      "name": "Repairing the Weave",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Ổn định quả cầu Netherese của Gale.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "roleplayer",
+      "name": "Roleplayer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 10 mục tiêu xuất thân (background) trong một lần chơi.",
+      "tags": [],
+      "step": 1,
+      "counter": 10
+    },
+    {
+      "id": "rude_crude_and_full_of_attitude",
+      "name": "Rude, Crude, and full of Attitude",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm và triệu hồi quasit Shovel.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "she_cannot_be_caged",
+      "name": "She Cannot be Caged!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu Sazza ở Emerald Grove, Goblin Camp và Moonrise Towers trong một lần chơi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Cả 3 lần cứu phải trong cùng lần chơi.",
+        "how_to_avoid_vi": "Thả Sazza ở Grove và cứu cô ở các lần sau."
+      }
+    },
+    {
+      "id": "shove_off",
+      "name": "Shove Off",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một kẻ bằng sát thương rơi, dùng đòn đẩy.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "taking_blood",
+      "name": "Taking Blood",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy trộm Blood of Lathander.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_lich_queen_s_wrath",
+      "name": "The Lich-Queen's Wrath",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Liên minh với Voss chống lại God-Queen của Githyanki.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_plot_thickens",
+      "name": "The Plot Thickens",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_city_awaits",
+      "name": "The City Awaits",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "to_bloom_in_darkest_night",
+      "name": "To Bloom in Darkest Night",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tặng Shadowheart một bông night orchid.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "under_lock_and_key",
+      "name": "Under Lock and Key",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải cứu mọi tù nhân dưới Moonrise Towers trong một lần chơi.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "you_have_two_hands_for_a_reason",
+      "name": "You Have Two Hands for a Reason",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vuốt ve Scratch và gấu Owlbear con cùng lúc.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "absolute_power_corrupts",
+      "name": "Absolute Power Corrupts",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Kiểm soát Netherbrain và bẻ cong thế giới theo ý mình.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "ceremorphosis",
+      "name": "Ceremorphosis",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Biến thành mind flayer để hạ Netherbrain.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "hero_of_the_forgotten_realms",
+      "name": "Hero of the Forgotten Realms",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Netherbrain và tiêu diệt ấu trùng Absolute.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "sins_of_the_father",
+      "name": "Sins of the Father",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Kiểm soát Netherbrain cho Bhaal và phá hủy thế giới.",
+      "tags": [
+        "story"
+      ],
+      "step": 3,
+      "tip_vi": "Chỉ có khi chơi Dark Urge."
+    },
+    {
+      "id": "all_s_well_that_ends_well",
+      "name": "All's Well That Ends Well",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo Baldur's Gate 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "critical_hit",
+      "name": "Critical Hit",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở độ khó Tactician.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 2
+    }
+  ]
+}
