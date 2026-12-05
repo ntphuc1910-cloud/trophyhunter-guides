@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "tlou_part2",
+    "title": "The Last of Us Part II",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2020-06-19",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.pushsquare.com/guides/the-last-of-us-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"
+    ],
+    "aliases": [
+      "TLOU Part 2",
+      "The Last of Us Part II Remastered",
+      "TLOU 2"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 30,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dễ, không có trophy độ khó và không bỏ lỡ (có Chọn chương / New Game+). Thường cần New Game+ để đủ thực phẩm bổ sung và linh kiện cho trophy nâng cấp tối đa của cả Ellie và Abby.",
+    "warnings_vi": [
+      "Bản Remastered PS5 có thêm trophy chế độ Grounded/Permadeath nhưng không bắt buộc cho Platinum."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 7,
+      "silver": 8,
+      "bronze": 10,
+      "total": 26
+    },
+    "hidden_count": 1,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện + sưu tầm",
+      "note_vi": "Nhặt mọi bài huấn luyện, bàn chế tạo, thẻ bài, đồng xu, hiện vật, két sắt; ghé đủ địa điểm ở Downtown Seattle.",
+      "trophies": [
+        "what_i_had_to_do",
+        "archivist",
+        "master_set",
+        "numismatist",
+        "prepared_for_the_worst",
+        "mechanist",
+        "specialist",
+        "safecracker",
+        "sightseer",
+        "journeyman",
+        "high_calibre",
+        "in_the_field",
+        "tools_of_the_trade",
+        "tinkerer",
+        "apprentice",
+        "starter_set",
+        "mint_condition",
+        "looks_good_on_you",
+        "sharpshooter",
+        "put_my_name_up",
+        "relic_of_the_sages",
+        "so_great_and_small"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "New Game+ & dọn dẹp",
+      "note_vi": "Chơi New Game+ để đủ tài nguyên nâng cấp toàn bộ kỹ năng và vũ khí; Chọn chương để bổ sung.",
+      "trophies": [
+        "every_last_one_of_them",
+        "survival_expert",
+        "arms_master",
+        "survival_training"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "every_last_one_of_them",
+      "name": "Every Last One of Them",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "what_i_had_to_do",
+      "name": "What I Had to Do",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "survival_expert",
+      "name": "Survival Expert",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Học mọi nâng cấp của Ellie và Abby.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "tip_vi": "Thường cần New Game+ để đủ thực phẩm bổ sung (Supplements)."
+    },
+    {
+      "id": "arms_master",
+      "name": "Arms Master",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Nâng cấp tối đa mọi vũ khí của Ellie và Abby.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "tip_vi": "Thường cần New Game+ để đủ linh kiện (Spare Parts)."
+    },
+    {
+      "id": "archivist",
+      "name": "Archivist",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm mọi hiện vật và nhật ký.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "master_set",
+      "name": "Master Set",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm đủ thẻ bài sưu tầm (Ellie).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "numismatist",
+      "name": "Numismatist",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm đủ đồng xu (Abby).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "prepared_for_the_worst",
+      "name": "Prepared for the Worst",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm mọi bàn chế tạo.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "mechanist",
+      "name": "Mechanist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng cấp tối đa một vũ khí.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "specialist",
+      "name": "Specialist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Học hết một nhánh kỹ năng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "safecracker",
+      "name": "Safecracker",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi két sắt.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "sightseer",
+      "name": "Sightseer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Ghé 10 địa điểm ở Downtown Seattle.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 1,
+      "counter": 10,
+      "glitch_vi": "Có báo cáo trophy không nổ – làm lại đoạn Downtown bằng Chọn chương hoặc New Game+."
+    },
+    {
+      "id": "journeyman",
+      "name": "Journeyman",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm mọi sách huấn luyện.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "survival_training",
+      "name": "Survival Training",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Học 25 nâng cấp nhân vật.",
+      "tags": [],
+      "step": 2,
+      "counter": 25
+    },
+    {
+      "id": "high_calibre",
+      "name": "High Calibre",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm mọi vũ khí của Ellie và Abby.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "in_the_field",
+      "name": "In the Field",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm 12 bàn chế tạo.",
+      "tags": [],
+      "step": 1,
+      "counter": 12
+    },
+    {
+      "id": "tools_of_the_trade",
+      "name": "Tools of the Trade",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo mọi loại vật phẩm.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Vài món cần học kỹ năng trước."
+    },
+    {
+      "id": "tinkerer",
+      "name": "Tinkerer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp vũ khí lần đầu.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "apprentice",
+      "name": "Apprentice",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học một nâng cấp nhân vật.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "starter_set",
+      "name": "Starter Set",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 5 thẻ bài.",
+      "tags": [],
+      "step": 1,
+      "counter": 5
+    },
+    {
+      "id": "mint_condition",
+      "name": "Mint Condition",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 5 đồng xu.",
+      "tags": [],
+      "step": 1,
+      "counter": 5
+    },
+    {
+      "id": "looks_good_on_you",
+      "name": "Looks Good on You",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đội mũ cho Joel.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Birthday Gift (hồi tưởng)."
+    },
+    {
+      "id": "sharpshooter",
+      "name": "Sharpshooter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng cuộc thi bắn súng.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Stadium, thi với Manny."
+    },
+    {
+      "id": "put_my_name_up",
+      "name": "Put My Name Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lập kỷ lục trò bắn cung.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Winter Visit."
+    },
+    {
+      "id": "relic_of_the_sages",
+      "name": "Relic of the Sages",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm hiện vật kỳ lạ (Easter egg).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "so_great_and_small",
+      "name": "So Great and Small",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm chiếc nhẫn khắc chữ.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Easter egg ở chương Downtown."
+    }
+  ]
+}

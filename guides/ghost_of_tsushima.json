@@ -1,0 +1,698 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "ghost_of_tsushima",
+    "title": "Ghost of Tsushima",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2020-07-17",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/ghost-of-tsushima-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Ghost of Tsushima Director's Cut"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 50,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum thư thả, một lần chơi, không có gì bỏ lỡ và độ khó không ảnh hưởng. Phần chính: 61 Tales, giải phóng toàn đảo, sưu tầm.",
+    "warnings_vi": [
+      "Có báo cáo lỗi tiến trình – nên save tay sau mỗi nhiệm vụ.",
+      "Chuyển save từ PS4 sang PS5 (Director's Cut) tự mở khóa trophy, trừ trophy Photo Mode."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 9,
+      "bronze": 40,
+      "total": 52
+    },
+    "hidden_count": 13,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Ba hồi của cốt truyện chính.",
+      "trophies": [
+        "gathering_storm",
+        "point_of_no_return",
+        "company_of_wolves",
+        "stoking_the_flame",
+        "family_reunion",
+        "leader_of_the_people",
+        "birthright",
+        "dying_embers",
+        "the_ghost",
+        "the_exiled_alliance",
+        "sovereign_end",
+        "mono_no_aware",
+        "quick_study",
+        "den_of_thieves"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Tales & giải phóng đảo",
+      "note_vi": "Tales của đồng minh, Mythic Tales, 61 Tales of Tsushima, giải phóng mọi vùng chiếm đóng.",
+      "trophies": [
+        "the_warrior_monk",
+        "the_vengeful_warrior",
+        "the_unbending_archer",
+        "the_headstrong_thief",
+        "teller_of_tales",
+        "helping_sword_hand",
+        "there_can_be_only_one",
+        "the_ghost_of_legend",
+        "hero_of_the_people",
+        "a_fight_for_the_isle",
+        "good_riddance",
+        "securing_sanctuary",
+        "mass_eviction",
+        "a_new_safe_haven",
+        "master_liberator"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Sưu tầm & kỹ năng",
+      "note_vi": "Đền thờ, suối nước nóng, haiku, tre, đèn biển; các trophy chiến đấu.",
+      "trophies": [
+        "living_legend",
+        "flash_of_steel",
+        "witness_protection",
+        "all_in_the_wrist",
+        "open_for_business",
+        "have_a_nice_fall",
+        "haunting_precision",
+        "every_trick_in_the_book",
+        "the_perfect_storm",
+        "a_charming_man",
+        "gifted",
+        "slay",
+        "light_the_way",
+        "favor_of_the_kami",
+        "honor_the_unseen",
+        "lost_and_found",
+        "monochrome_masters",
+        "cooper_clan_cosplayer",
+        "dirge_of_the_fallen_forge",
+        "a_moment_in_time",
+        "avid_reader",
+        "know_your_enemy",
+        "body_mind_and_spirit"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "living_legend",
+      "name": "Living Legend",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "gathering_storm",
+      "name": "Gathering Storm",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy lại thanh katana nhà Sakai.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "point_of_no_return",
+      "name": "Point of No Return",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá bỏ quy tắc để giúp người bạn mới.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "company_of_wolves",
+      "name": "Company of Wolves",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chiêu mộ ronin Nón Rơm.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "stoking_the_flame",
+      "name": "Stoking the Flame",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giải cứu Taka.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "family_reunion",
+      "name": "Family Reunion",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giải thoát Lãnh chúa Shimura.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "leader_of_the_people",
+      "name": "Leader of the People",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tập hợp nông dân Yarikawa.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "birthright",
+      "name": "Birthright",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy lại bộ giáp của cha.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "dying_embers",
+      "name": "Dying Embers",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Diệt trừ kẻ phản bội.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_ghost",
+      "name": "The Ghost",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chấp nhận danh phận mới.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_exiled_alliance",
+      "name": "The Exiled Alliance",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đoàn tụ đồng minh ở phương bắc băng giá.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "sovereign_end",
+      "name": "Sovereign End",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đối đầu Khan.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "mono_no_aware",
+      "name": "Mono No Aware",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_warrior_monk",
+      "name": "The Warrior Monk",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Tale của Norio.",
+      "tags": [],
+      "step": 2,
+      "counter": 9
+    },
+    {
+      "id": "the_vengeful_warrior",
+      "name": "The Vengeful Warrior",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Tale của Masako.",
+      "tags": [],
+      "step": 2,
+      "counter": 9
+    },
+    {
+      "id": "the_unbending_archer",
+      "name": "The Unbending Archer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Tale của Ishikawa.",
+      "tags": [],
+      "step": 2,
+      "counter": 9
+    },
+    {
+      "id": "the_headstrong_thief",
+      "name": "The Headstrong Thief",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Tale của Yuna.",
+      "tags": [],
+      "step": 2,
+      "counter": 4
+    },
+    {
+      "id": "teller_of_tales",
+      "name": "Teller of Tales",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Mythic Tale.",
+      "tags": [],
+      "step": 2,
+      "counter": 7
+    },
+    {
+      "id": "helping_sword_hand",
+      "name": "Helping Sword Hand",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Tales of Tsushima.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 61
+    },
+    {
+      "id": "flash_of_steel",
+      "name": "Flash of Steel",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 20 địch bằng phản đòn sau Perfect Parry.",
+      "tags": [],
+      "step": 3,
+      "counter": 20,
+      "tip_vi": "Mua kỹ năng Perfect Parry trước."
+    },
+    {
+      "id": "witness_protection",
+      "name": "Witness Protection",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn hạ một kẻ địch đang sợ hãi bỏ chạy.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "all_in_the_wrist",
+      "name": "All in the Wrist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 5 địch trong một lần Standoff.",
+      "tags": [],
+      "step": 3,
+      "counter": 5,
+      "tip_vi": "Nâng giáp Sakai và mua kỹ năng Standoff Streak."
+    },
+    {
+      "id": "open_for_business",
+      "name": "Open for Business",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm choáng địch 50 lần.",
+      "tags": [],
+      "step": 3,
+      "counter": 50,
+      "tip_vi": "Thế Water, giữ Tam giác."
+    },
+    {
+      "id": "there_can_be_only_one",
+      "name": "There Can Be Only One",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng mọi trận đấu tay đôi.",
+      "tags": [],
+      "step": 2,
+      "counter": 25
+    },
+    {
+      "id": "have_a_nice_fall",
+      "name": "Have a Nice Fall",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đá địch rơi khỏi gờ cao.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần kỹ năng đá; làm sớm ở các trại cố định."
+    },
+    {
+      "id": "haunting_precision",
+      "name": "Haunting Precision",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 20 địch bằng Ghost Stance.",
+      "tags": [],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "the_ghost_of_legend",
+      "name": "The Ghost of Legend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt danh hiệu Huyền thoại Bóng ma.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "quick_study",
+      "name": "Quick Study",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học đủ 4 thế kiếm.",
+      "tags": [],
+      "step": 1,
+      "counter": 4
+    },
+    {
+      "id": "every_trick_in_the_book",
+      "name": "Every Trick in the Book",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học các kỹ thuật vũ khí ném Ghost Weapon.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_perfect_storm",
+      "name": "The Perfect Storm",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa thanh kiếm.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Dành dụm vật liệu."
+    },
+    {
+      "id": "a_charming_man",
+      "name": "A Charming Man",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trang bị bùa ở đủ 6 ô.",
+      "tags": [],
+      "step": 3,
+      "counter": 6,
+      "tip_vi": "Làm đền Inari để mở ô."
+    },
+    {
+      "id": "gifted",
+      "name": "Gifted",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 10 món quà ở bàn thờ quà.",
+      "tags": [],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "slay",
+      "name": "Slay",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có 30 món trang trí.",
+      "tags": [],
+      "step": 3,
+      "counter": 30
+    },
+    {
+      "id": "light_the_way",
+      "name": "Light the Way",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắp sáng 8 ngọn hải đăng.",
+      "tags": [],
+      "step": 3,
+      "counter": 8,
+      "tip_vi": "Một ngọn cần tiến tới hồi 3."
+    },
+    {
+      "id": "den_of_thieves",
+      "name": "Den of Thieves",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Khám phá Umugi Cove.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "favor_of_the_kami",
+      "name": "Favor of the Kami",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Viếng đủ 16 đền Thần đạo.",
+      "tags": [],
+      "step": 3,
+      "counter": 16
+    },
+    {
+      "id": "honor_the_unseen",
+      "name": "Honor the Unseen",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cúi chào 10 bàn thờ ẩn.",
+      "tags": [],
+      "step": 3,
+      "counter": 10,
+      "tip_vi": "Không đánh dấu trên bản đồ."
+    },
+    {
+      "id": "lost_and_found",
+      "name": "Lost and Found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một Pillar of Honor và lấy bộ kiếm.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "monochrome_masters",
+      "name": "Monochrome Masters",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua đồ từ thương nhân nhuộm Đen hoặc Trắng.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "cooper_clan_cosplayer",
+      "name": "Cooper Clan Cosplayer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hóa trang thành tên trộm huyền thoại (Sly Cooper).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "dirge_of_the_fallen_forge",
+      "name": "Dirge of the Fallen Forge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thổi bài \"Lament of the Storm\" ở mộ một người bạn.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần 5 con dế hát và tiến tới hồi 2."
+    },
+    {
+      "id": "a_moment_in_time",
+      "name": "A Moment in Time",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tùy chỉnh một cảnh trong Photo Mode.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "avid_reader",
+      "name": "Avid Reader",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 20 tài liệu.",
+      "tags": [],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "know_your_enemy",
+      "name": "Know Your Enemy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 20 hiện vật Mông Cổ.",
+      "tags": [],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "body_mind_and_spirit",
+      "name": "Body, Mind, and Spirit",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi suối nước nóng, haiku, đền Inari và chém tre.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 3,
+      "glitch_vi": "Có báo cáo lỗi đếm – kiểm tra kỹ từng loại."
+    },
+    {
+      "id": "hero_of_the_people",
+      "name": "Hero of the People",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải phóng 12 vùng chiếm đóng ở Izuhara.",
+      "tags": [],
+      "step": 2,
+      "counter": 12
+    },
+    {
+      "id": "a_fight_for_the_isle",
+      "name": "A Fight For The Isle…",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải phóng mọi vùng chiếm đóng ở Izuhara.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "good_riddance",
+      "name": "Good Riddance",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải phóng 8 vùng chiếm đóng ở Toyotama.",
+      "tags": [],
+      "step": 2,
+      "counter": 8
+    },
+    {
+      "id": "securing_sanctuary",
+      "name": "Securing Sanctuary…",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải phóng mọi vùng chiếm đóng ở Toyotama.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "mass_eviction",
+      "name": "Mass Eviction",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải phóng 7 vùng chiếm đóng ở Kamiagata.",
+      "tags": [],
+      "step": 2,
+      "counter": 7
+    },
+    {
+      "id": "a_new_safe_haven",
+      "name": "A New Safe Haven",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải phóng mọi vùng chiếm đóng ở Kamiagata.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "master_liberator",
+      "name": "Master Liberator",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải phóng toàn đảo Tsushima.",
+      "tags": [],
+      "step": 2
+    }
+  ]
+}

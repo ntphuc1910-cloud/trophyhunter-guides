@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "god_of_war_2018",
+    "title": "God of War",
+    "platforms": [
+      "PS4"
+    ],
+    "np_communication_id": null,
+    "release_date": "2018-04-20",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://powerpyx.com/god-of-war-2018-trophy-guide-roadmap",
+      "https://www.gamepressure.com/god-of-war/trophies/z4ad78"
+    ],
+    "aliases": [
+      "God of War 2018",
+      "God of War 4",
+      "GoW 2018"
+    ]
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 35,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum một lần chơi, không có gì bỏ lỡ – mọi thứ làm được sau cốt truyện. Độ khó không ảnh hưởng. Trophy khó nhất là hạ đủ 9 Valkyrie.",
+    "warnings_vi": [
+      "Không cần DLC cho Platinum."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 5,
+      "silver": 9,
+      "bronze": 22,
+      "total": 37
+    },
+    "hidden_count": 11,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Chơi cốt truyện, nhặt đồ trên đường.",
+      "trophies": [
+        "last_wish",
+        "dwarven_ingenuity",
+        "a_new_friend",
+        "feels_like_home",
+        "round_2",
+        "past_haunts",
+        "twilight_beckons",
+        "nice_moves",
+        "troubling_consequences",
+        "dragon_slayer",
+        "promise_fulfilled",
+        "enchanted",
+        "best_dressed",
+        "the_journey_begins",
+        "hello_old_friend"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Khám phá & Favor",
+      "note_vi": "Hoàn thành các Favor, khám phá hết vùng, giết quạ Odin, giải phóng rồng, mở Muspelheim/Niflheim.",
+      "trophies": [
+        "darkness_and_fog",
+        "like_oil_and_water",
+        "quick_tempered",
+        "idunn_s_orchard",
+        "the_truth",
+        "treasure_hunter",
+        "unfinished_business",
+        "allfather_blinded",
+        "curator",
+        "dangerous_skies",
+        "worthy",
+        "primordial",
+        "path_of_the_zealot",
+        "why_fight_it",
+        "the_best_moves",
+        "beneath_the_surface",
+        "death_happened_here",
+        "trilingual"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Valkyrie & dọn dẹp",
+      "note_vi": "Nâng cấp trang bị rồi hạ 9 Valkyrie, hoàn thành Thử thách Muspelheim.",
+      "trophies": [
+        "father_and_son",
+        "fire_and_brimstone",
+        "chooser_of_the_slain",
+        "all_will_fall"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "father_and_son",
+      "name": "Father and Son",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "last_wish",
+      "name": "Last Wish",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Rải tro cốt của Faye – phá đảo.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "darkness_and_fog",
+      "name": "Darkness and Fog",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Lấy hết kho báu ở phòng trung tâm Workshop (Niflheim).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "fire_and_brimstone",
+      "name": "Fire and Brimstone",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Thử thách Muspelheim.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "like_oil_and_water",
+      "name": "Like Oil and Water",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Favor của Brok và Sindri.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "chooser_of_the_slain",
+      "name": "Chooser of the Slain",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ cả 9 Valkyrie.",
+      "tags": [],
+      "step": 3,
+      "counter": 9,
+      "tip_vi": "Trophy khó nhất; nâng trang bị đủ mạnh trước."
+    },
+    {
+      "id": "quick_tempered",
+      "name": "Quick Tempered",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa thanh Rage.",
+      "tags": [],
+      "step": 2,
+      "counter": 9
+    },
+    {
+      "id": "idunn_s_orchard",
+      "name": "Idunn's Orchard",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa máu.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_truth",
+      "name": "The Truth",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đọc mọi đền thờ Jötnar.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "treasure_hunter",
+      "name": "Treasure Hunter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đào mọi kho báu theo bản đồ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "unfinished_business",
+      "name": "Unfinished Business",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giúp mọi linh hồn lang thang.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "allfather_blinded",
+      "name": "Allfather Blinded",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giết mọi con quạ của Odin.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "curator",
+      "name": "Curator",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ hiện vật.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "dangerous_skies",
+      "name": "Dangerous Skies",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải phóng mọi con rồng.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "all_will_fall",
+      "name": "All Will Fall",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 1.000 kẻ địch.",
+      "tags": [],
+      "step": 3,
+      "counter": 1000
+    },
+    {
+      "id": "dwarven_ingenuity",
+      "name": "Dwarven Ingenuity",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp một món giáp.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "worthy",
+      "name": "Worthy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa rìu Leviathan.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_new_friend",
+      "name": "A New Friend",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Sống sót khỏi Rừng Phù thủy.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "feels_like_home",
+      "name": "Feels Like Home",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giúp tộc Light Elf trở về nhà.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "round_2",
+      "name": "Round 2",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giải cứu Atreus.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "past_haunts",
+      "name": "Past Haunts",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lái thuyền rời Helheim.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "twilight_beckons",
+      "name": "Twilight Beckons",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Baldur.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "primordial",
+      "name": "Primordial",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có bộ giáp Ancient.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "path_of_the_zealot",
+      "name": "Path of the Zealot",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có bộ giáp Traveler.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "why_fight_it",
+      "name": "Why Fight It?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa Blades of Chaos.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_best_moves",
+      "name": "The Best Moves",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một Runic Attack.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "nice_moves",
+      "name": "Nice Moves",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận một viên Runic Attack.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "troubling_consequences",
+      "name": "Troubling Consequences",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Magni và Modi.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "beneath_the_surface",
+      "name": "Beneath the Surface",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khám phá hết Hồ Chín Cõi.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "dragon_slayer",
+      "name": "Dragon Slayer",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ rồng trên núi.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "death_happened_here",
+      "name": "Death Happened Here",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khám phá hết Veithurgard.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "promise_fulfilled",
+      "name": "Promise Fulfilled",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chữa bệnh cho Atreus.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "enchanted",
+      "name": "Enchanted",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gắn bùa phép vào giáp.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "best_dressed",
+      "name": "Best Dressed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo trang phục cho Atreus.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_journey_begins",
+      "name": "The Journey Begins",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Bảo vệ nhà khỏi Kẻ lạ mặt.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "trilingual",
+      "name": "Trilingual",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học ngôn ngữ của Muspelheim và Niflheim.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "hello_old_friend",
+      "name": "Hello, Old Friend",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy lại Blades of Chaos.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    }
+  ]
+}

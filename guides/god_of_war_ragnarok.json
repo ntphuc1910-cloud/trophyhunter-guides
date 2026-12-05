@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "god_of_war_ragnarok",
+    "title": "God of War Ragnarök",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2022-11-09",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://pushsquare.com/guides/god-of-war-ragnarok-trophy-guide-all-trophies-and-how-to-unlock-the-platinum",
+      "https://www.powerpyx.com/god-of-war-ragnarok-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "God of War Ragnarok",
+      "GoW Ragnarok"
+    ]
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 50,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum gần như là 100% hoàn thành, một lần chơi, không có gì bỏ lỡ và độ khó không ảnh hưởng (40–50 giờ ở mức Story).",
+    "warnings_vi": [
+      "Không cần DLC Valhalla cho Platinum."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 4,
+      "silver": 15,
+      "bronze": 16,
+      "total": 36
+    },
+    "hidden_count": 11,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo cốt truyện (~20 giờ).",
+      "trophies": [
+        "how_it_started",
+        "spit_shine",
+        "spartan_ways",
+        "knock_off_the_rust",
+        "a_grizzly_encounter",
+        "blood_debt",
+        "backyard_brawl",
+        "root_of_the_problem",
+        "the_cauldron",
+        "off_the_leash",
+        "comeuppance",
+        "better_together",
+        "ragnarok"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "100% & Favor",
+      "note_vi": "Nhặt đồ sưu tầm, làm mọi Favor, săn ở Crater, hạ King Hrólf và Gná sau cốt truyện.",
+      "trophies": [
+        "the_bear_and_the_wolf",
+        "the_florist",
+        "the_librarian",
+        "the_curator",
+        "full_belly",
+        "phalanx",
+        "collector",
+        "dragon_slayer",
+        "how_it_s_going",
+        "funeral_for_a_friend",
+        "rebel_leader",
+        "new_friends",
+        "full_gufa",
+        "making_amends",
+        "it_was_a_good_day",
+        "invasive_species",
+        "besties",
+        "rightful_place",
+        "pure_of_hart",
+        "trials_by_fire",
+        "ready_for_commitment",
+        "grave_mistake",
+        "the_true_queen"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_bear_and_the_wolf",
+      "name": "The Bear and the Wolf",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_florist",
+      "name": "The Florist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hái một bông hoa ở mỗi cõi trong 9 cõi.",
+      "tags": [],
+      "step": 2,
+      "counter": 9,
+      "tip_vi": "Favor Nine Realms in Bloom."
+    },
+    {
+      "id": "the_librarian",
+      "name": "The Librarian",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ sách.",
+      "tags": [],
+      "step": 2,
+      "counter": 14
+    },
+    {
+      "id": "the_curator",
+      "name": "The Curator",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ hiện vật.",
+      "tags": [],
+      "step": 2,
+      "counter": 38
+    },
+    {
+      "id": "how_it_started",
+      "name": "How It Started",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trang bị một bùa phép (Enchantment).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "spit_shine",
+      "name": "Spit Shine",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp một món giáp.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "spartan_ways",
+      "name": "Spartan Ways",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Học mọi kiểu Spartan Rage.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "full_belly",
+      "name": "Full Belly",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Ăn đủ 15 táo Idunn và 15 sừng rượu Blood Mead.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Đều nằm trong rương Nornir (35 rương)."
+    },
+    {
+      "id": "knock_off_the_rust",
+      "name": "Knock off the Rust",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua một kỹ năng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_grizzly_encounter",
+      "name": "A Grizzly Encounter",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ con gấu Bjorn.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "blood_debt",
+      "name": "Blood Debt",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Thor (trận đầu).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "backyard_brawl",
+      "name": "Backyard Brawl",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Vanadis.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "root_of_the_problem",
+      "name": "Root of the Problem",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Níðhöggr.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_cauldron",
+      "name": "The Cauldron",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá vạc của Grýla.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "off_the_leash",
+      "name": "Off the Leash",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Garm.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "comeuppance",
+      "name": "Comeuppance",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Heimdall.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "better_together",
+      "name": "Better Together",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Hrist và Mist.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "phalanx",
+      "name": "Phalanx",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ 5 loại khiên.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "collector",
+      "name": "Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ thánh tích và chuôi kiếm.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 2,
+      "counter": 14,
+      "glitch_vi": "Có báo cáo lỗi không đếm đủ – kiểm tra lại các món chế tạo cần Lost Pages."
+    },
+    {
+      "id": "dragon_slayer",
+      "name": "Dragon Slayer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chế tạo bộ giáp Vảy Rồng.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Mở qua Favor For Vanaheim; không cần nâng cấp."
+    },
+    {
+      "id": "how_it_s_going",
+      "name": "How It's Going",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Sửa hoàn toàn bùa Yggdrasil.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần đủ ngọc Jewel of Yggdrasil."
+    },
+    {
+      "id": "funeral_for_a_friend",
+      "name": "Funeral for a Friend",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Dự tang lễ – Favor A Viking Funeral sau cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "rebel_leader",
+      "name": "Rebel Leader",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trả búa cho quân nổi dậy – Favor Spirit of Rebellion.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "new_friends",
+      "name": "New Friends",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy quả cầu cho Lunda – Favor The Mysterious Orb.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "full_gufa",
+      "name": "Full Gufa",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải phóng Hafgufa – Favor Secret of the Sands và Song of the Sands.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "making_amends",
+      "name": "Making Amends",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải phóng Lyngbakr – Favor The Weight of Chains.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "it_was_a_good_day",
+      "name": "It Was a Good Day",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lấy lại Mardoll – Favor Freya's Missing Peace.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "invasive_species",
+      "name": "Invasive Species",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi cuộc săn ở Crater.",
+      "tags": [],
+      "step": 2,
+      "counter": 9
+    },
+    {
+      "id": "besties",
+      "name": "Besties",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vuốt ve Speki và Svanna – Favor Animal Instincts.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "rightful_place",
+      "name": "Rightful Place",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trả đủ 6 Lindwyrm cho Ratatoskr.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "pure_of_hart",
+      "name": "Pure of Hart",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trả 4 con hươu bốn mùa – Favor A Stag for All Seasons.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "trials_by_fire",
+      "name": "Trials by Fire",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Thử thách Muspelheim.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần ghép đủ hai nửa hạt giống Muspelheim."
+    },
+    {
+      "id": "ready_for_commitment",
+      "name": "Ready for Commitment",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một bộ giáp (cấp 9).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "ragnarok",
+      "name": "Ragnarok",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Odin.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "grave_mistake",
+      "name": "Grave Mistake",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ King Hrólf.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Xuất hiện sau khi xong mọi bia mộ Berserker."
+    },
+    {
+      "id": "the_true_queen",
+      "name": "The True Queen",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ Gná.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Boss tùy chọn sau cốt truyện."
+    }
+  ]
+}

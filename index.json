@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T09:51:26Z",
+  "updated_at": "2026-12-05T10:38:22Z",
   "games": [
     {
       "id": "007_first_light",
@@ -57,6 +57,62 @@
       "aliases": []
     },
     {
+      "id": "elden_ring",
+      "title": "Elden Ring",
+      "file": "guides/elden_ring.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2022-02-25",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 3,
+        "silver": 14,
+        "bronze": 24,
+        "total": 42
+      },
+      "difficulty": 7,
+      "hours_estimate": 80,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": []
+    },
+    {
+      "id": "ghost_of_tsushima",
+      "title": "Ghost of Tsushima",
+      "file": "guides/ghost_of_tsushima.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2020-07-17",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 9,
+        "bronze": 40,
+        "total": 52
+      },
+      "difficulty": 3,
+      "hours_estimate": 50,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Ghost of Tsushima Director's Cut"
+      ]
+    },
+    {
       "id": "ghost_of_yotei",
       "title": "Ghost of Yōtei",
       "file": "guides/ghost_of_yotei.json",
@@ -82,6 +138,66 @@
       "np_communication_id": null,
       "aliases": [
         "Ghost of Yotei"
+      ]
+    },
+    {
+      "id": "god_of_war_2018",
+      "title": "God of War",
+      "file": "guides/god_of_war_2018.json",
+      "platforms": [
+        "PS4"
+      ],
+      "release_date": "2018-04-20",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 5,
+        "silver": 9,
+        "bronze": 22,
+        "total": 37
+      },
+      "difficulty": 4,
+      "hours_estimate": 35,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "God of War 2018",
+        "God of War 4",
+        "GoW 2018"
+      ]
+    },
+    {
+      "id": "god_of_war_ragnarok",
+      "title": "God of War Ragnarök",
+      "file": "guides/god_of_war_ragnarok.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2022-11-09",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 15,
+        "bronze": 16,
+        "total": 36
+      },
+      "difficulty": 4,
+      "hours_estimate": 50,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "God of War Ragnarok",
+        "GoW Ragnarok"
       ]
     },
     {
@@ -115,6 +231,35 @@
       ]
     },
     {
+      "id": "marvels_spider_man_2",
+      "title": "Marvel's Spider-Man 2",
+      "file": "guides/marvels_spider_man_2.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2023-10-20",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 17,
+        "bronze": 22,
+        "total": 42
+      },
+      "difficulty": 2,
+      "hours_estimate": 38,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Spider-Man 2",
+        "Spiderman 2"
+      ]
+    },
+    {
       "id": "marvels_wolverine",
       "title": "Marvel's Wolverine",
       "file": "guides/marvels_wolverine.json",
@@ -140,6 +285,35 @@
       "np_communication_id": null,
       "aliases": [
         "Wolverine"
+      ]
+    },
+    {
+      "id": "red_dead_redemption_2",
+      "title": "Red Dead Redemption 2",
+      "file": "guides/red_dead_redemption_2.json",
+      "platforms": [
+        "PS4"
+      ],
+      "release_date": "2018-10-26",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 3,
+        "silver": 4,
+        "bronze": 44,
+        "total": 52
+      },
+      "difficulty": 6,
+      "hours_estimate": 270,
+      "has_missable": true,
+      "online_required": true,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "RDR2",
+        "Red Dead 2"
       ]
     },
     {
@@ -170,6 +344,67 @@
         "Resident Evil 9",
         "RE9",
         "RE Requiem"
+      ]
+    },
+    {
+      "id": "tlou_part1",
+      "title": "The Last of Us Part I",
+      "file": "guides/tlou_part1.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2022-09-02",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 7,
+        "silver": 7,
+        "bronze": 14,
+        "total": 29
+      },
+      "difficulty": 3,
+      "hours_estimate": 25,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "TLOU Part 1",
+        "The Last of Us Remake",
+        "TLOU 1"
+      ]
+    },
+    {
+      "id": "tlou_part2",
+      "title": "The Last of Us Part II",
+      "file": "guides/tlou_part2.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2020-06-19",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 7,
+        "silver": 8,
+        "bronze": 10,
+        "total": 26
+      },
+      "difficulty": 3,
+      "hours_estimate": 30,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "TLOU Part 2",
+        "The Last of Us Part II Remastered",
+        "TLOU 2"
       ]
     }
   ]

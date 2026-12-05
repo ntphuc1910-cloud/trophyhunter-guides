@@ -1,0 +1,566 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "marvels_spider_man_2",
+    "title": "Marvel's Spider-Man 2",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2023-10-20",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.pushsquare.com/guides/marvels-spider-man-2-trophy-guide-all-trophies-and-how-to-get-the-platinum"
+    ],
+    "aliases": [
+      "Spider-Man 2",
+      "Spiderman 2"
+    ]
+  },
+  "platinum": {
+    "difficulty": 2,
+    "hours_estimate": 38,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dễ, một lần chơi, không bỏ lỡ và không có trophy độ khó. Sau cốt truyện vẫn làm được mọi hoạt động phụ và sưu tầm.",
+    "warnings_vi": [
+      "Hai trophy đếm số địch hạ gục sẽ khó hơn ở độ khó cao."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 17,
+      "bronze": 22,
+      "total": 42
+    },
+    "hidden_count": 9,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo 33 nhiệm vụ chính, làm hoạt động phụ trên đường.",
+      "trophies": [
+        "heal_the_world",
+        "leave_us_alone",
+        "the_great_hunt",
+        "medicine",
+        "another_way",
+        "i_quit",
+        "stylish",
+        "you_re_gonna_need_help",
+        "antidote",
+        "a_new_suit"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "100% các quận",
+      "note_vi": "Hoàn thành mọi hoạt động, sưu tầm, căn cứ Hunter, tổ Symbiote.",
+      "trophies": [
+        "dedicated",
+        "superior",
+        "to_the_max",
+        "kitted_out",
+        "behind_the_masks",
+        "amazing",
+        "data_collector",
+        "crimson_hour",
+        "exterminator",
+        "grains_of_sand",
+        "seek_and_destroy",
+        "friendly_neighborhood_spider_man",
+        "foundational",
+        "fully_loaded",
+        "brooklyn_pride",
+        "my_community",
+        "funky_wireless_protocols",
+        "home_run",
+        "just_let_go",
+        "you_know_what_to_do",
+        "a_new_adventure",
+        "co_signing",
+        "new_york_new_york"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Trophy kỹ năng",
+      "note_vi": "Các trophy combo, lượn, bắn tơ – làm bất cứ lúc nào.",
+      "trophies": [
+        "surge",
+        "evolved",
+        "armed_and_dangerous",
+        "slack_line",
+        "hang_ten",
+        "overdrive",
+        "soar",
+        "splat",
+        "resourceful"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "dedicated",
+      "name": "Dedicated",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "superior",
+      "name": "Superior",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 100% mọi quận.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "heal_the_world",
+      "name": "Heal the World",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "to_the_max",
+      "name": "To the Max",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp Gadget.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "kitted_out",
+      "name": "Kitted Out",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi bộ đồ có sẵn.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "behind_the_masks",
+      "name": "Behind the Masks",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Grand Finale\" (sau mọi Mysterium).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "amazing",
+      "name": "Amazing",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt cấp tối đa.",
+      "tags": [],
+      "step": 2,
+      "counter": 60
+    },
+    {
+      "id": "data_collector",
+      "name": "Data Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Target Identified\".",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "crimson_hour",
+      "name": "Crimson Hour",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"It Was Meant for Me\" – nhiệm vụ cuối chuỗi The Flame.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "exterminator",
+      "name": "Exterminator",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá mọi tổ Symbiote.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "grains_of_sand",
+      "name": "Grains of Sand",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ ký ức của Marko.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "leave_us_alone",
+      "name": "Leave Us Alone",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Don't Be Scared\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_great_hunt",
+      "name": "The Great Hunt",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Anything Can Be Broken\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "seek_and_destroy",
+      "name": "Seek and Destroy",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi căn cứ Hunter.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "friendly_neighborhood_spider_man",
+      "name": "Friendly Neighborhood Spider-Man",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi yêu cầu trên app FNSM.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "medicine",
+      "name": "Medicine",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"It Chose You\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "surge",
+      "name": "Surge",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dùng kỹ năng Symbiote 25 lần trong Symbiote Surge.",
+      "tags": [],
+      "step": 3,
+      "counter": 25,
+      "tip_vi": "Bật Surge bằng L3+R3."
+    },
+    {
+      "id": "foundational",
+      "name": "Foundational",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thí nghiệm EMF.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "evolved",
+      "name": "Evolved",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 100 địch bằng kỹ năng Evolved Venom (Miles).",
+      "tags": [],
+      "step": 3,
+      "counter": 100
+    },
+    {
+      "id": "armed_and_dangerous",
+      "name": "Armed and Dangerous",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 100 địch bằng kỹ năng Spider Arm (Peter).",
+      "tags": [],
+      "step": 3,
+      "counter": 100
+    },
+    {
+      "id": "another_way",
+      "name": "Another Way",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"No Escape\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "fully_loaded",
+      "name": "Fully Loaded",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp Suit Tech.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "brooklyn_pride",
+      "name": "Brooklyn Pride",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"A Gift\" – nhiệm vụ cuối Brooklyn Visions.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "my_community",
+      "name": "My Community",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Hard Bop\".",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "i_quit",
+      "name": "I Quit",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"This Isn't You\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "funky_wireless_protocols",
+      "name": "Funky Wireless Protocols",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi Spider-Bot.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "stylish",
+      "name": "Stylish",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trang bị một kiểu dáng bộ đồ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "slack_line",
+      "name": "Slack Line",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "25 lần hạ gục lén từ dây tơ.",
+      "tags": [],
+      "step": 3,
+      "counter": 25
+    },
+    {
+      "id": "hang_ten",
+      "name": "Hang Ten",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "30 động tác trên không liên tiếp không chạm đất.",
+      "tags": [],
+      "step": 3,
+      "counter": 30,
+      "tip_vi": "Đu dọc các đại lộ dài cạnh Central Park."
+    },
+    {
+      "id": "overdrive",
+      "name": "Overdrive",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Miles kéo 6+ địch cùng lúc bằng Reverse Flux.",
+      "tags": [],
+      "step": 3,
+      "counter": 6
+    },
+    {
+      "id": "home_run",
+      "name": "Home Run!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chạy quanh các gôn ở sân Big Apple Ballers.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "just_let_go",
+      "name": "Just Let Go",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Miles tìm chiếc cúp khoa học của Miles và Phin.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "you_know_what_to_do",
+      "name": "You Know What to Do",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Peter viếng mộ dì May.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "soar",
+      "name": "Soar",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lượn từ Financial District tới Astoria chỉ bằng Web Wings.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Được dùng luồng gió."
+    },
+    {
+      "id": "splat",
+      "name": "Splat",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thất bại một động tác trước khi tiếp đất.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Buông tơ, giữ Vuông rồi để nhân vật rơi xuống đất."
+    },
+    {
+      "id": "a_new_adventure",
+      "name": "A New Adventure",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giúp Howard (yêu cầu FNSM).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "resourceful",
+      "name": "Resourceful",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu tổng 10.000 Tech Parts.",
+      "tags": [],
+      "step": 3,
+      "counter": 10000
+    },
+    {
+      "id": "co_signing",
+      "name": "Co-Signing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Tech Stash (Prowler).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "you_re_gonna_need_help",
+      "name": "You're Gonna Need Help",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Surface Tension\" – nhiệm vụ đầu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "new_york_new_york",
+      "name": "New York, New York",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Photo Op.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "antidote",
+      "name": "Antidote",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Symbiote khi có trạng thái Anti-Venom.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_new_suit",
+      "name": "A New Suit",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Nhận Bộ đồ đen.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "elden_ring",
+    "title": "Elden Ring",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2022-02-25",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/elden-ring-trophy-guide-roadmap/"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 7,
+    "hours_estimate": 80,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum khó vừa (6–7/10), một lần chơi nếu backup save trước kết thúc. Gồm nhiều boss tùy chọn, sưu tầm vũ khí/bùa/phép huyền thoại và 3 kết thúc.",
+    "warnings_vi": [
+      "Có 5 trophy có thể bỏ lỡ: 3 kết thúc, Legendary Armaments và Lichdragon Fortissax.",
+      "Người chơi khác có thể thả đồ huyền thoại cho bạn nếu lỡ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 3,
+      "silver": 14,
+      "bronze": 24,
+      "total": 42
+    },
+    "hidden_count": 11,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Hành trình chính & boss",
+      "note_vi": "Hạ các boss chính và tùy chọn trên đường, khôi phục Great Rune, đốt Erdtree.",
+      "trophies": [
+        "shardbearer_godrick",
+        "shardbearer_radahn",
+        "shardbearer_morgott",
+        "shardbearer_rykard",
+        "shardbearer_malenia",
+        "shardbearer_mohg",
+        "maliketh_the_black_blade",
+        "hoarah_loux_the_warrior",
+        "dragonlord_placidusax",
+        "rennala_queen_of_the_full_moon",
+        "godskin_duo",
+        "fire_giant",
+        "dragonkin_soldier_of_nokstella",
+        "regal_ancestor_spirit",
+        "valiant_gargoyle",
+        "margit_the_fell_omen",
+        "red_wolf_of_radagon",
+        "godskin_noble",
+        "magma_wyrm_makar",
+        "godfrey_the_first_lord",
+        "mohg_the_omen",
+        "mimic_tear",
+        "loretta_knight_of_the_haligtree",
+        "astel_naturalborn_of_the_void",
+        "leonine_misbegotten",
+        "royal_knight_loretta",
+        "elemer_of_the_briar",
+        "ancestor_spirit",
+        "commander_niall",
+        "roundtable_hold",
+        "great_rune",
+        "erdtree_aflame"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Sưu tầm huyền thoại & nhiệm vụ NPC",
+      "note_vi": "Gom đủ vũ khí, bùa, phép, tro huyền thoại; làm chuỗi nhiệm vụ Ranni và Fia trước khi tới Farum Azula.",
+      "trophies": [
+        "god_slaying_armament",
+        "legendary_armaments",
+        "legendary_ashen_remains",
+        "legendary_sorceries_and_incantations",
+        "legendary_talismans",
+        "lichdragon_fortissax"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Ba kết thúc",
+      "note_vi": "Backup save trước trận cuối, lấy lần lượt cả 3 kết thúc.",
+      "trophies": [
+        "elden_ring",
+        "elden_lord",
+        "age_of_the_stars",
+        "lord_of_frenzied_flame"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "elden_ring",
+      "name": "Elden Ring",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "elden_lord",
+      "name": "Elden Lord",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Elden Lord.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Mỗi kết thúc khóa các kết thúc còn lại – backup save (USB/PS Plus) ngay trước khi chạm vào ngai/hành động cuối, rồi tải lại để lấy kết thúc khác."
+      }
+    },
+    {
+      "id": "age_of_the_stars",
+      "name": "Age of the Stars",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Age of the Stars.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ Ranni",
+        "how_to_avoid_vi": "Làm hết chuỗi nhiệm vụ của Ranni và không giết Renna/Ranni. Mỗi kết thúc khóa các kết thúc còn lại – backup save (USB/PS Plus) ngay trước khi chạm vào ngai/hành động cuối, rồi tải lại để lấy kết thúc khác."
+      }
+    },
+    {
+      "id": "lord_of_frenzied_flame",
+      "name": "Lord of Frenzied Flame",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Lord of Frenzied Flame.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Mỗi kết thúc khóa các kết thúc còn lại – backup save (USB/PS Plus) ngay trước khi chạm vào ngai/hành động cuối, rồi tải lại để lấy kết thúc khác."
+      }
+    },
+    {
+      "id": "shardbearer_godrick",
+      "name": "Shardbearer Godrick",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Godrick ở lâu đài Stormveil.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "shardbearer_radahn",
+      "name": "Shardbearer Radahn",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Radahn ở lâu đài Redmane.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "shardbearer_morgott",
+      "name": "Shardbearer Morgott",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Morgott ở Kinh đô Hoàng gia.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shardbearer_rykard",
+      "name": "Shardbearer Rykard",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Rykard ở Volcano Manor.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "shardbearer_malenia",
+      "name": "Shardbearer Malenia",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Malenia ở Haligtree – một trong những boss khó nhất.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "shardbearer_mohg",
+      "name": "Shardbearer Mohg",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Mohg ở cung điện Mohgwyn.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "maliketh_the_black_blade",
+      "name": "Maliketh the Black Blade",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Maliketh ở Farum Azula.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "hoarah_loux_the_warrior",
+      "name": "Hoarah Loux the Warrior",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Hoarah Loux ở ngai Elden.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "dragonlord_placidusax",
+      "name": "Dragonlord Placidusax",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Placidusax ở Farum Azula (tùy chọn, ẩn).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "god_slaying_armament",
+      "name": "God-Slaying Armament",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng một vũ khí lên tối đa.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Vũ khí thường +25, vũ khí đặc biệt +10."
+    },
+    {
+      "id": "legendary_armaments",
+      "name": "Legendary Armaments",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ 9 vũ khí huyền thoại.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 9,
+      "missable": {
+        "deadline_vi": "Khi Kinh đô bị biến đổi",
+        "how_to_avoid_vi": "Lấy Bolt of Gransax trong Kinh đô trước khi tới Farum Azula."
+      }
+    },
+    {
+      "id": "legendary_ashen_remains",
+      "name": "Legendary Ashen Remains",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ 6 tro triệu hồi huyền thoại.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "legendary_sorceries_and_incantations",
+      "name": "Legendary Sorceries and Incantations",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ 7 phép huyền thoại.",
+      "tags": [],
+      "step": 2,
+      "counter": 7
+    },
+    {
+      "id": "legendary_talismans",
+      "name": "Legendary Talismans",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ 8 bùa huyền thoại.",
+      "tags": [],
+      "step": 2,
+      "counter": 8
+    },
+    {
+      "id": "rennala_queen_of_the_full_moon",
+      "name": "Rennala, Queen of the Full Moon",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Rennala ở Học viện Raya Lucaria.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "lichdragon_fortissax",
+      "name": "Lichdragon Fortissax",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Fortissax qua chuỗi nhiệm vụ của Fia.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ Fia",
+        "how_to_avoid_vi": "Không giết Fia; hoàn thành chuỗi trước khi tới Farum Azula."
+      }
+    },
+    {
+      "id": "godskin_duo",
+      "name": "Godskin Duo",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ cặp Godskin ở Farum Azula.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "fire_giant",
+      "name": "Fire Giant",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Người khổng lồ lửa.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "dragonkin_soldier_of_nokstella",
+      "name": "Dragonkin Soldier of Nokstella",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss ở sông Ainsel.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "regal_ancestor_spirit",
+      "name": "Regal Ancestor Spirit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss ở Hallowhorn Grounds.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "valiant_gargoyle",
+      "name": "Valiant Gargoyle",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss ở sông Siofra.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "margit_the_fell_omen",
+      "name": "Margit, the Fell Omen",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Margit ở Stormhill.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "red_wolf_of_radagon",
+      "name": "Red Wolf of Radagon",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ sói đỏ ở Học viện.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "godskin_noble",
+      "name": "Godskin Noble",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Godskin Noble ở đền Eiglay.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "magma_wyrm_makar",
+      "name": "Magma Wyrm Makar",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ rồng dung nham ở Ruin-Strewn Precipice.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "godfrey_the_first_lord",
+      "name": "Godfrey, the First Lord",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Godfrey trong Kinh đô.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "mohg_the_omen",
+      "name": "Mohg, the Omen",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Mohg dưới cống Kinh đô.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "mimic_tear",
+      "name": "Mimic Tear",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Mimic Tear ở Nokron.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "loretta_knight_of_the_haligtree",
+      "name": "Loretta, Knight of the Haligtree",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Loretta ở Haligtree.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "astel_naturalborn_of_the_void",
+      "name": "Astel, Naturalborn of the Void",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Astel ở sông Ainsel.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "leonine_misbegotten",
+      "name": "Leonine Misbegotten",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss ở bán đảo Weeping.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "royal_knight_loretta",
+      "name": "Royal Knight Loretta",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Loretta ở Caria Manor.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "elemer_of_the_briar",
+      "name": "Elemer of the Briar",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Elemer ở lâu đài Shaded.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "ancestor_spirit",
+      "name": "Ancestor Spirit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss ở sông Siofra.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "commander_niall",
+      "name": "Commander Niall",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Niall ở lâu đài Sol.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "roundtable_hold",
+      "name": "Roundtable Hold",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tới Roundtable Hold.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chết dưới tay Margit hoặc nhận lời Melina khi nghỉ ở Site of Grace."
+    },
+    {
+      "id": "great_rune",
+      "name": "Great Rune",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khôi phục sức mạnh một Great Rune.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "erdtree_aflame",
+      "name": "Erdtree Aflame",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đốt cây Erdtree.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    }
+  ]
+}

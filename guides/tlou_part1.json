@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "tlou_part1",
+    "title": "The Last of Us Part I",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2022-09-02",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://pushsquare.com/guides/the-last-of-us-1-trophy-guide-all-trophies-and-how-to-get-the-platinum"
+    ],
+    "aliases": [
+      "TLOU Part 1",
+      "The Last of Us Remake",
+      "TLOU 1"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 25,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dễ, một lần chơi (gồm cả Left Behind), không có trophy độ khó – chơi mức dễ nhất cũng được. Không có gì bỏ lỡ vì có Chọn chương; phần lớn là nhặt đồ sưu tầm và vài tình huống đặc biệt.",
+    "warnings_vi": [
+      "Tải lại chương cũ sẽ khóa các chương sau – hãy save tay ở Epilogue trước khi dùng Chọn chương."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 7,
+      "silver": 7,
+      "bronze": 14,
+      "total": 29
+    },
+    "hidden_count": 2,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện + sưu tầm",
+      "note_vi": "Chơi Part 1 và Left Behind, nhặt hết mặt dây Firefly, truyện tranh, tài liệu, sách hướng dẫn, công cụ, bàn chế tạo; làm các tình huống đặc biệt khi đi qua.",
+      "trophies": [
+        "no_matter_what",
+        "don_t_go",
+        "look_for_the_light",
+        "endure_and_survive",
+        "chronicles",
+        "something_to_fight_for",
+        "combat_ready",
+        "master_of_unlocking",
+        "prepared_for_the_worst",
+        "sticky_fingers",
+        "sharpest_tool_in_the_shed",
+        "build_em_up_break_em_down",
+        "fallen_firefly",
+        "self_help",
+        "savage_starlight_fan",
+        "geared_up",
+        "in_memorium",
+        "lights_out",
+        "waterlogged",
+        "left_hanging",
+        "who_s_a_good_boy",
+        "nobody_s_perfect",
+        "brick_master",
+        "angel_knives",
+        "skillz",
+        "live_bait"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Dọn dẹp bằng Chọn chương",
+      "note_vi": "Bổ sung đồ còn thiếu, hội thoại tùy chọn và câu đùa của Ellie.",
+      "trophies": [
+        "it_can_t_be_for_nothing",
+        "getting_to_know_you",
+        "that_s_all_i_got"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "it_can_t_be_for_nothing",
+      "name": "It Can't Be for Nothing",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "no_matter_what",
+      "name": "No Matter What",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo Part 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "don_t_go",
+      "name": "Don't Go",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo Left Behind.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "look_for_the_light",
+      "name": "Look for the Light",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm đủ mặt dây chuyền Firefly.",
+      "tags": [
+        "grind"
+      ],
+      "step": 1,
+      "counter": 30
+    },
+    {
+      "id": "endure_and_survive",
+      "name": "Endure and Survive",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ truyện tranh.",
+      "tags": [],
+      "step": 1,
+      "counter": 13
+    },
+    {
+      "id": "chronicles",
+      "name": "Chronicles",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm đủ ghi chú và hiện vật.",
+      "tags": [
+        "grind"
+      ],
+      "step": 1,
+      "counter": 97
+    },
+    {
+      "id": "getting_to_know_you",
+      "name": "Getting to Know You",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi hội thoại tùy chọn.",
+      "tags": [],
+      "step": 2,
+      "counter": 60,
+      "tip_vi": "Nhấn Tam giác khi hiện gợi ý trò chuyện. Theo dõi trong Chọn chương."
+    },
+    {
+      "id": "that_s_all_i_got",
+      "name": "That's All I Got",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Nghe hết các câu đùa của Ellie.",
+      "tags": [],
+      "step": 2,
+      "counter": 6,
+      "tip_vi": "Một số câu phải đứng chờ đúng chỗ. Trophy chỉ đếm 3 câu cuối."
+    },
+    {
+      "id": "something_to_fight_for",
+      "name": "Something to Fight For",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm đủ sách hướng dẫn kỹ năng.",
+      "tags": [],
+      "step": 1,
+      "counter": 12
+    },
+    {
+      "id": "combat_ready",
+      "name": "Combat Ready",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng cấp tối đa một vũ khí.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Súng lục ổ quay là rẻ nhất."
+    },
+    {
+      "id": "master_of_unlocking",
+      "name": "Master of Unlocking",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi cửa khóa bằng dao găm (Shiv).",
+      "tags": [],
+      "step": 1,
+      "counter": 13
+    },
+    {
+      "id": "prepared_for_the_worst",
+      "name": "Prepared for the Worst",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm mọi bàn chế tạo vũ khí.",
+      "tags": [],
+      "step": 1,
+      "counter": 11
+    },
+    {
+      "id": "sticky_fingers",
+      "name": "Sticky Fingers",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi két sắt.",
+      "tags": [],
+      "step": 1,
+      "counter": 4
+    },
+    {
+      "id": "sharpest_tool_in_the_shed",
+      "name": "Sharpest Tool in the Shed",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm đủ bộ công cụ chế tạo.",
+      "tags": [],
+      "step": 1,
+      "counter": 5
+    },
+    {
+      "id": "build_em_up_break_em_down",
+      "name": "Build 'Em Up, Break 'Em Down",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng cấp rồi dùng gãy 5 loại vũ khí cận chiến.",
+      "tags": [],
+      "step": 1,
+      "counter": 5,
+      "tip_vi": "Gậy gỗ, gậy bóng chày, ống chì, dao rựa, rìu. Hai loại sắc xuất hiện ở khu Suburbs."
+    },
+    {
+      "id": "fallen_firefly",
+      "name": "Fallen Firefly",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một mặt dây Firefly.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "self_help",
+      "name": "Self Help",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một sách hướng dẫn.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "savage_starlight_fan",
+      "name": "Savage Starlight Fan",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một cuốn truyện tranh.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "geared_up",
+      "name": "Geared Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo đủ 6 loại vật phẩm.",
+      "tags": [],
+      "step": 1,
+      "counter": 6,
+      "tip_vi": "Bộ y tế, bom xăng, dao găm, nâng cấp cận chiến, bom đinh, bom khói."
+    },
+    {
+      "id": "in_memorium",
+      "name": "In Memorium",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt lại tờ ghi chú Frank vứt đi.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương High School Escape: nhặt thư, đợi Frank ném đi rồi nhặt lại. Lỡ thì chơi lại bằng Chọn chương."
+    },
+    {
+      "id": "lights_out",
+      "name": "Lights Out",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tắt đèn pha mà không bị phát hiện.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Escape the City, đoạn ban đêm cùng Henry. Lỡ thì chơi lại bằng Chọn chương."
+    },
+    {
+      "id": "waterlogged",
+      "name": "Waterlogged",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đi thiết bị dưới cống cùng Henry và Sam.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Sewers: chở Ellie qua rồi nhảy lên thật nhanh. Lỡ thì chơi lại bằng Chọn chương."
+    },
+    {
+      "id": "left_hanging",
+      "name": "Left Hanging",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Từ chối đập tay với Ellie.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Hydroelectric Dam, trên cây cầu – đừng bấm nút. Lỡ thì chơi lại bằng Chọn chương."
+    },
+    {
+      "id": "who_s_a_good_boy",
+      "name": "Who's a Good Boy?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vuốt ve chú chó Buckley.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Hydroelectric Dam khi Tommy dẫn đi tham quan. Lỡ thì chơi lại bằng Chọn chương."
+    },
+    {
+      "id": "nobody_s_perfect",
+      "name": "Nobody's Perfect",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tương tác với máy chơi Jak X.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Left Behind, khu trò chơi của Raja."
+    },
+    {
+      "id": "brick_master",
+      "name": "Brick Master",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng trò ném gạch.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Left Behind, Mallrats – save trước khi bắt đầu."
+    },
+    {
+      "id": "angel_knives",
+      "name": "Angel Knives",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng mini game của Black Fang mà không mất máu.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Máy The Turning ở Left Behind; cần Nobody's Perfect trước."
+    },
+    {
+      "id": "skillz",
+      "name": "Skillz",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng trò đấu súng nước.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Left Behind, chơi trốn tìm 3 ván thắng 2."
+    },
+    {
+      "id": "live_bait",
+      "name": "Live Bait",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dụ người nhiễm bệnh tấn công lũ cướp bằng gạch/chai.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chương Enemy of My Enemy, trong cửa hàng thể thao."
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "red_dead_redemption_2",
+    "title": "Red Dead Redemption 2",
+    "platforms": [
+      "PS4"
+    ],
+    "np_communication_id": null,
+    "release_date": "2018-10-26",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "RDR2",
+      "Red Dead 2"
+    ]
+  },
+  "platinum": {
+    "difficulty": 6,
+    "hours_estimate": 270,
+    "min_playthroughs": 1,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum rất dài (~240–300 giờ): 100% hoàn thành, 70 huy chương vàng nhiệm vụ và 17 trophy Red Dead Online. Có 4 trophy bỏ lỡ được trong Chương 2–4.",
+    "warnings_vi": [
+      "Dùng cheat sẽ khóa trophy.",
+      "Trophy Online cần PS Plus và tốn nhiều giờ lên cấp 50."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 3,
+      "silver": 4,
+      "bronze": 44,
+      "total": 52
+    },
+    "hidden_count": 10,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện (chú ý missable)",
+      "note_vi": "Giữ danh dự cao, làm hoạt động đồng đội, quyên góp, giao đồ trại trước hết Chương 4.",
+      "trophies": [
+        "back_in_the_mud",
+        "just_a_scratch",
+        "to_greener_pastures",
+        "settling_feuds",
+        "washed_ashore",
+        "no_traitors",
+        "third_time_lucky",
+        "redemption",
+        "cowboy_builder",
+        "endless_summer",
+        "lending_a_hand",
+        "friends_with_benefits",
+        "give_to_the_poor",
+        "errand_boy"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "100% & huy chương vàng",
+      "note_vi": "Sau Epilogue: dọn 100%, săn – nghiên cứu – lột da mọi loài, chơi lại nhiệm vụ lấy vàng.",
+      "trophies": [
+        "best_in_the_west",
+        "gold_rush",
+        "hobby_horse",
+        "breaking_and_entering",
+        "artificial_intelligence",
+        "take_from_the_rich",
+        "pony_up",
+        "extreme_personality",
+        "western_stranger",
+        "bountiful",
+        "collector_s_item",
+        "paying_respects",
+        "it_s_art",
+        "self_sufficient",
+        "skin_deep",
+        "zoologist",
+        "it_was_this_big",
+        "locked_and_loaded",
+        "grin_and_bear_it",
+        "trusty_steed"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Red Dead Online",
+      "note_vi": "Hoàn thành phần mở đầu online, nhiệm vụ, sự kiện, lên cấp 50.",
+      "trophies": [
+        "legend_of_the_west",
+        "breakout",
+        "series_major",
+        "gun_for_hire",
+        "eventful",
+        "buckle_up",
+        "the_real_deal",
+        "horses_for_courses",
+        "getting_started",
+        "notorious",
+        "all_s_fair",
+        "home_comforts",
+        "non_regulation",
+        "posse_up",
+        "master_craftsman",
+        "butchered",
+        "picked_to_perfection",
+        "strength_in_numbers"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "legend_of_the_west",
+      "name": "Legend of the West",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "back_in_the_mud",
+      "name": "Back in the Mud",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "just_a_scratch",
+      "name": "Just a Scratch",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Enter, Pursued by a Memory\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "to_greener_pastures",
+      "name": "To Greener Pastures",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "settling_feuds",
+      "name": "Settling Feuds",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "washed_ashore",
+      "name": "Washed Ashore",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 4.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "no_traitors",
+      "name": "No Traitors",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 5.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "third_time_lucky",
+      "name": "Third Time Lucky",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Goodbye, Dear Friend\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "redemption",
+      "name": "Redemption",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Red Dead Redemption\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "cowboy_builder",
+      "name": "Cowboy Builder",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"A New Jerusalem\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "endless_summer",
+      "name": "Endless Summer",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Epilogue.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "lending_a_hand",
+      "name": "Lending a Hand",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi nhiệm vụ phụ danh dự.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Chương 6",
+        "how_to_avoid_vi": "Chơi danh dự, đạt danh dự cấp 4 trước Chương 6."
+      }
+    },
+    {
+      "id": "best_in_the_west",
+      "name": "Best in the West",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt 100% hoàn thành.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "gold_rush",
+      "name": "Gold Rush",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt 70 huy chương vàng trong nhiệm vụ.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 70,
+      "tip_vi": "Trophy khó nhất; chơi lại nhiệm vụ, một lượt phải đạt mọi yêu cầu."
+    },
+    {
+      "id": "friends_with_benefits",
+      "name": "Friends With Benefits",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm một hoạt động cùng đồng đội ở mỗi Chương 2, 3, 4.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết Chương 4",
+        "how_to_avoid_vi": "Mỗi chương làm ít nhất một hoạt động cùng đồng đội."
+      }
+    },
+    {
+      "id": "hobby_horse",
+      "name": "Hobby Horse",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chơi đủ 4 trò bàn (poker, blackjack, domino, five finger fillet).",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chỉ cần bắt đầu chơi, không cần thắng."
+    },
+    {
+      "id": "breaking_and_entering",
+      "name": "Breaking and Entering",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy kho đồ ở 4 trang trại.",
+      "tags": [],
+      "step": 2,
+      "counter": 4
+    },
+    {
+      "id": "artificial_intelligence",
+      "name": "Artificial Intelligence",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khám phá số phận của Marco Dragic.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chuỗi Stranger ở Saint Denis."
+    },
+    {
+      "id": "take_from_the_rich",
+      "name": "Take From the Rich",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cướp hoặc lục được $250.",
+      "tags": [],
+      "step": 2,
+      "counter": 250
+    },
+    {
+      "id": "give_to_the_poor",
+      "name": "Give to the Poor",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Quyên góp $250 vào hòm trại.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 250,
+      "missable": {
+        "deadline_vi": "Trước khi hết Chương 4",
+        "how_to_avoid_vi": "Quyên góp dần trong các chương đầu."
+      }
+    },
+    {
+      "id": "pony_up",
+      "name": "Pony Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tiêu $5.000 ở cửa hàng.",
+      "tags": [],
+      "step": 2,
+      "counter": 5000,
+      "tip_vi": "Save rồi tải lại để lấy lại tiền."
+    },
+    {
+      "id": "extreme_personality",
+      "name": "Extreme Personality",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt danh dự tối đa hoặc tối thiểu.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "western_stranger",
+      "name": "Western Stranger",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 10 chuỗi nhiệm vụ Stranger.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "bountiful",
+      "name": "Bountiful",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bị truy nã $250 trong 3 ngày ở mọi bang.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Làm sau cốt truyện, cả New Austin."
+    },
+    {
+      "id": "collector_s_item",
+      "name": "Collector's Item",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một bộ sưu tầm.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Khắc đá (Rock Carvings) là nhanh nhất."
+    },
+    {
+      "id": "paying_respects",
+      "name": "Paying Respects",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mộ của 9 đồng đội.",
+      "tags": [],
+      "step": 2,
+      "counter": 9
+    },
+    {
+      "id": "errand_boy",
+      "name": "Errand Boy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao 5 món đồ trại yêu cầu.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 5,
+      "missable": {
+        "deadline_vi": "Trước khi hết Chương 4",
+        "how_to_avoid_vi": "Giao đồ theo yêu cầu của người trong trại từ Chương 2 đến 4."
+      }
+    },
+    {
+      "id": "it_s_art",
+      "name": "It's Art",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đặt tượng sóc.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Sau cốt truyện, tìm 6 chỗ ẩn."
+    },
+    {
+      "id": "self_sufficient",
+      "name": "Self Sufficient",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo 30 món khác nhau.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "skin_deep",
+      "name": "Skin Deep",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lột da mọi loài có thể lột.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "tip_vi": "Không cần động vật ở Guarma."
+    },
+    {
+      "id": "zoologist",
+      "name": "Zoologist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nghiên cứu mọi loài động vật.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "tip_vi": "Dùng ống nhòm, bấm R1."
+    },
+    {
+      "id": "it_was_this_big",
+      "name": "It was THIS Big!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Câu cá nặng từ 16 lb.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "locked_and_loaded",
+      "name": "Locked and Loaded",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp mọi bộ phận của một khẩu súng.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "grin_and_bear_it",
+      "name": "Grin and Bear it",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 18 con gấu khi bị gấu tấn công.",
+      "tags": [],
+      "step": 2,
+      "counter": 18,
+      "tip_vi": "Súng Carbine Repeater với đạn Express."
+    },
+    {
+      "id": "trusty_steed",
+      "name": "Trusty Steed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt độ gắn bó tối đa với ngựa.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Giữ một con ngựa suốt."
+    },
+    {
+      "id": "breakout",
+      "name": "Breakout",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành phần mở đầu Red Dead Online.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "series_major",
+      "name": "Series Major",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tham gia một loạt trận Series.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "gun_for_hire",
+      "name": "Gun For Hire",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận 10 nhiệm vụ tự do.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "eventful",
+      "name": "Eventful",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tham gia 5 sự kiện tự do.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "buckle_up",
+      "name": "Buckle Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt 5 khóa thắt lưng vàng.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "the_real_deal",
+      "name": "The Real Deal",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt MVP 3 lần.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 3,
+      "tip_vi": "Cần từ 4 người chơi."
+    },
+    {
+      "id": "horses_for_courses",
+      "name": "Horses for Courses",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sở hữu 5 con ngựa.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "getting_started",
+      "name": "Getting Started",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 10 online.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "notorious",
+      "name": "Notorious",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 50 online.",
+      "tags": [
+        "online",
+        "grind"
+      ],
+      "step": 3,
+      "counter": 50
+    },
+    {
+      "id": "all_s_fair",
+      "name": "All's Fair",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chặn nhiệm vụ tự do của posse đối thủ.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "home_comforts",
+      "name": "Home Comforts",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua 5 nâng cấp trại.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "non_regulation",
+      "name": "Non-Regulation",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo 25 viên đạn.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 25
+    },
+    {
+      "id": "posse_up",
+      "name": "Posse Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lập một posse cố định.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "master_craftsman",
+      "name": "Master Craftsman",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo 20 món không phải đạn.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "butchered",
+      "name": "Butchered",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bán 20 món cho người bán thịt.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "picked_to_perfection",
+      "name": "Picked to Perfection",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hái 25 cây.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 25
+    },
+    {
+      "id": "strength_in_numbers",
+      "name": "Strength in Numbers",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành nhiệm vụ tự do với posse từ 2 người.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    }
+  ]
+}
