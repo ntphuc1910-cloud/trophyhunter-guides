@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "astro_bot",
+    "title": "Astro Bot",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2024-09-06",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/astro-bot-trophy-guide-roadmap/"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 15,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum vui, không bỏ lỡ (có chọn màn sau cốt truyện), ~15 giờ. Khó nhất là The Golden Bot – cần đủ 120 mảnh ghép và 300 bot.",
+    "warnings_vi": [
+      "Không có save tay. Cần 15.000 xu để quay đủ 150 món ở Gatcha Lab – chơi lại màn để cày xu."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 17,
+      "bronze": 24,
+      "total": 44
+    },
+    "hidden_count": 1,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện & giải cứu",
+      "note_vi": "Đi 5 tinh vân, giải cứu bot, nhặt mảnh ghép, làm các trophy trong màn.",
+      "trophies": [
+        "unforgettable",
+        "solid_performance",
+        "doing_it_for_you",
+        "keep_it_cool",
+        "take_cover",
+        "a_lot_to_process",
+        "one_bot_down",
+        "monkey_see_monkey_rescue",
+        "tentacular_spectacular",
+        "fangs_very_much",
+        "nowhere_to_hide",
+        "back_to_the_nest",
+        "a_puzzling_start",
+        "what_is_he_saying",
+        "um_jammer_slammy",
+        "net_profit",
+        "eyes_of_the_all_father",
+        "the_lost_eggacy",
+        "what_a_trip",
+        "double_dug_in",
+        "time_to_cash_in",
+        "jumping_through_hoops"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Crash Site & dọn dẹp",
+      "note_vi": "Mở các khu ở Crash Site, Gatcha, chụp ảnh, các trophy tương tác với bot khách mời; Great Master Challenge.",
+      "trophies": [
+        "astro_nomical",
+        "lost_and_found",
+        "the_golden_bot",
+        "licence_to_spend",
+        "animal_attraction",
+        "splash_my_dash",
+        "time_for_a_change",
+        "monumental_achievement",
+        "first_prize",
+        "money_well_spent",
+        "strike_a_pose",
+        "singstars",
+        "thick_as_thieves",
+        "thaw_god_of_thunder",
+        "royally_stuck",
+        "let_s_twist_again",
+        "deep_pocket_dragon",
+        "ko",
+        "wall_buster",
+        "keep_it_together",
+        "bot_bot_revolution",
+        "at_the_top_of_my_game"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "astro_nomical",
+      "name": "Astro-nomical!",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "unforgettable",
+      "name": "Unforgettable!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lấy lại bộ nhớ của tàu mẹ – sau tinh vân Gorilla.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "solid_performance",
+      "name": "Solid Performance",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lấy lại SSD của tàu mẹ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "doing_it_for_you",
+      "name": "Doing It For You",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lấy lại GPU của tàu mẹ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "keep_it_cool",
+      "name": "Keep It Cool",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lấy lại quạt tản nhiệt.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "take_cover",
+      "name": "Take Cover!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lấy lại vỏ bảo vệ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_lot_to_process",
+      "name": "A Lot To Process",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Cứu CPU Kid – phá đảo.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "one_bot_down",
+      "name": "One Bot Down...",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải cứu bot đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "monkey_see_monkey_rescue",
+      "name": "Monkey See, Monkey Rescue",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu hết bot ở Gorilla Nebula.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "tentacular_spectacular",
+      "name": "Tentacular Spectacular",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu hết bot ở Tentacle System.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fangs_very_much",
+      "name": "Fangs Very Much!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu hết bot ở Serpent Starway.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "nowhere_to_hide",
+      "name": "Nowhere To Hide",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu hết bot ở Camo Cosmos.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "back_to_the_nest",
+      "name": "Back To The Nest",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu hết bot ở Feather Cluster.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "lost_and_found",
+      "name": "Lost And Found",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu hết bot ở Lost Galaxy (màn bí mật).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_golden_bot",
+      "name": "The Golden Bot",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Giải cứu Special Master Bot.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần đủ 120 mảnh ghép và 300 bot để xây tường ở Tượng Vàng, rồi hoàn thành Great Master Challenge."
+    },
+    {
+      "id": "a_puzzling_start",
+      "name": "A Puzzling Start",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt mảnh ghép đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "licence_to_spend",
+      "name": "Licence To Spend",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở Gatcha Lab.",
+      "tags": [],
+      "step": 2,
+      "counter": 16,
+      "tip_vi": "Cần 16 mảnh ghép."
+    },
+    {
+      "id": "animal_attraction",
+      "name": "Animal Attraction",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở Safari Park.",
+      "tags": [],
+      "step": 2,
+      "counter": 64,
+      "tip_vi": "Cần 64 mảnh ghép."
+    },
+    {
+      "id": "splash_my_dash",
+      "name": "Splash My Dash",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở gara Dual Speeder.",
+      "tags": [],
+      "step": 2,
+      "counter": 32,
+      "tip_vi": "Cần 32 mảnh ghép."
+    },
+    {
+      "id": "time_for_a_change",
+      "name": "Time For A Change",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở Phòng thay đồ.",
+      "tags": [],
+      "step": 2,
+      "counter": 48,
+      "tip_vi": "Cần 48 mảnh ghép."
+    },
+    {
+      "id": "monumental_achievement",
+      "name": "Monumental Achievement",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở Tượng Vàng.",
+      "tags": [],
+      "step": 2,
+      "counter": 120,
+      "tip_vi": "Cần đủ 120 mảnh ghép."
+    },
+    {
+      "id": "first_prize",
+      "name": "First Prize",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Quay được món Gatcha đầu tiên.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "money_well_spent",
+      "name": "Money Well Spent",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có 150 phần thưởng Gatcha.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 150,
+      "tip_vi": "Mỗi lượt 100 xu."
+    },
+    {
+      "id": "strike_a_pose",
+      "name": "Strike A Pose!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chụp ảnh ở điểm chụp ảnh.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Lấy máy ảnh ở Safari Park, dùng các điểm phát sáng xanh ở Crash Site."
+    },
+    {
+      "id": "singstars",
+      "name": "SingStars",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xem các bộ phận tàu cùng hát.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Sau cốt truyện, leo thang bên trái tàu PS5 rồi chờ."
+    },
+    {
+      "id": "what_is_he_saying",
+      "name": "What Is He Saying?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn nước vào mặt Papa Tree khi ông hát.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Màn Trunk of Funk (Tentacle System)."
+    },
+    {
+      "id": "um_jammer_slammy",
+      "name": "Um Jammer Slammy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Úp rổ trong màn Construction Derby.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Gorilla Nebula."
+    },
+    {
+      "id": "net_profit",
+      "name": "Net Profit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt bướm vàng.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Màn Apes On The Loose – đánh bụi cây xanh rồi bắt."
+    },
+    {
+      "id": "eyes_of_the_all_father",
+      "name": "Eyes Of The All-Father",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ cả 8 con quạ.",
+      "tags": [],
+      "step": 1,
+      "counter": 8,
+      "tip_vi": "Màn Bot of War (Tentacle System)."
+    },
+    {
+      "id": "the_lost_eggacy",
+      "name": "The Lost Eggacy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ 3 hiện vật quả trứng.",
+      "tags": [],
+      "step": 1,
+      "counter": 3,
+      "tip_vi": "Màn Dude Raiding (Serpent Starway)."
+    },
+    {
+      "id": "what_a_trip",
+      "name": "What A Trip!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 7 địch bằng Tripcaster trong một mạng.",
+      "tags": [],
+      "step": 1,
+      "counter": 7,
+      "tip_vi": "Màn Machine Learning (Feather Cluster)."
+    },
+    {
+      "id": "double_dug_in",
+      "name": "Double Dug-in",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ hai Wormy cùng lúc.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Màn Wormy Passage, dùng Froggy Gloves."
+    },
+    {
+      "id": "time_to_cash_in",
+      "name": "Time To Cash In!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trúng jackpot cả 4 máy đánh bạc.",
+      "tags": [],
+      "step": 1,
+      "counter": 4,
+      "tip_vi": "Màn Slo-Mo Casino, dùng năng lực Slo-Mo."
+    },
+    {
+      "id": "jumping_through_hoops",
+      "name": "Jumping Through Hoops",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhảy qua vòng.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Màn Bubbling Under, dùng năng lực chim cánh cụt gần đàn cá heo."
+    },
+    {
+      "id": "thick_as_thieves",
+      "name": "Thick As Thieves",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chụp ảnh bot Drake và Lara Croft cùng nhau.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "thaw_god_of_thunder",
+      "name": "Thaw, God of Thunder!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm Kratos đóng băng bằng chính rìu của anh ta.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần bot Kratos, Thor và món Campfire của Kratos ở Crash Site."
+    },
+    {
+      "id": "royally_stuck",
+      "name": "Royally Stuck",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bị quả bóng dính lăn qua người.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần bot The Prince và món Rolling Star; tát anh ta."
+    },
+    {
+      "id": "let_s_twist_again",
+      "name": "Let's Twist Again",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhảy cùng Crash Bandicoot.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Bấm Xuống cạnh Crash sau khi có món của anh ấy."
+    },
+    {
+      "id": "deep_pocket_dragon",
+      "name": "Deep-Pocket Dragon",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khiến Kazuma Kiryu rơi hết đồ.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần món Iconic Gate; tát liên tục."
+    },
+    {
+      "id": "ko",
+      "name": "KO!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cho Ryu và Ken đánh nhau.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Đứng giữa hai người ở Crash Site."
+    },
+    {
+      "id": "wall_buster",
+      "name": "Wall Buster",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá một bức tường bot.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "keep_it_together",
+      "name": "Keep It Together!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh văng một bot khỏi tháp mà tháp không đổ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "bot_bot_revolution",
+      "name": "Bot Bot Revolution",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhảy cùng 100 bot.",
+      "tags": [],
+      "step": 2,
+      "counter": 100,
+      "tip_vi": "Huýt sáo (Tam giác) rồi bấm Xuống."
+    },
+    {
+      "id": "at_the_top_of_my_game",
+      "name": "At The Top Of My Game",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Leo lên đỉnh tàu mẹ.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Sau 5 tinh vân, leo giàn giáo bên phải tàu PS5."
+    }
+  ]
+}

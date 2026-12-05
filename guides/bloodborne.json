@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "bloodborne",
+    "title": "Bloodborne",
+    "platforms": [
+      "PS4"
+    ],
+    "np_communication_id": null,
+    "release_date": "2015-03-24",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://powerpyx.com/guides/bloodborne.html",
+      "https://www.gamepressure.com/bloodborne/list-of-all-trophies/z7aad1"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 7,
+    "hours_estimate": 50,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum khó (7/10), ~50 giờ. Một lần chơi nếu backup save trước kết thúc để lấy cả 3 kết thúc; phải làm Chalice Dungeon tới boss Yharnam.",
+    "warnings_vi": [
+      "Không cần DLC The Old Hunters cho Platinum.",
+      "Kết thúc Childhood's Beginning cần ăn 3 Umbilical Cord trước trận Gehrman."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 6,
+      "silver": 7,
+      "bronze": 20,
+      "total": 34
+    },
+    "hidden_count": 3,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Hành trình chính & boss",
+      "note_vi": "Hạ boss, vào Cainhurst, Nightmare Lecture Building, Choir; nhặt vũ khí và công cụ thợ săn.",
+      "trophies": [
+        "cleric_beast",
+        "father_gascoigne",
+        "blood_starved_beast",
+        "vicar_amelia",
+        "the_witch_of_hemwick",
+        "shadow_of_yharnam",
+        "rom_the_vacuous_spider",
+        "the_one_reborn",
+        "micolash_host_of_the_nightmare",
+        "mergo_s_wet_nurse",
+        "darkbeast_paarl",
+        "amygdala",
+        "martyr_logarius",
+        "celestial_emissary",
+        "ebrietas_daughter_of_the_cosmos",
+        "blood_gem_contact",
+        "rune_contact",
+        "cainhurst",
+        "nightmare_lecture_building",
+        "the_choir",
+        "the_source_of_the_dream",
+        "rune_master",
+        "hunter_s_craft"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Chalice Dungeon",
+      "note_vi": "Lấy các chén thánh, tìm Blood Gem cấp 15+, hạ Yharnam, Pthumerian Queen.",
+      "trophies": [
+        "chalice_of_pthumeru",
+        "chalice_of_ailing_loran",
+        "chalice_of_isz",
+        "blood_gem_master",
+        "weapon_master",
+        "hunter_s_essence",
+        "yharnam_pthumerian_queen"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Ba kết thúc",
+      "note_vi": "Backup save trước Gehrman, lấy lần lượt 3 kết thúc.",
+      "trophies": [
+        "bloodborne",
+        "yharnam_sunrise",
+        "honoring_wishes",
+        "childhood_s_beginning"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "bloodborne",
+      "name": "Bloodborne",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "cleric_beast",
+      "name": "Cleric Beast",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Cleric Beast.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "father_gascoigne",
+      "name": "Father Gascoigne",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Father Gascoigne.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "blood_starved_beast",
+      "name": "Blood-starved Beast",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Blood-starved Beast.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "vicar_amelia",
+      "name": "Vicar Amelia",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Vicar Amelia.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_witch_of_hemwick",
+      "name": "The Witch of Hemwick",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ phù thủy Hemwick.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "shadow_of_yharnam",
+      "name": "Shadow of Yharnam",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Shadow of Yharnam.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "rom_the_vacuous_spider",
+      "name": "Rom, The Vacuous Spider",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Rom.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_one_reborn",
+      "name": "The One Reborn",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ The One Reborn.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "micolash_host_of_the_nightmare",
+      "name": "Micolash, Host of the Nightmare",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Micolash.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "mergo_s_wet_nurse",
+      "name": "Mergo's Wet Nurse",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Mergo's Wet Nurse.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "darkbeast_paarl",
+      "name": "Darkbeast Paarl",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Darkbeast Paarl.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "amygdala",
+      "name": "Amygdala",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Amygdala.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "martyr_logarius",
+      "name": "Martyr Logarius",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Martyr Logarius.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "celestial_emissary",
+      "name": "Celestial Emissary",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Celestial Emissary.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "ebrietas_daughter_of_the_cosmos",
+      "name": "Ebrietas, Daughter of the Cosmos",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Ebrietas.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "chalice_of_pthumeru",
+      "name": "Chalice of Pthumeru",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy chén thánh Pthumeru.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "chalice_of_ailing_loran",
+      "name": "Chalice of Ailing Loran",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy chén thánh Ailing Loran.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "chalice_of_isz",
+      "name": "Chalice of Isz",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy chén thánh Isz.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "blood_gem_contact",
+      "name": "Blood Gem Contact",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt Blood Gem đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "rune_contact",
+      "name": "Rune Contact",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt Caryll Rune đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "cainhurst",
+      "name": "Cainhurst",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vào lâu đài Cainhurst.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lấy thư mời Cainhurst Summons ở phòng khám đầu game, rồi đi xe ngựa ở Hemwick Charnel Lane."
+    },
+    {
+      "id": "nightmare_lecture_building",
+      "name": "Nightmare Lecture Building",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vào tòa giảng đường Byrgenwerth trong cơn ác mộng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_choir",
+      "name": "The Choir",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vào lãnh địa của Choir.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lấy Upper Cathedral Key ở Yahar'gul, mở cổng tháp Cathedral Ward."
+    },
+    {
+      "id": "the_source_of_the_dream",
+      "name": "The Source of the Dream",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm xưởng cũ bị bỏ hoang.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Sau khi hạ Blood-starved Beast."
+    },
+    {
+      "id": "blood_gem_master",
+      "name": "Blood Gem Master",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có Blood Gem cấp 15 trở lên.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Rơi ngẫu nhiên từ boss đầu dungeon Ailing Loran."
+    },
+    {
+      "id": "rune_master",
+      "name": "Rune Master",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có Caryll Rune quý hiếm (Formless Oedon).",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhảy qua cửa sổ sau thang máy Cathedral Ward."
+    },
+    {
+      "id": "weapon_master",
+      "name": "Weapon Master",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng một vũ khí lên +10.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Blood Rock là vật liệu khó kiếm nhất."
+    },
+    {
+      "id": "hunter_s_essence",
+      "name": "Hunter's Essence",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có đủ 26 vũ khí thợ săn.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 26,
+      "missable": {
+        "deadline_vi": "Một số vũ khí",
+        "how_to_avoid_vi": "Blade of Mercy và Burial Blade có thể lỡ – xem kỹ hướng dẫn; Burial Blade mua ở New Game+."
+      }
+    },
+    {
+      "id": "hunter_s_craft",
+      "name": "Hunter's Craft",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có đủ công cụ thợ săn đặc biệt.",
+      "tags": [],
+      "step": 1,
+      "counter": 9,
+      "tip_vi": "Gom trước khi hạ boss cuối."
+    },
+    {
+      "id": "yharnam_pthumerian_queen",
+      "name": "Yharnam, Pthumerian Queen",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ Yharnam ở tầng cuối Chalice Dungeon Pthumeru Ihyll.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "yharnam_sunrise",
+      "name": "Yharnam Sunrise",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Kết thúc: chấp nhận yêu cầu cuối của Gehrman.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Mỗi kết thúc khóa các kết thúc còn lại – backup save (USB/PS Plus) trước trận Gehrman."
+      }
+    },
+    {
+      "id": "honoring_wishes",
+      "name": "Honoring Wishes",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Kết thúc: hạ Gehrman.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Mỗi kết thúc khóa các kết thúc còn lại – backup save (USB/PS Plus) trước trận Gehrman."
+      }
+    },
+    {
+      "id": "childhood_s_beginning",
+      "name": "Childhood's Beginning",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Kết thúc: ăn 3 Umbilical Cord rồi hạ Gehrman và Moon Presence.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Ăn đủ 3 Umbilical Cord trước trận. Mỗi kết thúc khóa các kết thúc còn lại – backup save (USB/PS Plus) trước trận Gehrman."
+      }
+    }
+  ]
+}

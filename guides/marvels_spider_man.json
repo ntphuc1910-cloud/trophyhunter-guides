@@ -1,0 +1,677 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "marvels_spider_man",
+    "title": "Marvel's Spider-Man Remastered",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2018-09-07",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://powerpyx.com/marvels-spider-man-2018-trophy-guide-roadmap"
+    ],
+    "aliases": [
+      "Marvel's Spider-Man",
+      "Spider-Man Remastered"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 25,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dễ (khoảng 25 giờ), không bỏ lỡ và độ khó không ảnh hưởng. Phá đảo trước rồi dọn 100% các quận.",
+    "warnings_vi": [
+      "Đừng tiêu Challenge/Base Token tới khi đủ mua mọi bộ đồ. Mẹo: save tay, mua 15 nâng cấp gadget lấy trophy, tải lại save rồi mới mua bộ đồ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 10,
+      "bronze": 38,
+      "total": 51
+    },
+    "hidden_count": 8,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo 3 hồi (8–10 giờ).",
+      "trophies": [
+        "demons_emerge",
+        "the_six_assemble",
+        "end_game",
+        "knocking_down_kingpin",
+        "staying_positive",
+        "grounded",
+        "sting_and_smash",
+        "shock_and_awe",
+        "the_scientific_method",
+        "cat_s_out_of_the_bag"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "100% các quận",
+      "note_vi": "Ba lô, tháp, căn cứ, thử thách Taskmaster, trạm nghiên cứu, nhiệm vụ phụ.",
+      "trophies": [
+        "i_heart_manhattan",
+        "backpacker",
+        "cat_prints",
+        "inner_sanctuary",
+        "all_the_king_s_men",
+        "mercenary_tactics",
+        "back_in_the_slammer",
+        "neighbourhood_watch",
+        "schooled",
+        "amazing_coverage",
+        "short_fuse",
+        "fists_of_fury",
+        "ninja",
+        "spy_hunter",
+        "challenge_finder",
+        "r_d",
+        "tombstone_takedown",
+        "pigeon_hunter",
+        "friendly_neighbourhood_spider_man",
+        "with_great_power",
+        "hero_for_higher",
+        "sightseeing",
+        "lost_and_found",
+        "a_bit_of_a_fixer_upper",
+        "ace_the_base",
+        "master_of_masters"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Kỹ năng & mua sắm",
+      "note_vi": "Lên cấp 50 mở đủ kỹ năng, mua bộ đồ, các trophy hành động lẻ.",
+      "trophies": [
+        "be_greater",
+        "superior_spider_man",
+        "a_suit_for_all_seasons",
+        "science_ftw",
+        "wing_it",
+        "king_of_swing",
+        "and_stay_down",
+        "hug_it_out",
+        "spider_sensible",
+        "overdrive",
+        "born_to_ride",
+        "sticky_and_tricky",
+        "snappy_dresser",
+        "arachnophobia",
+        "spider_man_about_town"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "be_greater",
+      "name": "Be Greater",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "superior_spider_man",
+      "name": "Superior Spider-Man",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Mở đủ 33 kỹ năng.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần nhân vật cấp 50."
+    },
+    {
+      "id": "i_heart_manhattan",
+      "name": "I Heart Manhattan",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 100% mọi quận.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "backpacker",
+      "name": "Backpacker",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ ba lô.",
+      "tags": [],
+      "step": 2,
+      "counter": 55
+    },
+    {
+      "id": "cat_prints",
+      "name": "Cat Prints",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lần ra Black Cat.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Làm 11 lần mai phục Black Cat và nhiệm vụ \"Cat's Cradle\"."
+    },
+    {
+      "id": "inner_sanctuary",
+      "name": "Inner Sanctuary",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ mọi kho của băng Demons.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "all_the_king_s_men",
+      "name": "All the King's Men",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ mọi sào huyệt của Fisk.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "mercenary_tactics",
+      "name": "Mercenary Tactics",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ mọi tiền đồn Sable.",
+      "tags": [],
+      "step": 2,
+      "counter": 4
+    },
+    {
+      "id": "back_in_the_slammer",
+      "name": "Back in the Slammer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ mọi trại tù.",
+      "tags": [],
+      "step": 2,
+      "counter": 4
+    },
+    {
+      "id": "neighbourhood_watch",
+      "name": "Neighbourhood Watch",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi loại tội phạm trong một quận.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "5 vụ mỗi loại trong cùng một quận."
+    },
+    {
+      "id": "a_suit_for_all_seasons",
+      "name": "A Suit For All Seasons",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi bộ đồ.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Chỉ cần 23/27 bộ; dùng mẹo save ở thẻ Platinum."
+    },
+    {
+      "id": "schooled",
+      "name": "Schooled",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi nhiệm vụ Sinh viên bị tha hóa.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "amazing_coverage",
+      "name": "Amazing Coverage",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kích hoạt mọi tháp giám sát.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "short_fuse",
+      "name": "Short Fuse",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt hạng Spectacular trở lên ở thử thách bom Taskmaster.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Bắn tơ trúng quả bom khi đang bay."
+    },
+    {
+      "id": "fists_of_fury",
+      "name": "Fists of Fury",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Spectacular ở thử thách chiến đấu Taskmaster.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Spectacular ở thử thách lén lút Taskmaster.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "spy_hunter",
+      "name": "Spy Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Spectacular ở thử thách đuổi drone Taskmaster.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "challenge_finder",
+      "name": "Challenge Finder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Amazing trở lên ở cả 16 thử thách Taskmaster.",
+      "tags": [],
+      "step": 2,
+      "counter": 16
+    },
+    {
+      "id": "r_d",
+      "name": "R&D",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi trạm nghiên cứu.",
+      "tags": [],
+      "step": 2,
+      "counter": 17
+    },
+    {
+      "id": "demons_emerge",
+      "name": "Demons Emerge",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Hồi 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_six_assemble",
+      "name": "The Six Assemble",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Hồi 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "end_game",
+      "name": "End Game",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Hồi 3 – phá đảo.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "science_ftw",
+      "name": "Science FTW!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo 15 nâng cấp gadget.",
+      "tags": [],
+      "step": 3,
+      "counter": 15,
+      "tip_vi": "Mod bộ đồ không tính."
+    },
+    {
+      "id": "knocking_down_kingpin",
+      "name": "Knocking Down Kingpin",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Fisk.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "staying_positive",
+      "name": "Staying Positive",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Mister Negative.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "grounded",
+      "name": "Grounded",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Electro và Vulture.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "sting_and_smash",
+      "name": "Sting and Smash",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Scorpion và Rhino.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "tombstone_takedown",
+      "name": "Tombstone Takedown",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Tombstone.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Sau chuỗi nhiệm vụ phụ 3 phần."
+    },
+    {
+      "id": "shock_and_awe",
+      "name": "Shock and Awe",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Shocker.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "wing_it",
+      "name": "Wing It",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm bay 500 đàn bồ câu khi đu qua mái nhà.",
+      "tags": [],
+      "step": 3,
+      "counter": 500
+    },
+    {
+      "id": "king_of_swing",
+      "name": "King of Swing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một thử thách Traversal cấp 1.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "and_stay_down",
+      "name": "And Stay Down!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một thử thách Combat cấp 1.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "pigeon_hunter",
+      "name": "Pigeon Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt hết bồ câu của Howard.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Làm nhiệm vụ \"Helping Howard\" ở Chinatown trước."
+    },
+    {
+      "id": "hug_it_out",
+      "name": "Hug It Out",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng mìn tơ dính 10 cặp địch vào nhau.",
+      "tags": [],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "friendly_neighbourhood_spider_man",
+      "name": "Friendly Neighbourhood Spider-Man",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi nhiệm vụ phụ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_scientific_method",
+      "name": "The Scientific Method",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo nâng cấp đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "spider_sensible",
+      "name": "Spider-Sensible",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Né hoàn hảo 10 đòn.",
+      "tags": [],
+      "step": 3,
+      "counter": 10,
+      "tip_vi": "Mua kỹ năng Perfect Dodge."
+    },
+    {
+      "id": "overdrive",
+      "name": "Overdrive",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 10 xe khi rượt đuổi.",
+      "tags": [],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "with_great_power",
+      "name": "With Great Power…",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Viếng mộ chú Ben.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Góc tây bắc Harlem."
+    },
+    {
+      "id": "hero_for_higher",
+      "name": "Hero for Higher",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đứng trên đỉnh tháp Avengers.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "sightseeing",
+      "name": "Sightseeing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chụp đủ địa danh.",
+      "tags": [],
+      "step": 2,
+      "counter": 47
+    },
+    {
+      "id": "born_to_ride",
+      "name": "Born to Ride",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dịch chuyển bằng tàu điện 5 lần.",
+      "tags": [],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "sticky_and_tricky",
+      "name": "Sticky and Tricky",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nối 4 động tác trên không khác nhau trước khi tiếp đất.",
+      "tags": [],
+      "step": 3,
+      "counter": 4,
+      "tip_vi": "Mua kỹ năng Air Tricks."
+    },
+    {
+      "id": "snappy_dresser",
+      "name": "Snappy Dresser",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mặc 5 bộ đồ mới.",
+      "tags": [],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "arachnophobia",
+      "name": "Arachnophobia",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "75 lần hạ gục lén.",
+      "tags": [],
+      "step": 3,
+      "counter": 75
+    },
+    {
+      "id": "lost_and_found",
+      "name": "Lost and Found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 5 ba lô.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "spider_man_about_town",
+      "name": "Spider-Man About Town",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chào 10 người dân.",
+      "tags": [],
+      "step": 3,
+      "counter": 10,
+      "tip_vi": "Bấm Vuông khi đứng cạnh người dân."
+    },
+    {
+      "id": "cat_s_out_of_the_bag",
+      "name": "Cat's Out of the Bag",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt một món sưu tầm của Black Cat.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_bit_of_a_fixer_upper",
+      "name": "A Bit of a Fixer-Upper",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi dự án phòng thí nghiệm.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "ace_the_base",
+      "name": "Ace the Base",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi mục tiêu trong một căn cứ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "master_of_masters",
+      "name": "Master of Masters",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Taskmaster.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Mở sau khi xong cả 16 thử thách."
+    }
+  ]
+}

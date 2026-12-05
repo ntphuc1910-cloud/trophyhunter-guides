@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:38:32Z",
+  "updated_at": "2026-12-05T10:52:07Z",
   "games": [
     {
       "id": "007_first_light",
@@ -31,6 +31,58 @@
       ]
     },
     {
+      "id": "astro_bot",
+      "title": "Astro Bot",
+      "file": "guides/astro_bot.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2024-09-06",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 17,
+        "bronze": 24,
+        "total": 44
+      },
+      "difficulty": 3,
+      "hours_estimate": 15,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": []
+    },
+    {
+      "id": "bloodborne",
+      "title": "Bloodborne",
+      "file": "guides/bloodborne.json",
+      "platforms": [
+        "PS4"
+      ],
+      "release_date": "2015-03-24",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 6,
+        "silver": 7,
+        "bronze": 20,
+        "total": 34
+      },
+      "difficulty": 7,
+      "hours_estimate": 50,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": []
+    },
+    {
       "id": "crimson_desert",
       "title": "Crimson Desert",
       "file": "guides/crimson_desert.json",
@@ -55,6 +107,35 @@
       "ai_generated": false,
       "np_communication_id": null,
       "aliases": []
+    },
+    {
+      "id": "demons_souls",
+      "title": "Demon's Souls",
+      "file": "guides/demons_souls.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2020-11-12",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 5,
+        "silver": 9,
+        "bronze": 22,
+        "total": 37
+      },
+      "difficulty": 6,
+      "hours_estimate": 50,
+      "has_missable": true,
+      "online_required": true,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Demon's Souls Remake",
+        "Demon's Souls PS5"
+      ]
     },
     {
       "id": "elden_ring",
@@ -201,6 +282,37 @@
       ]
     },
     {
+      "id": "gta5",
+      "title": "Grand Theft Auto V",
+      "file": "guides/gta5.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2013-09-17",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 3,
+        "silver": 5,
+        "bronze": 42,
+        "total": 51
+      },
+      "difficulty": 5,
+      "hours_estimate": 150,
+      "has_missable": true,
+      "online_required": true,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "GTA V",
+        "GTA 5",
+        "Grand Theft Auto 5"
+      ]
+    },
+    {
       "id": "gta6",
       "title": "Grand Theft Auto VI",
       "file": "guides/gta6.json",
@@ -231,6 +343,36 @@
       ]
     },
     {
+      "id": "horizon_zero_dawn",
+      "title": "Horizon Zero Dawn",
+      "file": "guides/horizon_zero_dawn.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2017-02-28",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 5,
+        "bronze": 48,
+        "total": 56
+      },
+      "difficulty": 2,
+      "hours_estimate": 45,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Horizon Zero Dawn Remastered",
+        "Horizon Zero Dawn Complete Edition"
+      ]
+    },
+    {
       "id": "marvels_spider_man_2",
       "title": "Marvel's Spider-Man 2",
       "file": "guides/marvels_spider_man_2.json",
@@ -257,6 +399,36 @@
       "aliases": [
         "Spider-Man 2",
         "Spiderman 2"
+      ]
+    },
+    {
+      "id": "marvels_spider_man",
+      "title": "Marvel's Spider-Man Remastered",
+      "file": "guides/marvels_spider_man.json",
+      "platforms": [
+        "PS4",
+        "PS5"
+      ],
+      "release_date": "2018-09-07",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 10,
+        "bronze": 38,
+        "total": 51
+      },
+      "difficulty": 3,
+      "hours_estimate": 25,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Marvel's Spider-Man",
+        "Spider-Man Remastered"
       ]
     },
     {

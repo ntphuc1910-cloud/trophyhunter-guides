@@ -1,0 +1,742 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "horizon_zero_dawn",
+    "title": "Horizon Zero Dawn",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2017-02-28",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://powerpyx.com/horizon-zero-dawn-trophy-guide"
+    ],
+    "aliases": [
+      "Horizon Zero Dawn Remastered",
+      "Horizon Zero Dawn Complete Edition"
+    ]
+  },
+  "platinum": {
+    "difficulty": 2,
+    "hours_estimate": 45,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dễ, không bỏ lỡ và độ khó không ảnh hưởng. Chủ yếu là hoàn thành hoạt động thế giới mở và sưu tầm; khó nhất là đạt Blazing Sun ở cả 15 thử thách săn.",
+    "warnings_vi": [
+      "Bộ đếm headshot có thể lỗi – nếu không nổ, bắn thêm (có thể tới ~100) hoặc cài lại game.",
+      "Không cần DLC The Frozen Wilds."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 5,
+      "bronze": 48,
+      "total": 56
+    },
+    "hidden_count": 12,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Đi cốt truyện chính, lấy bộ giáp Shield-Weaver sớm (5 power cell) để dễ chơi.",
+      "trophies": [
+        "downed_23_grazer_dummies",
+        "first_modification",
+        "reached_level_10",
+        "first_tallneck_overridden",
+        "first_bandit_camp_cleared",
+        "first_core_overridden",
+        "first_corrupted_zone_cleared",
+        "first_vantage_found",
+        "first_metal_flower_found",
+        "first_banuk_figure_found",
+        "first_ancient_vessel_found",
+        "got_the_shield_weaver_outfit",
+        "followed_rost_s_teachings",
+        "defeated_the_sawtooth",
+        "triumphed_in_the_proving",
+        "fought_back_the_corruption",
+        "learned_of_the_ancient_past",
+        "crashed_the_eclipse_network",
+        "discovered_the_truth",
+        "broke_the_siege_of_all_mother",
+        "recovered_a_powerful_weapon",
+        "ended_the_war_machine_threat",
+        "victorious_with_the_war_chief",
+        "saved_meridian_from_its_foe"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Đồng minh, sưu tầm & hoạt động",
+      "note_vi": "Làm 11 nhiệm vụ phụ để có đủ đồng minh trước nhiệm vụ cuối, sưu tầm, Tallneck, Cauldron, trại cướp, vùng bị tha hóa.",
+      "trophies": [
+        "7_types_of_machine_overridden",
+        "all_acquisition_machines_killed",
+        "all_recon_machines_killed",
+        "all_combat_machines_killed",
+        "all_transport_machines_killed",
+        "reached_level_25",
+        "all_suns_at_one_ground",
+        "all_tallnecks_overridden",
+        "cleared_all_the_bandit_camps",
+        "all_cores_overridden",
+        "all_suns_at_all_grounds",
+        "all_corrupted_zones_cleared",
+        "all_machines_catalogued",
+        "all_vantages_found",
+        "all_metal_flowers_found",
+        "all_banuk_figures_found",
+        "all_ancient_vessels_found",
+        "all_allies_joined",
+        "aided_the_defectors",
+        "hunted_redmaw_with_talanah"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Thử thách săn & dọn dẹp",
+      "note_vi": "Mua vũ khí tím rồi đạt Blazing Sun mọi thử thách săn, lên cấp 50, các trophy chiến đấu.",
+      "trophies": [
+        "all_trophies_obtained",
+        "stealth_killed_10_machines",
+        "3_strikes_from_above",
+        "tore_off_10_components",
+        "10_vulnerable_machine_kills",
+        "tore_off_5_heavy_weapons",
+        "headshot_30_human_enemies",
+        "reached_level_40",
+        "reached_level_50",
+        "all_skills_learned",
+        "blazing_suns_at_one_ground",
+        "blazing_suns_at_all_grounds"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "all_trophies_obtained",
+      "name": "All trophies obtained",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "stealth_killed_10_machines",
+      "name": "Stealth killed 10 machines",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ám sát lén 10 cỗ máy.",
+      "tags": [],
+      "step": 3,
+      "counter": 10,
+      "tip_vi": "Mua Silent Strike, dụ bằng đá hoặc Lure Call."
+    },
+    {
+      "id": "3_strikes_from_above",
+      "name": "3 Strikes From Above",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "3 lần đâm từ trên cao xuống.",
+      "tags": [],
+      "step": 3,
+      "counter": 3
+    },
+    {
+      "id": "tore_off_10_components",
+      "name": "Tore off 10 components",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn rời 10 bộ phận máy.",
+      "tags": [],
+      "step": 3,
+      "counter": 10,
+      "tip_vi": "Dùng tên Tearblast."
+    },
+    {
+      "id": "10_vulnerable_machine_kills",
+      "name": "10 Vulnerable machine kills",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 10 máy khi đang bị trạng thái chúng yếu (cháy/đóng băng).",
+      "tags": [
+        "glitch"
+      ],
+      "step": 3,
+      "counter": 10,
+      "glitch_vi": "Có báo cáo bộ đếm lỗi."
+    },
+    {
+      "id": "tore_off_5_heavy_weapons",
+      "name": "Tore off 5 heavy weapons",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn rời 5 vũ khí hạng nặng.",
+      "tags": [],
+      "step": 3,
+      "counter": 5,
+      "tip_vi": "Cày Thunderjaw ở Sun Furrows bằng tên Tearblast."
+    },
+    {
+      "id": "7_types_of_machine_overridden",
+      "name": "7 types of machine overridden",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chiếm quyền 7 loại máy.",
+      "tags": [],
+      "step": 2,
+      "counter": 7,
+      "tip_vi": "Làm Cauldron để mở thêm loại override."
+    },
+    {
+      "id": "headshot_30_human_enemies",
+      "name": "Headshot 30 human enemies",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn trúng đầu 30 kẻ địch người.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 3,
+      "counter": 30,
+      "glitch_vi": "Bộ đếm có thể lỗi – có thể cần nhiều hơn 30."
+    },
+    {
+      "id": "downed_23_grazer_dummies",
+      "name": "Downed 23 Grazer dummies",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ đủ 23 hình nộm Grazer ở vùng Nora.",
+      "tags": [],
+      "step": 1,
+      "counter": 23
+    },
+    {
+      "id": "first_modification",
+      "name": "First Modification",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gắn một coil vũ khí hoặc weave trang phục.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "all_acquisition_machines_killed",
+      "name": "All Acquisition machines killed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ mỗi loại máy Acquisition một con.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "all_recon_machines_killed",
+      "name": "All Recon machines killed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ mỗi loại máy Recon một con.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "all_combat_machines_killed",
+      "name": "All Combat machines killed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ mỗi loại máy Combat một con.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "all_transport_machines_killed",
+      "name": "All Transport machines killed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ mỗi loại máy Transport một con.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "reached_level_10",
+      "name": "Reached level 10",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 10.",
+      "tags": [],
+      "step": 1,
+      "counter": 10
+    },
+    {
+      "id": "reached_level_25",
+      "name": "Reached level 25",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 25.",
+      "tags": [],
+      "step": 2,
+      "counter": 25
+    },
+    {
+      "id": "reached_level_40",
+      "name": "Reached level 40",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 40.",
+      "tags": [],
+      "step": 3,
+      "counter": 40
+    },
+    {
+      "id": "reached_level_50",
+      "name": "Reached level 50",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 50.",
+      "tags": [],
+      "step": 3,
+      "counter": 50,
+      "tip_vi": "Thử thách săn đạt Blazing Sun cho nhiều XP."
+    },
+    {
+      "id": "all_skills_learned",
+      "name": "All Skills learned",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học đủ 36 kỹ năng.",
+      "tags": [],
+      "step": 3,
+      "counter": 36
+    },
+    {
+      "id": "first_tallneck_overridden",
+      "name": "First Tallneck Overridden",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chiếm quyền Tallneck đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "first_bandit_camp_cleared",
+      "name": "First Bandit Camp cleared",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dọn trại cướp đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "first_core_overridden",
+      "name": "First Core Overridden",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chiếm lõi Cauldron đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "all_suns_at_one_ground",
+      "name": "All Suns at one Ground",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Half Sun trở lên cả 3 thử thách ở một bãi săn.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "blazing_suns_at_one_ground",
+      "name": "Blazing Suns at one Ground",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Blazing Sun cả 3 thử thách ở một bãi săn.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Mua vũ khí tím trước."
+    },
+    {
+      "id": "first_corrupted_zone_cleared",
+      "name": "First Corrupted Zone cleared",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dọn vùng bị tha hóa đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "all_tallnecks_overridden",
+      "name": "All Tallnecks Overridden",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chiếm quyền mọi Tallneck.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "cleared_all_the_bandit_camps",
+      "name": "Cleared all the Bandit Camps",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dọn mọi trại cướp.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "all_cores_overridden",
+      "name": "All Cores Overridden",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chiếm mọi lõi Cauldron.",
+      "tags": [],
+      "step": 2,
+      "counter": 4
+    },
+    {
+      "id": "all_suns_at_all_grounds",
+      "name": "All Suns at all Grounds",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt Half Sun trở lên ở mọi thử thách săn.",
+      "tags": [],
+      "step": 2,
+      "counter": 15
+    },
+    {
+      "id": "blazing_suns_at_all_grounds",
+      "name": "Blazing Suns at all Grounds",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt Blazing Sun ở cả 15 thử thách săn.",
+      "tags": [],
+      "step": 3,
+      "counter": 15,
+      "tip_vi": "Trophy khó nhất."
+    },
+    {
+      "id": "all_corrupted_zones_cleared",
+      "name": "All Corrupted Zones cleared",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dọn mọi vùng bị tha hóa.",
+      "tags": [],
+      "step": 2,
+      "counter": 11
+    },
+    {
+      "id": "all_machines_catalogued",
+      "name": "All machines catalogued",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Quét đủ 26 loại máy.",
+      "tags": [],
+      "step": 2,
+      "counter": 26
+    },
+    {
+      "id": "first_vantage_found",
+      "name": "First Vantage found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm Vantage đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "first_metal_flower_found",
+      "name": "First Metal Flower found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm hoa kim loại đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "first_banuk_figure_found",
+      "name": "First Banuk Figure found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm tượng Banuk đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "first_ancient_vessel_found",
+      "name": "First Ancient Vessel found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm bình cổ đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "all_vantages_found",
+      "name": "All Vantages found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi Vantage.",
+      "tags": [],
+      "step": 2,
+      "counter": 12,
+      "tip_vi": "Mua bản đồ từ thương nhân."
+    },
+    {
+      "id": "all_metal_flowers_found",
+      "name": "All Metal Flowers found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi hoa kim loại.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "all_banuk_figures_found",
+      "name": "All Banuk Figures found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi tượng Banuk.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "all_ancient_vessels_found",
+      "name": "All Ancient Vessels found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi bình cổ.",
+      "tags": [],
+      "step": 2,
+      "counter": 12
+    },
+    {
+      "id": "got_the_shield_weaver_outfit",
+      "name": "Got the Shield-Weaver outfit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy và mặc bộ giáp Shield-Weaver.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Thu 5 power cell; giáp gần như bất tử – nên lấy sớm."
+    },
+    {
+      "id": "followed_rost_s_teachings",
+      "name": "Followed Rost's teachings",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành bài học của Rost.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "defeated_the_sawtooth",
+      "name": "Defeated the Sawtooth",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Sawtooth.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "triumphed_in_the_proving",
+      "name": "Triumphed in the Proving",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chiến thắng trong cuộc thử thách Proving.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "fought_back_the_corruption",
+      "name": "Fought back the corruption",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đẩy lùi sự tha hóa.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "learned_of_the_ancient_past",
+      "name": "Learned of the ancient past",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Biết về quá khứ cổ đại.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "crashed_the_eclipse_network",
+      "name": "Crashed the Eclipse network",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá mạng lưới Eclipse.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "discovered_the_truth",
+      "name": "Discovered the truth",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Khám phá sự thật.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "broke_the_siege_of_all_mother",
+      "name": "Broke the siege of All-Mother",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá vòng vây núi All-Mother.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "recovered_a_powerful_weapon",
+      "name": "Recovered a powerful weapon",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy lại một vũ khí mạnh.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "all_allies_joined",
+      "name": "All allies joined",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có đủ mọi đồng minh trong trận cuối.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Làm 11 nhiệm vụ phụ liên quan trước khi bắt đầu nhiệm vụ cuối The Looming Shadow."
+    },
+    {
+      "id": "ended_the_war_machine_threat",
+      "name": "Ended the war machine threat",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Chấm dứt mối đe dọa của máy chiến tranh – phá đảo.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "victorious_with_the_war_chief",
+      "name": "Victorious with the War-Chief",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chiến thắng cùng Thủ lĩnh.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "saved_meridian_from_its_foe",
+      "name": "Saved Meridian from its foe",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cứu Meridian.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "aided_the_defectors",
+      "name": "Aided the defectors",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giúp nhóm đào ngũ.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ Traitor's Bounty và Queen's Gambit."
+    },
+    {
+      "id": "hunted_redmaw_with_talanah",
+      "name": "Hunted Redmaw with Talanah",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cùng Talanah săn Redmaw.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Hoàn thành chuỗi nhiệm vụ Hunter's Lodge."
+    }
+  ]
+}

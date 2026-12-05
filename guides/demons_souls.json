@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "demons_souls",
+    "title": "Demon's Souls",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2020-11-12",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/demons-souls-ps5-remake-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Demon's Souls Remake",
+      "Demon's Souls PS5"
+    ]
+  },
+  "platinum": {
+    "difficulty": 6,
+    "hours_estimate": 50,
+    "min_playthroughs": 2,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum khó vừa (5/10 nếu đã quen Soulsborne, ~7/10 nếu chưa), 2 lần chơi nếu dùng mẹo save. Gần như mọi trophy đều có thể bỏ lỡ; 2 trophy cần chơi online.",
+    "warnings_vi": [
+      "Chọn Providential Ring làm quà khởi đầu – cần cho trophy King of Rings.",
+      "Nhiều nhẫn, phép phụ thuộc World/Character Tendency – xem kỹ trước khi đi tiếp."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 5,
+      "silver": 9,
+      "bronze": 22,
+      "total": 37
+    },
+    "hidden_count": 1,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần 1 – boss & NPC",
+      "note_vi": "Hạ boss theo thứ tự khuyến nghị, cứu Yuria, Sage Freke, Saint Urbain; làm các thử thách boss đặc biệt.",
+      "trophies": [
+        "phalanx_s_trophy",
+        "tower_knight_s_trophy",
+        "penetrator_s_trophy",
+        "false_king_s_trophy",
+        "armor_spider_s_trophy",
+        "flamelurker_s_trophy",
+        "dragon_god_s_trophy",
+        "fool_s_idol_s_trophy",
+        "maneater_s_trophy",
+        "old_monk_s_trophy",
+        "adjudicator_s_trophy",
+        "old_hero_s_trophy",
+        "storm_king_s_trophy",
+        "leechmonger_s_trophy",
+        "dirty_colossus_trophy",
+        "maiden_astraea_s_trophy",
+        "one_shall_fall",
+        "brother_in_arms",
+        "fists_of_legend",
+        "time_for_rolling",
+        "not_fooled",
+        "one_shall_stand",
+        "may_you_be_unharmed",
+        "a_dash_of_sage",
+        "umbasa",
+        "worthy_of_the_sword",
+        "road_to_possibilities",
+        "witch_in_the_tower"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "NG+ & sưu tầm",
+      "note_vi": "Gom đủ nhẫn, phép, phép lành; Northern Regalia; các kết thúc.",
+      "trophies": [
+        "slayer_of_trophies",
+        "seekest_soul_power",
+        "one_of_the_few",
+        "legacy_of_the_kings",
+        "sage_s_trophy",
+        "saint_s_trophy",
+        "king_of_rings"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Online",
+      "note_vi": "Giúp người khác hạ boss và xâm nhập hạ một người chơi.",
+      "trophies": [
+        "return_to_form",
+        "unwelcome_guest"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "slayer_of_trophies",
+      "name": "Slayer of Trophies",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "phalanx_s_trophy",
+      "name": "Phalanx's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Phalanx.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Yếu với lửa."
+    },
+    {
+      "id": "tower_knight_s_trophy",
+      "name": "Tower Knight's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Tower Knight.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đánh mắt cá cho ngã rồi đánh đầu."
+    },
+    {
+      "id": "penetrator_s_trophy",
+      "name": "Penetrator's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Penetrator.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "false_king_s_trophy",
+      "name": "False King's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ False King.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "armor_spider_s_trophy",
+      "name": "Armor Spider's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Armor Spider.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "flamelurker_s_trophy",
+      "name": "Flamelurker's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Flamelurker.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Yếu với phép."
+    },
+    {
+      "id": "dragon_god_s_trophy",
+      "name": "Dragon God's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Dragon God.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Dùng cả hai nỏ lớn."
+    },
+    {
+      "id": "fool_s_idol_s_trophy",
+      "name": "Fool's Idol's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Fool's Idol.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Hạ kẻ đang cầu nguyện trước."
+    },
+    {
+      "id": "maneater_s_trophy",
+      "name": "Maneater's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ hai con Maneater.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "old_monk_s_trophy",
+      "name": "Old Monk's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Old Monk.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "adjudicator_s_trophy",
+      "name": "Adjudicator's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Adjudicator.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "old_hero_s_trophy",
+      "name": "Old Hero's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Old Hero.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Hắn bị mù – đi chậm hoặc đeo Thief's Ring."
+    },
+    {
+      "id": "storm_king_s_trophy",
+      "name": "Storm King's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Storm King.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Dùng kiếm Storm Ruler ở cuối đấu trường."
+    },
+    {
+      "id": "leechmonger_s_trophy",
+      "name": "Leechmonger's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Leechmonger.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Yếu với lửa."
+    },
+    {
+      "id": "dirty_colossus_trophy",
+      "name": "Dirty Colossus' Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Dirty Colossus.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "maiden_astraea_s_trophy",
+      "name": "Maiden Astraea's Trophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Maiden Astraea.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "return_to_form",
+      "name": "Return to Form",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giúp người khác hạ một boss.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "tip_vi": "Dùng Blue Eye Stone đặt dấu triệu hồi."
+    },
+    {
+      "id": "unwelcome_guest",
+      "name": "Unwelcome Guest",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xâm nhập và hạ một người chơi khác.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "tip_vi": "Dùng Black Eye Stone, phải ra đòn cuối."
+    },
+    {
+      "id": "one_shall_fall",
+      "name": "One Shall Fall",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Tower Knight mà không giết cung thủ.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận Tower Knight",
+        "how_to_avoid_vi": "Bỏ qua cung thủ, chỉ đánh boss."
+      }
+    },
+    {
+      "id": "brother_in_arms",
+      "name": "Brother-in-Arms",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Penetrator cùng Biorr.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận Penetrator",
+        "how_to_avoid_vi": "Cứu Biorr ở Inner Ward trước."
+      }
+    },
+    {
+      "id": "fists_of_legend",
+      "name": "Fists of Legend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Dragon God bằng Hands of God.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận Dragon God",
+        "how_to_avoid_vi": "Trang bị Hands of God khi đánh."
+      }
+    },
+    {
+      "id": "time_for_rolling",
+      "name": "Time for Rolling",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lăn né qua các loạt tên ở khu đầu Tower of Latria.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "not_fooled",
+      "name": "Not Fooled",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Fool's Idol mà không đánh trúng bản sao.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận Fool's Idol",
+        "how_to_avoid_vi": "Bản thật bắn tia linh hồn dày hơn."
+      }
+    },
+    {
+      "id": "one_shall_stand",
+      "name": "One Shall Stand",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Adjudicator mà không làm hắn ngã.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận Adjudicator",
+        "how_to_avoid_vi": "Chỉ đánh vào đầu."
+      }
+    },
+    {
+      "id": "may_you_be_unharmed",
+      "name": "May you be unharmed",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Maiden Astraea mà không giết Garl Vinland.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận Astraea",
+        "how_to_avoid_vi": "Bắn cung từ xa vào Astraea."
+      }
+    },
+    {
+      "id": "seekest_soul_power",
+      "name": "Seekest soul power",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Nhận sức mạnh của Old One ở kết thúc.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Backup save, lấy kết thúc này rồi tải lại để lấy kết thúc còn lại."
+      }
+    },
+    {
+      "id": "a_dash_of_sage",
+      "name": "A Dash of Sage",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu Sage Freke.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Prison of Hope",
+        "how_to_avoid_vi": "Lấy Special Key sau lưng kẻ đang cầu nguyện."
+      }
+    },
+    {
+      "id": "umbasa",
+      "name": "Umbasa",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu Saint Urbain.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Shrine of Storms",
+        "how_to_avoid_vi": "Patches đạp bạn xuống hố sau cầu thang khu 2."
+      }
+    },
+    {
+      "id": "worthy_of_the_sword",
+      "name": "Worthy of the Sword",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mang kiếm Makoto cho Satsuki.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Gặp Satsuki",
+        "how_to_avoid_vi": "Đừng trang bị Makoto khi nói chuyện, nếu không hắn tấn công."
+      }
+    },
+    {
+      "id": "road_to_possibilities",
+      "name": "Road to Possibilities",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đưa Searing Demon Soul cho thợ rèn Ed.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Sau khi hạ Flamelurker."
+    },
+    {
+      "id": "one_of_the_few",
+      "name": "One of the few",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có kiếm Istarelle.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "World Tendency",
+        "how_to_avoid_vi": "Đưa Valley of Defilement về Pure White trước."
+      }
+    },
+    {
+      "id": "witch_in_the_tower",
+      "name": "Witch in the Tower",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu Yuria.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Bản PS5 cần mặc đủ bộ Official, không chỉ mũ."
+    },
+    {
+      "id": "legacy_of_the_kings",
+      "name": "Legacy of the Kings",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có Northern Regalia.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Rèn từ ba món ở chỗ Ed."
+    },
+    {
+      "id": "sage_s_trophy",
+      "name": "Sage's Trophy",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có mọi phép thuật.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "saint_s_trophy",
+      "name": "Saint's Trophy",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có mọi phép lành (miracle).",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "king_of_rings",
+      "name": "King of Rings",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có mọi nhẫn.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "tip_vi": "Cần Providential Ring – chọn làm quà khởi đầu."
+    }
+  ]
+}

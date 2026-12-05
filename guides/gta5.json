@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "gta5",
+    "title": "Grand Theft Auto V",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2013-09-17",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/gta-v-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "GTA V",
+      "GTA 5",
+      "Grand Theft Auto 5"
+    ]
+  },
+  "platinum": {
+    "difficulty": 5,
+    "hours_estimate": 150,
+    "min_playthroughs": 1,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dài (~150 giờ): 50–60 giờ chơi đơn + hơn 100 giờ GTA Online (17 trophy online, cấp 100). Có 6 trophy bỏ lỡ được. Dùng cheat sẽ khóa trophy.",
+    "warnings_vi": [
+      "Luôn giữ save tay; chọn kết thúc C để không mất trophy của Trevor."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 3,
+      "silver": 5,
+      "bronze": 42,
+      "total": 51
+    },
+    "hidden_count": 11,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện (chú ý missable)",
+      "note_vi": "Làm Three Man Army trước 5 nhiệm vụ cuối; giữ cơ hội Altruist và bắt tội phạm sống; chọn kết thúc C.",
+      "trophies": [
+        "welcome_to_los_santos",
+        "a_friendship_resurrected",
+        "a_fair_day_s_pay",
+        "the_moment_of_truth",
+        "to_live_or_die_in_los_santos",
+        "diamond_hard",
+        "subversive",
+        "blitzed",
+        "small_town_big_job",
+        "the_government_gimps",
+        "the_big_one",
+        "three_man_army",
+        "altruist_acolyte",
+        "wanted_alive_or_alive"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "100% & huy chương vàng",
+      "note_vi": "Sưu tầm, hoạt động, Strangers & Freaks, 70 huy chương vàng, mở bản đồ.",
+      "trophies": [
+        "solid_gold_baby",
+        "career_criminal",
+        "san_andreas_sightseer",
+        "all_s_fare_in_love_and_war",
+        "tp_industries_arms_race",
+        "multi_disciplined",
+        "from_beyond_the_stars",
+        "a_mystery_solved",
+        "waste_management",
+        "red_mist",
+        "show_off",
+        "kifflom",
+        "out_of_your_depth",
+        "a_lot_of_cheddar",
+        "trading_pure_alpha",
+        "pimp_my_sidearm",
+        "los_santos_customs",
+        "close_shave"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "GTA Online",
+      "note_vi": "Lên cấp 100 và các hoạt động online.",
+      "trophies": [
+        "los_santos_legend",
+        "off_the_plane",
+        "three_bit_gangster",
+        "making_moves",
+        "above_the_law",
+        "numero_uno",
+        "the_midnight_club",
+        "unnatural_selection",
+        "backseat_driver",
+        "run_like_the_wind",
+        "clean_sweep",
+        "decorated",
+        "stick_up_kid",
+        "enjoy_your_stay",
+        "crew_cut",
+        "full_refund",
+        "dialling_digits",
+        "american_dream",
+        "a_new_perspective"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "los_santos_legend",
+      "name": "Los Santos Legend",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "welcome_to_los_santos",
+      "name": "Welcome to Los Santos",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành nhiệm vụ \"Franklin and Lamar\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_friendship_resurrected",
+      "name": "A Friendship Resurrected",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Fame or Shame\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_fair_day_s_pay",
+      "name": "A Fair Day's Pay",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Caida Libre\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_moment_of_truth",
+      "name": "The Moment of Truth",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Bury the Hatchet\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "to_live_or_die_in_los_santos",
+      "name": "To Live or Die in Los Santos",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành nhiệm vụ cuối.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Chọn kết thúc C (Deathwish) ở nhiệm vụ cuối để còn làm được sau cốt truyện."
+    },
+    {
+      "id": "diamond_hard",
+      "name": "Diamond Hard",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"The Jewel Store Job\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "subversive",
+      "name": "Subversive",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"The Merryweather Heist\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "blitzed",
+      "name": "Blitzed",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"Blitz Play\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "small_town_big_job",
+      "name": "Small Town, Big Job",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"The Paleto Score\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_government_gimps",
+      "name": "The Government Gimps",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"The Bureau Raid\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_big_one",
+      "name": "The Big One!",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành \"The Big Score\".",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "solid_gold_baby",
+      "name": "Solid Gold, Baby!",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt 70 huy chương vàng nhiệm vụ.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 70,
+      "tip_vi": "Nhiệm vụ Strangers & Freaks ngắn hơn."
+    },
+    {
+      "id": "career_criminal",
+      "name": "Career Criminal",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt 100% hoàn thành.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "san_andreas_sightseer",
+      "name": "San Andreas Sightseer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Khám phá ~95% bản đồ.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Bay máy bay phản lực; vùng biển cũng tính."
+    },
+    {
+      "id": "all_s_fare_in_love_and_war",
+      "name": "All's Fare in Love and War",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua Downtown Cab Co. và chở một khách riêng.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "tp_industries_arms_race",
+      "name": "TP Industries Arms Race",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua sân bay McKenzie và làm 10 nhiệm vụ buôn lậu (Trevor).",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 10,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Chọn kết thúc C (Deathwish) ở nhiệm vụ cuối để còn làm được sau cốt truyện."
+      }
+    },
+    {
+      "id": "multi_disciplined",
+      "name": "Multi-Disciplined",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt huy chương vàng ở mỗi loại sở thích/giải trí.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Trường bắn là khó nhất."
+    },
+    {
+      "id": "from_beyond_the_stars",
+      "name": "From Beyond the Stars",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt và trả đủ mảnh tàu vũ trụ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_mystery_solved",
+      "name": "A Mystery, Solved",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 50 mảnh thư rồi hoàn thành nhiệm vụ \"Killer\".",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "waste_management",
+      "name": "Waste Management",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua bến tàu cũ và vớt hết chất thải hạt nhân.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "red_mist",
+      "name": "Red Mist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 5 Rampage (Trevor).",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 5,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Chọn kết thúc C (Deathwish) ở nhiệm vụ cuối để còn làm được sau cốt truyện."
+      }
+    },
+    {
+      "id": "show_off",
+      "name": "Show Off",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi cú nhảy stunt.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "kifflom",
+      "name": "Kifflom!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi Epsilon (Michael).",
+      "tags": [
+        "missable",
+        "glitch"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Kết thúc game",
+        "how_to_avoid_vi": "Chọn kết thúc C (Deathwish) ở nhiệm vụ cuối để còn làm được sau cốt truyện."
+      },
+      "glitch_vi": "Có rủi ro lỗi ở bước 7."
+    },
+    {
+      "id": "three_man_army",
+      "name": "Three Man Army",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sống sót 3 phút ở mức truy nã 3 sao với cả ba nhân vật.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước 5 nhiệm vụ cuối",
+        "how_to_avoid_vi": "Làm trước khi vào chuỗi nhiệm vụ cuối của cốt truyện."
+      }
+    },
+    {
+      "id": "out_of_your_depth",
+      "name": "Out of Your Depth",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bị cá mập giết.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Bơi ra vùng nước sâu và chờ."
+    },
+    {
+      "id": "altruist_acolyte",
+      "name": "Altruist Acolyte",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chở một người quá giang tới giáo phái Altruist (Trevor).",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Số lần có hạn",
+        "how_to_avoid_vi": "Save tay trước; đừng chở mọi người quá giang về nhà."
+      }
+    },
+    {
+      "id": "a_lot_of_cheddar",
+      "name": "A Lot of Cheddar",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tiêu tổng 200 triệu $ cho cả ba nhân vật.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Mua bán cổ phiếu LCN nhanh."
+    },
+    {
+      "id": "trading_pure_alpha",
+      "name": "Trading Pure Alpha",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bán cổ phiếu có lãi.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "pimp_my_sidearm",
+      "name": "Pimp My Sidearm",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Độ full một khẩu súng lục.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "wanted_alive_or_alive",
+      "name": "Wanted: Alive or Alive",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao một mục tiêu tiền thưởng còn sống (Trevor).",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Số lần có hạn",
+        "how_to_avoid_vi": "Làm choáng hoặc đánh nhẹ, đừng giết; save tay trước."
+      }
+    },
+    {
+      "id": "los_santos_customs",
+      "name": "Los Santos Customs",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Độ full xe Weeny Issi.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "close_shave",
+      "name": "Close Shave",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách bay dưới cầu và Knife Flight.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "off_the_plane",
+      "name": "Off the Plane",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành phần mở đầu GTA Online.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "three_bit_gangster",
+      "name": "Three-Bit Gangster",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 25 online.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 25
+    },
+    {
+      "id": "making_moves",
+      "name": "Making Moves",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 50 online.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 50
+    },
+    {
+      "id": "above_the_law",
+      "name": "Above the Law",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 100 online.",
+      "tags": [
+        "online",
+        "grind"
+      ],
+      "step": 3,
+      "counter": 100
+    },
+    {
+      "id": "numero_uno",
+      "name": "Numero Uno",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng 15 kiểu trận đối kháng.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 15
+    },
+    {
+      "id": "the_midnight_club",
+      "name": "The Midnight Club",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng 5 cuộc đua bằng xe tự độ.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "unnatural_selection",
+      "name": "Unnatural Selection",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sống sót đủ 10 đợt Survival.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "backseat_driver",
+      "name": "Backseat Driver",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng một cuộc đua Rally với vai trò lái phụ.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "run_like_the_wind",
+      "name": "Run Like The Wind",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sống sót 24 giờ trong game khi bị treo thưởng.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "clean_sweep",
+      "name": "Clean Sweep",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Gang Attack không chết, hạ 10+ địch.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "decorated",
+      "name": "Decorated",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt 30 giải Platinum Award.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 30
+    },
+    {
+      "id": "stick_up_kid",
+      "name": "Stick Up Kid",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cướp đủ 20 cửa hàng.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "enjoy_your_stay",
+      "name": "Enjoy Your Stay",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 10 hoạt động ở Los Santos.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "crew_cut",
+      "name": "Crew Cut",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một Job cùng thành viên Crew.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "full_refund",
+      "name": "Full Refund",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ kẻ cướp do Lamar sai tới.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "dialling_digits",
+      "name": "Dialling Digits",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gọi trực thăng hỗ trợ của Merryweather.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "american_dream",
+      "name": "American Dream",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sở hữu căn hộ, gara và xe có bảo hiểm.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "a_new_perspective",
+      "name": "A New Perspective",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chơi 15 giờ ở góc nhìn thứ nhất.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 15
+    }
+  ]
+}
