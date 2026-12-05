@@ -1,4 +1,4 @@
-"""Đợt 5: bom tấn 2025–2026 (phần A): Saros, Pragmata, Nioh 3, Silent Hill f."""
+"""Đợt 5: bom tấn 2025–2026: Saros, Pragmata, Nioh 3, Silent Hill f, Kingdom Come Deliverance II, Onimusha: Way of the Sword."""
 from guidelib import build, S, P
 
 # ------------------------------------------------------------------ Saros
@@ -243,3 +243,132 @@ build("silent_hill_f", "Silent Hill f", "2025-09-25", P(
 3|B|Good Intentions…|Tìm 3 trang Clinical Trial.|c=3~m=Lần ghé Ebisugaoka thứ 5, mỗi lượt một trang.;;Nhặt ở mỗi lượt.
 """, ["https://www.powerpyx.com/silent-hill-f-trophy-guide-roadmap/"],
     platforms=("PS5",), aliases=["SILENT HILL f"], expect=(1, 1, 9, 46))
+
+# ------------------------------------------------------------------ Kingdom Come: Deliverance II
+build("kcd2", "Kingdom Come: Deliverance II", "2025-02-04", P(
+    5, 200, 1, False, False,
+    "Dễ vừa nhưng cực dài (khoảng 200 giờ), độ khó không ảnh hưởng. Nhiều trophy bỏ lỡ theo nhiệm vụ; game giữ save vĩnh viễn ở đầu mỗi nhiệm vụ chính.",
+    ["Điểm không quay lại: rời vùng Trosky sau MQ8 (Necessary Evil), vùng Kuttenberg ở MQ24 (Oratores).",
+     "Lent: cả cốt truyện không ăn thịt, không giết thú (Overkill bắn thỏ làm hỏng Lent, để sau).",
+     "Been There, Done That: hoàn thành khoảng 90% nhiệm vụ, không để nhiệm vụ thất bại (thất bại thì tải lại).",
+     "Hardcore Mode (DLC) có trophy riêng, cần lần chơi riêng."]), [
+    S(1, "Vùng Trosky", "Làm hết nội dung phụ trước MQ8."),
+    S(2, "Vùng Kuttenberg", "Làm hết nội dung phụ trước MQ24; giữ Lent và không làm hỏng nhiệm vụ."),
+    S(3, "Sau cốt truyện", "Overkill và trophy giết thú, tải save trước MQ24 hoặc đi tự do để dọn phần còn lại."),
+], """
+3|P|Kingdom Came|Mở khóa tất cả trophy còn lại.
+1|B|Déjà Vu|Đánh thắng Capon khi tập kiếm.|m=MQ2.;;Lưu trước khi tập kiếm.
+1|S|Silence is Golden|Giữ im lặng về Semine trong MQ8.|h~m=Lựa chọn thoại MQ8.;;Không khai ra Semine.
+1|B|Vengeance|Giết Istvan Toth.|h
+2|S|New Horizons|Tới vùng Kuttenberg.|h
+3|B|High Noon|Bắn hạ địch cầm súng bằng súng.
+3|B|Bohemian Sniper|Headshot tầm xa bằng nỏ một tên cướp.
+3|S|Overkill|Bắn một con thỏ bằng súng.|t=Làm hỏng Lent: để sau khi phá đảo.
+1|B|Fancy Fighting|Hạ địch bằng combo.
+1|B|Lights Out|Hạ lén một lính gác đang lùng sục.
+3|B|Hic-Hic-Boom|Pha thuốc súng khi đang say.
+1|B|Reforged|Nâng cấp thanh trường kiếm của Radzig.
+1|B|Man's Best Friend|Hoàn thành nhiệm vụ phụ Mutt.
+3|B|Original Gunslinger|Nạp 4 khẩu súng trên thắt lưng 4 ô.
+1|B|Shiny|Thắng một ván xúc xắc với huy hiệu vàng.
+2|S|Henry the Bruiser|Thắng các nhiệm vụ phụ đấu tay đôi.
+2|B|Die Another Day|Cứu anh em trong MQ19.|h~m=MQ19.;;Theo hướng dẫn nhiệm vụ.
+2|B|Tales of Kuttenberg|Hoàn thành sách của Rosa.|m=Theo nhiệm vụ.;;Làm trước MQ24.
+2|S|True Cardinal|Vượt qua hội đồng giáo hội trong MQ25.|h~m=MQ25.;;Theo hướng dẫn lựa chọn.
+1|B|Penitent One|Hoàn thành một chuyến hành hương.
+2|B|Groschen Must Flow|Tiêu 10.000 Groschen.|c=10000
+3|B|Slip the Noose|Thuyết phục để thoát án treo cổ.
+2|G|The End|Hoàn thành cốt truyện chính.|h
+2|G|Been There, Done That|Hoàn thành khoảng 90% nhiệm vụ.|tag=grind~m=Cả lần chơi.;;Không để nhiệm vụ thất bại, thất bại thì tải lại.
+3|B|The Lord Taketh Away|Mất 10.000 Groschen vì tiền phạt.|c=10000
+1|B|Nimble Fingers|Mở một ổ khóa Very Hard.
+3|B|My Shoes!|Bị trộm giày khi đang bất tỉnh.
+1|B|Old Raven|Tìm ra Lord Nebak thật.|m=Theo nhiệm vụ.;;Làm trước MQ8.
+2|B|Lent|Phá đảo mà không ăn thịt hay giết thú.|m=Cả lần chơi.;;Kiểm tra chỉ số thường xuyên.
+1|B|Rock and Stone!|Thả tảng đá đè địch (MQ11).|h~m=MQ11.;;Lưu trước đoạn này.
+2|S|No Good Deed|Mở cổng Maleshov sau khi đấu tay đôi với Dry Devil.|m=Theo nhiệm vụ.;;Theo hướng dẫn.
+2|B|An Old Friend|Lấy lại Pebbles.
+2|S|The Hydra's Heads|Giết cả 3 chỉ huy của Sigismund.|c=3~m=Theo nhiệm vụ.;;Làm trước MQ24.
+2|S|Truce|Dàn xếp tranh chấp ếch và chuột.|m=Theo nhiệm vụ phụ.;;Theo hướng dẫn.
+2|S|Master of Masters|Thắng Zavish cả 3 trận đấu.|c=3~m=Theo nhiệm vụ.;;Đừng bỏ lỡ lần nào.
+2|B|Without Protection|Phá khiên địch bằng rìu.
+2|B|Henry the Matchmaker|Đưa Black tới Victoria.|m=Theo nhiệm vụ phụ.;;Làm trước MQ24.
+2|B|Face to Face|Gặp Markvart trong quán rượu (MQ30).|h~m=MQ30.;;Theo hướng dẫn.
+2|B|Under a Brown Flag|Treo đồ lót trong quán rượu.|m=Theo nhiệm vụ.;;Theo hướng dẫn.
+3|S|Canny Shooter|Thắng cuộc thi bắn cung trúng đủ 11 mục tiêu.|c=11
+3|B|Under Pressure|Thắng 3 trận khi đang chảy máu.|c=3
+1|B|This Won't End Well|Tới MQ4.|h
+1|B|A Bird in the Hand|Cứu Capon khỏi giá treo cổ.|h
+2|S|The Dirty Seven|Tìm đủ đồng bọn của Dry Devil.|h
+2|B|Martyr|Giúp vị sứ thần tử vì đạo (MQ24).|h
+3|B|Jack of All Trades|Hoàn thành cả 7 mini game.|c=7
+3|B|Weapon of Choice|Hạ địch bằng mọi loại vũ khí.
+2|S|A Knight's Word|Trả nợ Bozhena trước khi Hans đưa tiền.|m=Theo nhiệm vụ.;;Trả nợ sớm.
+2|B|Remember, Remember…|Cho nổ mỏ trong nhiệm vụ The Spark.|m=Nhiệm vụ The Spark.;;Theo hướng dẫn.
+""", ["https://www.powerpyx.com/kingdom-come-deliverance-2-trophy-guide-roadmap/"],
+    platforms=("PS5",), aliases=["KCD2", "Kingdom Come Deliverance 2"], expect=(1, 2, 12, 34))
+
+# ------------------------------------------------------------------ Onimusha: Way of the Sword
+build("onimusha_way_of_the_sword", "Onimusha: Way of the Sword", "2026-09-04", P(
+    7, 65, 2, False, True,
+    "Khó vừa (6.5/10), 60–70 giờ, 2 lần chơi: độ khó Carnage mở sau lần đầu và chơi bằng New Game+. Không có trophy bỏ lỡ.",
+    ["Sau cốt truyện chọn \"Continue\" để quay về trước nhiệm vụ cuối và dọn sưu tầm.",
+     "Trophy khó nhất: Glutton for Punishment và True Onimusha."]), [
+    S(1, "Lần 1 (Action)", "Đi tới nhiệm vụ cuối \"The Clash At Rendaino\", gom sưu tầm, cứu dân."),
+    S(2, "Trước nhiệm vụ cuối", "Dọn sưu tầm, nội dung phụ, nâng cấp (lưu/tải cho Charm và Hozuki Pouch), rồi phá đảo."),
+    S(3, "NG+ Carnage", "Phá đảo ở Carnage, đánh lại mọi boss ở mọi độ khó (Boss Rematch)."),
+], """
+3|P|Peerless|Mở khóa tất cả trophy còn lại.
+1|B|Onimusha Showdown|Hạ Sasaki Ganryu (trận hướng dẫn).|h
+1|B|Get Stuffed|Hạ Daidara.|h
+1|B|Twisted Fates|Hạ Rasho-gan.|h
+1|B|Howling Wind|Hạ Ifuu.|h
+1|B|Dokyo's Fixation|Hạ Greater Nue.|h
+1|B|Benkei: Out, but Not Down|Hạ Benkei (trên cầu).|h
+1|B|Crashing Lightning|Hạ Burai.|h
+1|B|Wide Awake|Hạ Shuten Doji.|h
+1|B|The Perfect Storm|Hạ Ifuu và Burai cùng lúc.|h
+1|B|We Done Here?|Hạ Sasaki Ganryu ở Arashiyama.|h
+1|B|End This Madness|Hạ Dokyo.|h
+1|B|Baited by Benkei|Hạ Benkei ở Rendaino.|h
+2|B|Truly, Thank You|Hạ Yoshitsune (trùm cuối).|h
+1|B|Mystery Solved|Hoàn thành Mystery of Kyoto đầu tiên.
+2|S|Demystified|Hoàn thành mọi Mystery of Kyoto.
+1|B|Life-Saver|Hoàn thành Chance Encounter đầu tiên.
+2|S|No Job Too Small|Hoàn thành mọi Chance Encounter.
+1|B|Serves You Right|Hạ Byakue ở Kiyomizu-dera.|t=Gặp trong một Chance Encounter với Ace Archer.
+1|B|Citizen Savior|Giải cứu 30 người dân.|c=30~t=Phải nói chuyện với họ.
+1|B|Selfish Selflessness|Cứu một thương nhân khỏi Genma.|t=Xuất hiện ngẫu nhiên.
+1|B|No Dog Left Behind|Cứu Lion Dog đầu tiên.
+2|S|For the Love of Dog|Cứu mọi Lion Dog.
+2|B|Genma-ologist|Thu thập mọi Genma Note.
+3|G|True Onimusha|Phá đảo ở độ khó Carnage.|tag=difficulty
+3|B|Second Helping|Thắng một đối thủ Boss Rematch.
+3|G|Glutton for Punishment|Thắng mọi đối thủ Boss Rematch ở mọi độ khó.|tag=difficulty,grind
+2|B|The Winding Way of the Sword|Học và nâng mọi kỹ năng cơ bản hoặc đặc biệt.
+2|S|Well-Rounded|Học và nâng mọi kỹ năng cơ bản và đặc biệt.
+1|B|Looking Sharp|Cường hóa một món trang bị.
+2|S|Dressed to Kill|Cường hóa tối đa mọi trang bị.
+2|S|Oni Armory|Có mọi Oni Armament.
+1|B|Health Is Wealth|Nâng tối đa một Hozuki Pouch.
+2|S|Medical Marvel|Nâng tối đa mọi Hozuki Pouch.
+1|B|A Real Charmer|Nâng tối đa một charm.
+2|S|Charmed Life|Nâng tối đa mọi charm.
+2|B|Burning Blade|Hạ 50 địch khi ở Blazing State.|c=50
+2|B|Stop Motion|50 Reflex Combo.|c=50
+2|B|Wielder of Oni Armaments|Hạ 100 địch bằng Oni Armament.|c=100
+2|B|Oni's Oni|Hạ 50 địch khi ở trạng thái Oni Awakened.|c=50
+2|S|Brutalist|50 đòn Issen.|c=50
+2|B|Flow State|Hạ 50 địch bằng Chain Issen.|c=50
+2|B|Silent Violence|Ám sát 20 địch mà không bị phát hiện.|c=20
+2|B|Pinch Hitter|Đỡ bật 50 đạn.|c=50
+2|B|Deadeye|100 headshot bằng cung.|c=100
+2|B|Winning Is What Matters|50 đòn bằng vật thể môi trường.|c=50
+2|B|Untouchable|50 lần phản đòn túm.|c=50
+2|B|Coming Through!|Phá thế thủ địch 50 lần.|c=50
+2|B|Helm Splitter|Phá 100 khiên hoặc giáp.|c=100
+2|B|Get This Thing Off Me|Hấp thụ 30 linh hồn một lần.|c=30
+2|B|Berserker|Hạ 3 địch liên tiếp bằng Break Issen.|c=3
+2|B|Genma Griller|Đốt cháy 3 địch cùng lúc.|c=3
+""", ["https://www.powerpyx.com/onimusha-way-of-the-sword-trophy-guide-roadmap/"],
+    platforms=("PS5",), aliases=["Onimusha Way of the Sword"], expect=(1, 2, 9, 40))

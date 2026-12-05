@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "onimusha_way_of_the_sword",
+    "title": "Onimusha: Way of the Sword",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-09-04",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/onimusha-way-of-the-sword-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Onimusha Way of the Sword"
+    ]
+  },
+  "platinum": {
+    "difficulty": 7,
+    "hours_estimate": 65,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Khó vừa (6.5/10), 60–70 giờ, 2 lần chơi: độ khó Carnage mở sau lần đầu và chơi bằng New Game+. Không có trophy bỏ lỡ.",
+    "warnings_vi": [
+      "Sau cốt truyện chọn \"Continue\" để quay về trước nhiệm vụ cuối và dọn sưu tầm.",
+      "Trophy khó nhất: Glutton for Punishment và True Onimusha."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 9,
+      "bronze": 40,
+      "total": 52
+    },
+    "hidden_count": 13,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần 1 (Action)",
+      "note_vi": "Đi tới nhiệm vụ cuối \"The Clash At Rendaino\", gom sưu tầm, cứu dân.",
+      "trophies": [
+        "onimusha_showdown",
+        "get_stuffed",
+        "twisted_fates",
+        "howling_wind",
+        "dokyo_s_fixation",
+        "benkei_out_but_not_down",
+        "crashing_lightning",
+        "wide_awake",
+        "the_perfect_storm",
+        "we_done_here",
+        "end_this_madness",
+        "baited_by_benkei",
+        "mystery_solved",
+        "life_saver",
+        "serves_you_right",
+        "citizen_savior",
+        "selfish_selflessness",
+        "no_dog_left_behind",
+        "looking_sharp",
+        "health_is_wealth",
+        "a_real_charmer"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Trước nhiệm vụ cuối",
+      "note_vi": "Dọn sưu tầm, nội dung phụ, nâng cấp (lưu/tải cho Charm và Hozuki Pouch), rồi phá đảo.",
+      "trophies": [
+        "truly_thank_you",
+        "demystified",
+        "no_job_too_small",
+        "for_the_love_of_dog",
+        "genma_ologist",
+        "the_winding_way_of_the_sword",
+        "well_rounded",
+        "dressed_to_kill",
+        "oni_armory",
+        "medical_marvel",
+        "charmed_life",
+        "burning_blade",
+        "stop_motion",
+        "wielder_of_oni_armaments",
+        "oni_s_oni",
+        "brutalist",
+        "flow_state",
+        "silent_violence",
+        "pinch_hitter",
+        "deadeye",
+        "winning_is_what_matters",
+        "untouchable",
+        "coming_through",
+        "helm_splitter",
+        "get_this_thing_off_me",
+        "berserker",
+        "genma_griller"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "NG+ Carnage",
+      "note_vi": "Phá đảo ở Carnage, đánh lại mọi boss ở mọi độ khó (Boss Rematch).",
+      "trophies": [
+        "peerless",
+        "true_onimusha",
+        "second_helping",
+        "glutton_for_punishment"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "peerless",
+      "name": "Peerless",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "onimusha_showdown",
+      "name": "Onimusha Showdown",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Sasaki Ganryu (trận hướng dẫn).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "get_stuffed",
+      "name": "Get Stuffed",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Daidara.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "twisted_fates",
+      "name": "Twisted Fates",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Rasho-gan.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "howling_wind",
+      "name": "Howling Wind",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Ifuu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "dokyo_s_fixation",
+      "name": "Dokyo's Fixation",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Greater Nue.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "benkei_out_but_not_down",
+      "name": "Benkei: Out, but Not Down",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Benkei (trên cầu).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "crashing_lightning",
+      "name": "Crashing Lightning",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Burai.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "wide_awake",
+      "name": "Wide Awake",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Shuten Doji.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_perfect_storm",
+      "name": "The Perfect Storm",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Ifuu và Burai cùng lúc.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "we_done_here",
+      "name": "We Done Here?",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Sasaki Ganryu ở Arashiyama.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "end_this_madness",
+      "name": "End This Madness",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Dokyo.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "baited_by_benkei",
+      "name": "Baited by Benkei",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Benkei ở Rendaino.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "truly_thank_you",
+      "name": "Truly, Thank You",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Yoshitsune (trùm cuối).",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "mystery_solved",
+      "name": "Mystery Solved",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Mystery of Kyoto đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "demystified",
+      "name": "Demystified",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Mystery of Kyoto.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "life_saver",
+      "name": "Life-Saver",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Chance Encounter đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "no_job_too_small",
+      "name": "No Job Too Small",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Chance Encounter.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "serves_you_right",
+      "name": "Serves You Right",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Byakue ở Kiyomizu-dera.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Gặp trong một Chance Encounter với Ace Archer."
+    },
+    {
+      "id": "citizen_savior",
+      "name": "Citizen Savior",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải cứu 30 người dân.",
+      "tags": [],
+      "step": 1,
+      "counter": 30,
+      "tip_vi": "Phải nói chuyện với họ."
+    },
+    {
+      "id": "selfish_selflessness",
+      "name": "Selfish Selflessness",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu một thương nhân khỏi Genma.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Xuất hiện ngẫu nhiên."
+    },
+    {
+      "id": "no_dog_left_behind",
+      "name": "No Dog Left Behind",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu Lion Dog đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "for_the_love_of_dog",
+      "name": "For the Love of Dog",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu mọi Lion Dog.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "genma_ologist",
+      "name": "Genma-ologist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu thập mọi Genma Note.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "true_onimusha",
+      "name": "True Onimusha",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở độ khó Carnage.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 3
+    },
+    {
+      "id": "second_helping",
+      "name": "Second Helping",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng một đối thủ Boss Rematch.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "glutton_for_punishment",
+      "name": "Glutton for Punishment",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Thắng mọi đối thủ Boss Rematch ở mọi độ khó.",
+      "tags": [
+        "difficulty",
+        "grind"
+      ],
+      "step": 3
+    },
+    {
+      "id": "the_winding_way_of_the_sword",
+      "name": "The Winding Way of the Sword",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học và nâng mọi kỹ năng cơ bản hoặc đặc biệt.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "well_rounded",
+      "name": "Well-Rounded",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Học và nâng mọi kỹ năng cơ bản và đặc biệt.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "looking_sharp",
+      "name": "Looking Sharp",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cường hóa một món trang bị.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "dressed_to_kill",
+      "name": "Dressed to Kill",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cường hóa tối đa mọi trang bị.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "oni_armory",
+      "name": "Oni Armory",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có mọi Oni Armament.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "health_is_wealth",
+      "name": "Health Is Wealth",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một Hozuki Pouch.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "medical_marvel",
+      "name": "Medical Marvel",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa mọi Hozuki Pouch.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_real_charmer",
+      "name": "A Real Charmer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một charm.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "charmed_life",
+      "name": "Charmed Life",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa mọi charm.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "burning_blade",
+      "name": "Burning Blade",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch khi ở Blazing State.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "stop_motion",
+      "name": "Stop Motion",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "50 Reflex Combo.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "wielder_of_oni_armaments",
+      "name": "Wielder of Oni Armaments",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 100 địch bằng Oni Armament.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "oni_s_oni",
+      "name": "Oni's Oni",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch khi ở trạng thái Oni Awakened.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "brutalist",
+      "name": "Brutalist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "50 đòn Issen.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "flow_state",
+      "name": "Flow State",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch bằng Chain Issen.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "silent_violence",
+      "name": "Silent Violence",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ám sát 20 địch mà không bị phát hiện.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "pinch_hitter",
+      "name": "Pinch Hitter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đỡ bật 50 đạn.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "deadeye",
+      "name": "Deadeye",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "100 headshot bằng cung.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "winning_is_what_matters",
+      "name": "Winning Is What Matters",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "50 đòn bằng vật thể môi trường.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "untouchable",
+      "name": "Untouchable",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "50 lần phản đòn túm.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "coming_through",
+      "name": "Coming Through!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá thế thủ địch 50 lần.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "helm_splitter",
+      "name": "Helm Splitter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá 100 khiên hoặc giáp.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "get_this_thing_off_me",
+      "name": "Get This Thing Off Me",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hấp thụ 30 linh hồn một lần.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 3 địch liên tiếp bằng Break Issen.",
+      "tags": [],
+      "step": 2,
+      "counter": 3
+    },
+    {
+      "id": "genma_griller",
+      "name": "Genma Griller",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đốt cháy 3 địch cùng lúc.",
+      "tags": [],
+      "step": 2,
+      "counter": 3
+    }
+  ]
+}

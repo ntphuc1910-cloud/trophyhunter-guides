@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "kcd2",
+    "title": "Kingdom Come: Deliverance II",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-02-04",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/kingdom-come-deliverance-2-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "KCD2",
+      "Kingdom Come Deliverance 2"
+    ]
+  },
+  "platinum": {
+    "difficulty": 5,
+    "hours_estimate": 200,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ vừa nhưng cực dài (khoảng 200 giờ), độ khó không ảnh hưởng. Nhiều trophy bỏ lỡ theo nhiệm vụ; game giữ save vĩnh viễn ở đầu mỗi nhiệm vụ chính.",
+    "warnings_vi": [
+      "Điểm không quay lại: rời vùng Trosky sau MQ8 (Necessary Evil), vùng Kuttenberg ở MQ24 (Oratores).",
+      "Lent: cả cốt truyện không ăn thịt, không giết thú (Overkill bắn thỏ làm hỏng Lent, để sau).",
+      "Been There, Done That: hoàn thành khoảng 90% nhiệm vụ, không để nhiệm vụ thất bại (thất bại thì tải lại).",
+      "Hardcore Mode (DLC) có trophy riêng, cần lần chơi riêng."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 12,
+      "bronze": 34,
+      "total": 49
+    },
+    "hidden_count": 12,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Vùng Trosky",
+      "note_vi": "Làm hết nội dung phụ trước MQ8.",
+      "trophies": [
+        "deja_vu",
+        "silence_is_golden",
+        "vengeance",
+        "fancy_fighting",
+        "lights_out",
+        "reforged",
+        "man_s_best_friend",
+        "shiny",
+        "penitent_one",
+        "nimble_fingers",
+        "old_raven",
+        "rock_and_stone",
+        "this_won_t_end_well",
+        "a_bird_in_the_hand"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Vùng Kuttenberg",
+      "note_vi": "Làm hết nội dung phụ trước MQ24; giữ Lent và không làm hỏng nhiệm vụ.",
+      "trophies": [
+        "new_horizons",
+        "henry_the_bruiser",
+        "die_another_day",
+        "tales_of_kuttenberg",
+        "true_cardinal",
+        "groschen_must_flow",
+        "the_end",
+        "been_there_done_that",
+        "lent",
+        "no_good_deed",
+        "an_old_friend",
+        "the_hydra_s_heads",
+        "truce",
+        "master_of_masters",
+        "without_protection",
+        "henry_the_matchmaker",
+        "face_to_face",
+        "under_a_brown_flag",
+        "the_dirty_seven",
+        "martyr",
+        "a_knight_s_word",
+        "remember_remember"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Sau cốt truyện",
+      "note_vi": "Overkill và trophy giết thú, tải save trước MQ24 hoặc đi tự do để dọn phần còn lại.",
+      "trophies": [
+        "kingdom_came",
+        "high_noon",
+        "bohemian_sniper",
+        "overkill",
+        "hic_hic_boom",
+        "original_gunslinger",
+        "slip_the_noose",
+        "the_lord_taketh_away",
+        "my_shoes",
+        "canny_shooter",
+        "under_pressure",
+        "jack_of_all_trades",
+        "weapon_of_choice"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "kingdom_came",
+      "name": "Kingdom Came",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "deja_vu",
+      "name": "Déjà Vu",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh thắng Capon khi tập kiếm.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "MQ2.",
+        "how_to_avoid_vi": "Lưu trước khi tập kiếm."
+      }
+    },
+    {
+      "id": "silence_is_golden",
+      "name": "Silence is Golden",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Giữ im lặng về Semine trong MQ8.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Lựa chọn thoại MQ8.",
+        "how_to_avoid_vi": "Không khai ra Semine."
+      }
+    },
+    {
+      "id": "vengeance",
+      "name": "Vengeance",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giết Istvan Toth.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "new_horizons",
+      "name": "New Horizons",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Tới vùng Kuttenberg.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "high_noon",
+      "name": "High Noon",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn hạ địch cầm súng bằng súng.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "bohemian_sniper",
+      "name": "Bohemian Sniper",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Headshot tầm xa bằng nỏ một tên cướp.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "overkill",
+      "name": "Overkill",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bắn một con thỏ bằng súng.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Làm hỏng Lent: để sau khi phá đảo."
+    },
+    {
+      "id": "fancy_fighting",
+      "name": "Fancy Fighting",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ địch bằng combo.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "lights_out",
+      "name": "Lights Out",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ lén một lính gác đang lùng sục.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "hic_hic_boom",
+      "name": "Hic-Hic-Boom",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Pha thuốc súng khi đang say.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "reforged",
+      "name": "Reforged",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp thanh trường kiếm của Radzig.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "man_s_best_friend",
+      "name": "Man's Best Friend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành nhiệm vụ phụ Mutt.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "original_gunslinger",
+      "name": "Original Gunslinger",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nạp 4 khẩu súng trên thắt lưng 4 ô.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "shiny",
+      "name": "Shiny",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng một ván xúc xắc với huy hiệu vàng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "henry_the_bruiser",
+      "name": "Henry the Bruiser",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thắng các nhiệm vụ phụ đấu tay đôi.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "die_another_day",
+      "name": "Die Another Day",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cứu anh em trong MQ19.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "MQ19.",
+        "how_to_avoid_vi": "Theo hướng dẫn nhiệm vụ."
+      }
+    },
+    {
+      "id": "tales_of_kuttenberg",
+      "name": "Tales of Kuttenberg",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành sách của Rosa.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ.",
+        "how_to_avoid_vi": "Làm trước MQ24."
+      }
+    },
+    {
+      "id": "true_cardinal",
+      "name": "True Cardinal",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Vượt qua hội đồng giáo hội trong MQ25.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "MQ25.",
+        "how_to_avoid_vi": "Theo hướng dẫn lựa chọn."
+      }
+    },
+    {
+      "id": "penitent_one",
+      "name": "Penitent One",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một chuyến hành hương.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "groschen_must_flow",
+      "name": "Groschen Must Flow",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tiêu 10.000 Groschen.",
+      "tags": [],
+      "step": 2,
+      "counter": 10000
+    },
+    {
+      "id": "slip_the_noose",
+      "name": "Slip the Noose",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thuyết phục để thoát án treo cổ.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_end",
+      "name": "The End",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành cốt truyện chính.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "been_there_done_that",
+      "name": "Been There, Done That",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành khoảng 90% nhiệm vụ.",
+      "tags": [
+        "grind",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Cả lần chơi.",
+        "how_to_avoid_vi": "Không để nhiệm vụ thất bại, thất bại thì tải lại."
+      }
+    },
+    {
+      "id": "the_lord_taketh_away",
+      "name": "The Lord Taketh Away",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mất 10.000 Groschen vì tiền phạt.",
+      "tags": [],
+      "step": 3,
+      "counter": 10000
+    },
+    {
+      "id": "nimble_fingers",
+      "name": "Nimble Fingers",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở một ổ khóa Very Hard.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "my_shoes",
+      "name": "My Shoes!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bị trộm giày khi đang bất tỉnh.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "old_raven",
+      "name": "Old Raven",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm ra Lord Nebak thật.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ.",
+        "how_to_avoid_vi": "Làm trước MQ8."
+      }
+    },
+    {
+      "id": "lent",
+      "name": "Lent",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá đảo mà không ăn thịt hay giết thú.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Cả lần chơi.",
+        "how_to_avoid_vi": "Kiểm tra chỉ số thường xuyên."
+      }
+    },
+    {
+      "id": "rock_and_stone",
+      "name": "Rock and Stone!",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thả tảng đá đè địch (MQ11).",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "MQ11.",
+        "how_to_avoid_vi": "Lưu trước đoạn này."
+      }
+    },
+    {
+      "id": "no_good_deed",
+      "name": "No Good Deed",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở cổng Maleshov sau khi đấu tay đôi với Dry Devil.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ.",
+        "how_to_avoid_vi": "Theo hướng dẫn."
+      }
+    },
+    {
+      "id": "an_old_friend",
+      "name": "An Old Friend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy lại Pebbles.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_hydra_s_heads",
+      "name": "The Hydra's Heads",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giết cả 3 chỉ huy của Sigismund.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 3,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ.",
+        "how_to_avoid_vi": "Làm trước MQ24."
+      }
+    },
+    {
+      "id": "truce",
+      "name": "Truce",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dàn xếp tranh chấp ếch và chuột.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ phụ.",
+        "how_to_avoid_vi": "Theo hướng dẫn."
+      }
+    },
+    {
+      "id": "master_of_masters",
+      "name": "Master of Masters",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thắng Zavish cả 3 trận đấu.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 3,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ.",
+        "how_to_avoid_vi": "Đừng bỏ lỡ lần nào."
+      }
+    },
+    {
+      "id": "without_protection",
+      "name": "Without Protection",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá khiên địch bằng rìu.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "henry_the_matchmaker",
+      "name": "Henry the Matchmaker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đưa Black tới Victoria.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ phụ.",
+        "how_to_avoid_vi": "Làm trước MQ24."
+      }
+    },
+    {
+      "id": "face_to_face",
+      "name": "Face to Face",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Gặp Markvart trong quán rượu (MQ30).",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "MQ30.",
+        "how_to_avoid_vi": "Theo hướng dẫn."
+      }
+    },
+    {
+      "id": "under_a_brown_flag",
+      "name": "Under a Brown Flag",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Treo đồ lót trong quán rượu.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ.",
+        "how_to_avoid_vi": "Theo hướng dẫn."
+      }
+    },
+    {
+      "id": "canny_shooter",
+      "name": "Canny Shooter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thắng cuộc thi bắn cung trúng đủ 11 mục tiêu.",
+      "tags": [],
+      "step": 3,
+      "counter": 11
+    },
+    {
+      "id": "under_pressure",
+      "name": "Under Pressure",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng 3 trận khi đang chảy máu.",
+      "tags": [],
+      "step": 3,
+      "counter": 3
+    },
+    {
+      "id": "this_won_t_end_well",
+      "name": "This Won't End Well",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới MQ4.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_bird_in_the_hand",
+      "name": "A Bird in the Hand",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cứu Capon khỏi giá treo cổ.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_dirty_seven",
+      "name": "The Dirty Seven",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Tìm đủ đồng bọn của Dry Devil.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "martyr",
+      "name": "Martyr",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giúp vị sứ thần tử vì đạo (MQ24).",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "jack_of_all_trades",
+      "name": "Jack of All Trades",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả 7 mini game.",
+      "tags": [],
+      "step": 3,
+      "counter": 7
+    },
+    {
+      "id": "weapon_of_choice",
+      "name": "Weapon of Choice",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ địch bằng mọi loại vũ khí.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "a_knight_s_word",
+      "name": "A Knight's Word",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trả nợ Bozhena trước khi Hans đưa tiền.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo nhiệm vụ.",
+        "how_to_avoid_vi": "Trả nợ sớm."
+      }
+    },
+    {
+      "id": "remember_remember",
+      "name": "Remember, Remember…",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cho nổ mỏ trong nhiệm vụ The Spark.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Nhiệm vụ The Spark.",
+        "how_to_avoid_vi": "Theo hướng dẫn."
+      }
+    }
+  ]
+}
