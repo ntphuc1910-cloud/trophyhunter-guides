@@ -8,7 +8,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2024-09-06",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -579,6 +579,512 @@
       "tags": [],
       "step": 2,
       "tip_vi": "Sau 5 tinh vân, leo giàn giáo bên phải tàu PS5."
+    }
+  ],
+  "checklists": [
+    {
+      "id": "gorilla",
+      "title_vi": "Gorilla Nebula",
+      "trophies": [
+        "monkey_see_monkey_rescue"
+      ],
+      "groups": [
+        {
+          "title_vi": "Màn chính",
+          "items": [
+            {
+              "id": "1",
+              "name": "Sky Garden"
+            },
+            {
+              "id": "2",
+              "name": "Az-Tech Trail"
+            },
+            {
+              "id": "3",
+              "name": "Creamy Canyon"
+            },
+            {
+              "id": "4",
+              "name": "Construction Derby"
+            },
+            {
+              "id": "5",
+              "name": "Mighty Chewy",
+              "hint_vi": "Màn boss"
+            }
+          ]
+        },
+        {
+          "title_vi": "Màn phụ",
+          "items": [
+            {
+              "id": "6",
+              "name": "Apes on the Loose",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "7",
+              "name": "Rolling Star Sola",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "8",
+              "name": "Retro Rampage 1",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "9",
+              "name": "Crumble Rumble 1",
+              "hint_vi": "Màn thử thách"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tích khi màn đã đủ 100% bot và mảnh ghép (rê vào màn trên bản đồ để xem còn thiếu gì). Không có gì bỏ lỡ, chơi lại được mọi màn; mua vệ tinh ở đầu màn để hiện vị trí sưu tầm."
+    },
+    {
+      "id": "tentacle",
+      "title_vi": "Tentacle System",
+      "trophies": [
+        "tentacular_spectacular"
+      ],
+      "groups": [
+        {
+          "title_vi": "Màn chính",
+          "items": [
+            {
+              "id": "1",
+              "name": "Go-Go Archipelago!"
+            },
+            {
+              "id": "2",
+              "name": "Downsize Surprise"
+            },
+            {
+              "id": "3",
+              "name": "Trunk of Funk"
+            },
+            {
+              "id": "4",
+              "name": "Wormy Passage"
+            },
+            {
+              "id": "5",
+              "name": "Wako Tako",
+              "hint_vi": "Màn boss"
+            }
+          ]
+        },
+        {
+          "title_vi": "Màn phụ",
+          "items": [
+            {
+              "id": "6",
+              "name": "Bot of War",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "7",
+              "name": "Lost Triangle Void",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "8",
+              "name": "Cut 'N Grind",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "9",
+              "name": "Dashing Dillo",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "10",
+              "name": "Fragile Frenzy",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "11",
+              "name": "Pumpkin Peril",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "12",
+              "name": "Retro Rampage 2",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "13",
+              "name": "Crumble Rumble 2",
+              "hint_vi": "Màn thử thách"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tích khi màn đã đủ 100% bot và mảnh ghép (rê vào màn trên bản đồ để xem còn thiếu gì). Không có gì bỏ lỡ, chơi lại được mọi màn; mua vệ tinh ở đầu màn để hiện vị trí sưu tầm."
+    },
+    {
+      "id": "serpent",
+      "title_vi": "Serpent Starway",
+      "trophies": [
+        "fangs_very_much"
+      ],
+      "groups": [
+        {
+          "title_vi": "Màn chính",
+          "items": [
+            {
+              "id": "1",
+              "name": "Slo-Mo Casino"
+            },
+            {
+              "id": "2",
+              "name": "Bathhouse Battle"
+            },
+            {
+              "id": "3",
+              "name": "Free Big Brother!"
+            },
+            {
+              "id": "4",
+              "name": "Trapped in Time"
+            },
+            {
+              "id": "5",
+              "name": "Lady Venomara",
+              "hint_vi": "Màn boss"
+            }
+          ]
+        },
+        {
+          "title_vi": "Màn phụ",
+          "items": [
+            {
+              "id": "6",
+              "name": "Dude Raiding",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "7",
+              "name": "Lost Circle Void",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "8",
+              "name": "Rolling Rampage",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "9",
+              "name": "Swinging Sentries",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "10",
+              "name": "Magnetic Mayhem",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "11",
+              "name": "Ropeway Rally",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "12",
+              "name": "Rolling Star Luna",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "13",
+              "name": "Retro Rampage 3",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "14",
+              "name": "Crumble Rumble 3",
+              "hint_vi": "Màn thử thách"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tích khi màn đã đủ 100% bot và mảnh ghép (rê vào màn trên bản đồ để xem còn thiếu gì). Không có gì bỏ lỡ, chơi lại được mọi màn; mua vệ tinh ở đầu màn để hiện vị trí sưu tầm."
+    },
+    {
+      "id": "camo",
+      "title_vi": "Camo Cosmos",
+      "trophies": [
+        "nowhere_to_hide"
+      ],
+      "groups": [
+        {
+          "title_vi": "Màn chính",
+          "items": [
+            {
+              "id": "1",
+              "name": "Hieroglitch Pyramid"
+            },
+            {
+              "id": "2",
+              "name": "Bubbling Under"
+            },
+            {
+              "id": "3",
+              "name": "Balloon Breeze"
+            },
+            {
+              "id": "4",
+              "name": "Spooky Time"
+            },
+            {
+              "id": "5",
+              "name": "Mecha Leon",
+              "hint_vi": "Màn boss"
+            }
+          ]
+        },
+        {
+          "title_vi": "Màn phụ",
+          "items": [
+            {
+              "id": "6",
+              "name": "Going Loco",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "7",
+              "name": "Lost Square Void",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "8",
+              "name": "Splashing Sprint",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "9",
+              "name": "Vertical Velocity",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "10",
+              "name": "Follow the Light",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "11",
+              "name": "Boing! Bonanza",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "12",
+              "name": "Retro Rampage 4",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "13",
+              "name": "Crumble Rumble 4",
+              "hint_vi": "Màn thử thách"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tích khi màn đã đủ 100% bot và mảnh ghép (rê vào màn trên bản đồ để xem còn thiếu gì). Không có gì bỏ lỡ, chơi lại được mọi màn; mua vệ tinh ở đầu màn để hiện vị trí sưu tầm."
+    },
+    {
+      "id": "feather",
+      "title_vi": "Feather Cluster",
+      "trophies": [
+        "back_to_the_nest"
+      ],
+      "groups": [
+        {
+          "title_vi": "Màn chính",
+          "items": [
+            {
+              "id": "1",
+              "name": "Djinny of the Lamp"
+            },
+            {
+              "id": "2",
+              "name": "Frozen Meal"
+            },
+            {
+              "id": "3",
+              "name": "Luna Sola"
+            },
+            {
+              "id": "4",
+              "name": "Cannon Brawl"
+            },
+            {
+              "id": "5",
+              "name": "Orbital Blitz"
+            },
+            {
+              "id": "6",
+              "name": "Falcon McFly",
+              "hint_vi": "Màn boss"
+            }
+          ]
+        },
+        {
+          "title_vi": "Màn phụ",
+          "items": [
+            {
+              "id": "7",
+              "name": "Machine Learning",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "8",
+              "name": "Lost Cross Void",
+              "hint_vi": "Màn ẩn (mở bằng lối Lost Galaxy hoặc sau boss)"
+            },
+            {
+              "id": "9",
+              "name": "Birdy Barrage",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "10",
+              "name": "Shocking Behavior",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "11",
+              "name": "Slowdown Showdown",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "12",
+              "name": "To The Beat!",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "13",
+              "name": "Djinny's Revenge",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "14",
+              "name": "Retro Rampage 5",
+              "hint_vi": "Màn thử thách"
+            },
+            {
+              "id": "15",
+              "name": "Crumble Rumble 5",
+              "hint_vi": "Màn thử thách"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tích khi màn đã đủ 100% bot và mảnh ghép (rê vào màn trên bản đồ để xem còn thiếu gì). Không có gì bỏ lỡ, chơi lại được mọi màn; mua vệ tinh ở đầu màn để hiện vị trí sưu tầm."
+    },
+    {
+      "id": "lost_galaxy",
+      "title_vi": "Lost Galaxy (màn bí mật)",
+      "trophies": [
+        "lost_and_found"
+      ],
+      "groups": [
+        {
+          "title_vi": "10 màn bí mật",
+          "items": [
+            {
+              "id": "1",
+              "name": "Fan Club"
+            },
+            {
+              "id": "2",
+              "name": "Funky Fungi"
+            },
+            {
+              "id": "3",
+              "name": "Light Bulb Limbo"
+            },
+            {
+              "id": "4",
+              "name": "Boxel Bust-Up"
+            },
+            {
+              "id": "5",
+              "name": "Furnace Fever"
+            },
+            {
+              "id": "6",
+              "name": "Ghouls & Bots"
+            },
+            {
+              "id": "7",
+              "name": "Rocket Pull Power!"
+            },
+            {
+              "id": "8",
+              "name": "Danger Dojo"
+            },
+            {
+              "id": "9",
+              "name": "High-Suction Hero"
+            },
+            {
+              "id": "10",
+              "name": "Turtles in Trash"
+            }
+          ]
+        },
+        {
+          "title_vi": "Màn cuối",
+          "items": [
+            {
+              "id": "11",
+              "name": "Final Encore",
+              "hint_vi": "Mở sau khi xong 10 màn bí mật"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tích khi màn đã đủ 100% bot và mảnh ghép (rê vào màn trên bản đồ để xem còn thiếu gì). Không có gì bỏ lỡ, chơi lại được mọi màn; mua vệ tinh ở đầu màn để hiện vị trí sưu tầm."
+    },
+    {
+      "id": "deja_vu",
+      "title_vi": "Déjà Vu Dimension & Crash Site",
+      "trophies": [],
+      "groups": [
+        {
+          "title_vi": "Déjà Vu Dimension",
+          "items": [
+            {
+              "id": "1",
+              "name": "PlaySquadron Go!"
+            },
+            {
+              "id": "2",
+              "name": "Space Bully Nebulax"
+            },
+            {
+              "id": "3",
+              "name": "Credits Clash"
+            }
+          ]
+        },
+        {
+          "title_vi": "Crash Site",
+          "items": [
+            {
+              "id": "4",
+              "name": "Crash Site",
+              "hint_vi": "Khu trung tâm: bot và mảnh ghép rải rác"
+            },
+            {
+              "id": "5",
+              "name": "Great Master Challenge",
+              "hint_vi": "Thử thách cuối"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tích khi màn đã đủ 100% bot và mảnh ghép (rê vào màn trên bản đồ để xem còn thiếu gì). Không có gì bỏ lỡ, chơi lại được mọi màn; mua vệ tinh ở đầu màn để hiện vị trí sưu tầm."
     }
   ]
 }

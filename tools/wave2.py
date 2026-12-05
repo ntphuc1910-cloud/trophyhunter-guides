@@ -1,6 +1,7 @@
 """Đợt 2: Marvel's Spider-Man (Remastered), Horizon Zero Dawn, GTA V, Bloodborne, Demon's Souls (PS5), Astro Bot."""
 from guidelib import build, S, P
 from checklists_a import SM_BACKPACKS, SM_LANDMARKS, SM_RESEARCH
+from checklists_c import AB_ALL
 
 # ------------------------------------------------------------------ Marvel's Spider-Man
 build("marvels_spider_man", "Marvel's Spider-Man Remastered", "2018-09-07", P(
@@ -351,4 +352,4 @@ build("astro_bot", "Astro Bot", "2024-09-06", P(
 2|B|Bot Bot Revolution|Nhảy cùng 100 bot.|c=100~t=Huýt sáo (Tam giác) rồi bấm Xuống.
 2|B|At The Top Of My Game|Leo lên đỉnh tàu mẹ.|t=Sau 5 tinh vân, leo giàn giáo bên phải tàu PS5.
 """, ["https://www.powerpyx.com/astro-bot-trophy-guide-roadmap/"],
-    expect=(1, 2, 17, 24))
+    expect=(1, 2, 17, 24), version="0.2", checklists=AB_ALL)
