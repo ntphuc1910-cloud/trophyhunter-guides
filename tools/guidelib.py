@@ -148,5 +148,6 @@ def S(i, title, note):
 
 
 def P(diff, hours, plays, online, diffreq, summary, warnings=()):
+    assert isinstance(diff, int) and isinstance(hours, int), "độ khó và số giờ phải là số nguyên (app bản cũ chỉ đọc số nguyên)"
     return {"difficulty": diff, "hours_estimate": hours, "min_playthroughs": plays, "online_required": online,
             "difficulty_setting_required": diffreq, "summary_vi": summary, "warnings_vi": list(warnings)}
