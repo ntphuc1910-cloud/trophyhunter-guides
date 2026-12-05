@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "silksong",
+    "title": "Hollow Knight: Silksong",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-09-04",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://game8.co/games/Hollow-Knight-Silksong/archives/546268"
+    ],
+    "aliases": [
+      "Silksong",
+      "Hollow Knight Silksong"
+    ]
+  },
+  "platinum": {
+    "difficulty": 8,
+    "hours_estimate": 60,
+    "min_playthroughs": 3,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Khó. Nên chia 3 lần chơi: một lần dưới 5 giờ (Speedrunner), một lần 100% dưới 30 giờ, một lần còn lại không tính giờ. Speedrunner là trophy khó nhất.",
+    "warnings_vi": [
+      "Speedrunner và Speed Completion tính theo giờ trong game.",
+      "Các kết thúc khác nhau có trophy riêng: giữ save trước trận cuối."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 5,
+      "silver": 12,
+      "bronze": 16,
+      "total": 34
+    },
+    "hidden_count": 9,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần 1: dưới 5 giờ",
+      "note_vi": "Speedrunner và Weaver Queen, kèm Equipped, Bound, Claimed.",
+      "trophies": [
+        "weaver_queen",
+        "speedrunner",
+        "equipped",
+        "bound",
+        "claimed"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Lần 2: 100% dưới 30 giờ",
+      "note_vi": "Speed Completion và các trophy sưu tầm liên quan.",
+      "trophies": [
+        "completion",
+        "arsenal",
+        "woven",
+        "consumed",
+        "masked",
+        "extended",
+        "fleafriend",
+        "passing_of_the_age",
+        "speed_completion",
+        "protected",
+        "restored",
+        "regenerated",
+        "cartographer",
+        "keen_hunter",
+        "flea_finder",
+        "granted"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Lần 3: thong thả",
+      "note_vi": "Các kết thúc còn lại, nhiệm vụ phụ, Bellway, Ventrica, các trận Lace.",
+      "trophies": [
+        "pharloom_s_heart",
+        "snarled_silk",
+        "twisted_child",
+        "sister_of_the_void",
+        "true_hunter",
+        "entwined",
+        "remembrance",
+        "connected",
+        "transported",
+        "liberated",
+        "pharloom_s_welcome",
+        "white_knight",
+        "harmonious"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "pharloom_s_heart",
+      "name": "Pharloom's Heart",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "weaver_queen",
+      "name": "Weaver Queen",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Grand Mother Silk và trói sức mạnh của bà.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "snarled_silk",
+      "name": "Snarled Silk",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Grand Mother Silk và giam bằng Soul Snare.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "twisted_child",
+      "name": "Twisted Child",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Grand Mother Silk khi đang bị nguyền.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "sister_of_the_void",
+      "name": "Sister of the Void",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Lost Lace và giải phóng Pharloom.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "completion",
+      "name": "Completion",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 100% game.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có mọi Tool.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "woven",
+      "name": "Woven",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có mọi Silk Skill.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "consumed",
+      "name": "Consumed",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có mọi Crest.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "masked",
+      "name": "Masked",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có mọi Mask Shard.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "extended",
+      "name": "Extended",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có mọi Spool Fragment.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "true_hunter",
+      "name": "True Hunter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhận Hunter's Memento.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "fleafriend",
+      "name": "Fleafriend",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cứu mọi con bọ chét lạc và nhận quà cuối.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "entwined",
+      "name": "Entwined",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Trói Eva.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "remembrance",
+      "name": "Remembrance",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Lấy Everbloom trong một ký ức xa xăm.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "passing_of_the_age",
+      "name": "Passing of the Age",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thực hiện ước nguyện của Herald.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "speedrunner",
+      "name": "Speedrunner",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo dưới 5 giờ.",
+      "tags": [
+        "grind"
+      ],
+      "step": 1,
+      "tip_vi": "Trophy khó nhất; chạy riêng một lần."
+    },
+    {
+      "id": "speed_completion",
+      "name": "Speed Completion",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 100% dưới 30 giờ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "equipped",
+      "name": "Equipped",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có Tool đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "bound",
+      "name": "Bound",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có Silk Skill đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "claimed",
+      "name": "Claimed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có Crest đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "protected",
+      "name": "Protected",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có 4 Mask Shard.",
+      "tags": [],
+      "step": 2,
+      "counter": 4
+    },
+    {
+      "id": "restored",
+      "name": "Restored",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có 2 Spool Fragment.",
+      "tags": [],
+      "step": 2,
+      "counter": 2
+    },
+    {
+      "id": "regenerated",
+      "name": "Regenerated",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có mọi Silk Heart.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "cartographer",
+      "name": "Cartographer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có bản đồ của mọi khu.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "connected",
+      "name": "Connected",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở mọi Bellway của Pharloom.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "transported",
+      "name": "Transported",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở mọi Ventrica Station của Citadel.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "keen_hunter",
+      "name": "Keen Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thực hiện ước nguyện của Nuu.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "flea_finder",
+      "name": "Flea Finder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu một nửa số bọ chét lạc.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "liberated",
+      "name": "Liberated",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Bell Beast.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "pharloom_s_welcome",
+      "name": "Pharloom's Welcome",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Lace ở Deep Docks.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "white_knight",
+      "name": "White Knight",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Lace ở Cradle.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "granted",
+      "name": "Granted",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thực hiện ước nguyện đầu tiên.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "harmonious",
+      "name": "Harmonious",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học bài hát Threefold của Citadel.",
+      "tags": [],
+      "step": 3
+    }
+  ]
+}

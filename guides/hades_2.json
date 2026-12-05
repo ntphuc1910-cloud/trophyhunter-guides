@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "hades_2",
+    "title": "Hades II",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-04-14",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.giga.de/games/hades-2-platin-trophaee-benoetigt-viel-zeit-und-etwas-glueck--01KP66WM96C1KN8ZZVPV1KQS7C",
+      "https://store.epicgames.com/achievements/hades-ii"
+    ],
+    "aliases": [
+      "Hades 2"
+    ]
+  },
+  "platinum": {
+    "difficulty": 5,
+    "hours_estimate": 70,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Roguelite, 70+ giờ, không có trophy bỏ lỡ, không cần Death Mode (Fear). Nhiều trophy phụ thuộc may rủi (thần xuất hiện, cá ngẫu nhiên).",
+    "warnings_vi": [
+      "Mở Bề mặt (Surface) sớm: vài nguyên liệu chỉ có ở một cõi.",
+      "Vài trophy cần NPC nhận quà (Bath Salts, rượu, Astragaloi); NPC không nhận thì đưa người khác.",
+      "Dressed to Kill: trang phục Arachne không được vỡ trước trận cuối."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 11,
+      "bronze": 36,
+      "total": 50
+    },
+    "hidden_count": 10,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo Underworld và Surface, mở các tiện ích ở Crossroads.",
+      "trophies": [
+        "witch_of_the_woods",
+        "witch_of_the_depths",
+        "witch_of_the_plains",
+        "witch_of_the_abyss",
+        "witch_of_the_outskirts",
+        "witch_of_the_waters",
+        "witch_of_the_mountains",
+        "witch_of_the_clouds"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Lời tiên tri",
+      "note_vi": "Làm các Prophecy, kết bạn 10 đồng đội, câu cá, nâng Arcana và Familiar.",
+      "trophies": [
+        "so_mote_it_be",
+        "soothing_soak",
+        "catch_of_the_night",
+        "ambrosia_for_two",
+        "close_comrades",
+        "hand_of_the_fates",
+        "mind_for_magick",
+        "breadth_of_knowledge",
+        "the_arms_of_night",
+        "familiar_confidant",
+        "animal_whisperer",
+        "giving_back",
+        "natural_talent",
+        "fair_fight",
+        "sheep_s_clothing",
+        "breaking_up_the_band"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Hậu game",
+      "note_vi": "Epilogue, Vow of Rivals, Chaos Trial, Fear 8 và 16, hạ Chronos với mọi vũ khí và Arcana.",
+      "trophies": [
+        "goddess_of_nightmares",
+        "unassailable_insight",
+        "the_unseen_sentinel",
+        "beast_master",
+        "sentimental_value",
+        "infinite_possibility",
+        "improbable_outcomes",
+        "chaos_in_hell",
+        "unfinished_business",
+        "haunted_by_the_past",
+        "soundest_of_sleepers",
+        "silk_and_spitefulness",
+        "voice_and_vanity",
+        "denizens_of_the_depths",
+        "unrivaled_prowess",
+        "sword_of_the_night",
+        "arcana_of_the_ages",
+        "bearing_dark_gifts",
+        "born_to_win",
+        "unfamiliar_forms",
+        "dressed_to_kill",
+        "behold_night_s_champion",
+        "mercy_night_s_executioner",
+        "elysian_glory",
+        "death_to_chronos",
+        "golden_age"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "goddess_of_nightmares",
+      "name": "Goddess of Nightmares",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "witch_of_the_woods",
+      "name": "Witch of the Woods",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Erebus.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "witch_of_the_depths",
+      "name": "Witch of the Depths",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Oceanus.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "witch_of_the_plains",
+      "name": "Witch of the Plains",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Fields of Mourning.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "witch_of_the_abyss",
+      "name": "Witch of the Abyss",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Tartarus.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "witch_of_the_outskirts",
+      "name": "Witch of the Outskirts",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành City of Ephyra (Surface).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "witch_of_the_waters",
+      "name": "Witch of the Waters",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Rift of Thessaly (Surface).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "witch_of_the_mountains",
+      "name": "Witch of the Mountains",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Mount Olympus (Surface).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "witch_of_the_clouds",
+      "name": "Witch of the Clouds",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Summit (Surface).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "so_mote_it_be",
+      "name": "So Mote It Be",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thực hiện 50 Incantation ở Crossroads Cauldron.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "soothing_soak",
+      "name": "Soothing Soak",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đưa một đồng đội tới Hot Springs.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Tặng Bath Salts."
+    },
+    {
+      "id": "catch_of_the_night",
+      "name": "Catch of the Night",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đưa một đồng đội tới Fishing Pier.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "ambrosia_for_two",
+      "name": "Ambrosia for Two",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đưa một đồng đội tới Taverna.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "close_comrades",
+      "name": "Close Comrades",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kết bạn với 10 đồng đội.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "hand_of_the_fates",
+      "name": "Hand of the Fates",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 60 Minor Prophecy.",
+      "tags": [],
+      "step": 2,
+      "counter": 60
+    },
+    {
+      "id": "mind_for_magick",
+      "name": "Mind for Magick",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt 30 Grasp ở Altar of Ashes.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "breadth_of_knowledge",
+      "name": "Breadth of Knowledge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Breadth of Knowledge' (mở mọi Arcana).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "unassailable_insight",
+      "name": "Unassailable Insight",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa mọi Arcana.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_arms_of_night",
+      "name": "The Arms of Night",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'The Arms of Night' (mở cả 6 vũ khí).",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "the_unseen_sentinel",
+      "name": "The Unseen Sentinel",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'The Unseen Sentinel' (mở và nâng tối đa mọi vũ khí).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "familiar_confidant",
+      "name": "Familiar Confidant",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Familiar Confidant'.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "animal_whisperer",
+      "name": "Animal Whisperer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có đủ mọi Familiar.",
+      "tags": [],
+      "step": 2,
+      "counter": 5
+    },
+    {
+      "id": "beast_master",
+      "name": "Beast Master",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa mọi Familiar.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "giving_back",
+      "name": "Giving Back",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kiếm 10.000 Kudos.",
+      "tags": [],
+      "step": 2,
+      "counter": 10000
+    },
+    {
+      "id": "sentimental_value",
+      "name": "Sentimental Value",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ mọi Keepsake.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "infinite_possibility",
+      "name": "Infinite Possibility",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 20 Chaos Trial.",
+      "tags": [],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "improbable_outcomes",
+      "name": "Improbable Outcomes",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Improbable Outcomes'.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "chaos_in_hell",
+      "name": "Chaos in Hell",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Trial 'Great Chaos Below'.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "natural_talent",
+      "name": "Natural Talent",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Natural Talent' (qua vùng đầu không bật Arcana).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "unfinished_business",
+      "name": "Unfinished Business",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Unfinished Business' (chuỗi Odysseus).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "haunted_by_the_past",
+      "name": "Haunted by the Past",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Haunted by the Past' (Dora và Prometheus).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "soundest_of_sleepers",
+      "name": "Soundest of Sleepers",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Soundest of Sleepers' (đánh thức Hypnos).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "silk_and_spitefulness",
+      "name": "Silk and Spitefulness",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Silk and Spite' (chuỗi Arachne).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "voice_and_vanity",
+      "name": "Voice and Vanity",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Voice and Vanity' (Narcissus và Echo).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "denizens_of_the_depths",
+      "name": "Denizens of the Depths",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Denizens of the Depths' (câu 20 loại cá).",
+      "tags": [],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "unrivaled_prowess",
+      "name": "Unrivaled Prowess",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Unrivaled Prowess' (hạ đủ 8 boss Vow of Rivals).",
+      "tags": [],
+      "step": 3,
+      "counter": 8
+    },
+    {
+      "id": "sword_of_the_night",
+      "name": "Sword of the Night",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Sword of the Night' (hạ trùm cuối Surface bằng mỗi vũ khí).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "arcana_of_the_ages",
+      "name": "Arcana of the Ages",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Arcana of the Ages' (hạ Chronos với mỗi lá Arcana).",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "bearing_dark_gifts",
+      "name": "Bearing Dark Gifts",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Bearing Dark Gifts'.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "born_to_win",
+      "name": "Born to Win",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lời tiên tri 'Born to Win'.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "fair_fight",
+      "name": "Fair Fight",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng 1.000 vàng khi thi với Nemesis.",
+      "tags": [],
+      "step": 2,
+      "counter": 1000
+    },
+    {
+      "id": "unfamiliar_forms",
+      "name": "Unfamiliar Forms",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đổi ngoại hình mọi Familiar.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "sheep_s_clothing",
+      "name": "Sheep's Clothing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một Sister of the Dead khi đang bị Twilight Curse (hóa cừu).",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "breaking_up_the_band",
+      "name": "Breaking Up the Band",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Night Bloom hồi sinh một Siren.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "dressed_to_kill",
+      "name": "Dressed to Kill",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tới trận cuối trong trang phục Arachne.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Đừng để trang phục vỡ trước trận cuối."
+    },
+    {
+      "id": "behold_night_s_champion",
+      "name": "Behold Night's Champion",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhận Gift of the Veil đầu tiên.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Qua cả Surface và Underworld với ít nhất 8 Fear."
+    },
+    {
+      "id": "mercy_night_s_executioner",
+      "name": "Mercy, Night's Executioner",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhận Gift of the Veil thứ hai.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Qua cả hai cõi với ít nhất 16 Fear."
+    },
+    {
+      "id": "elysian_glory",
+      "name": "Elysian Glory",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thắng Contest of Champions.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "death_to_chronos",
+      "name": "Death to Chronos",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành sứ mệnh của Công chúa Âm phủ.",
+      "tags": [
+        "story",
+        "grind"
+      ],
+      "step": 3
+    },
+    {
+      "id": "golden_age",
+      "name": "Golden Age",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Tới phần kết (epilogue) của câu chuyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    }
+  ]
+}

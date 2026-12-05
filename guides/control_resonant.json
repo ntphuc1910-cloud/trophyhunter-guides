@@ -1,0 +1,674 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "control_resonant",
+    "title": "Control Resonant",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-09-24",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://powerpyx.com/control-resonant-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "CONTROL Resonant",
+      "Control 2"
+    ]
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 45,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "4/10 (3/10 nếu bật Assist Mode), 40–50 giờ, một lần chơi. Chỉ 1 trophy bán bỏ lỡ; có đi tự do sau cốt truyện.",
+    "warnings_vi": [
+      "Không có save tay nhưng game giữ save sau mỗi nhiệm vụ chính và có 5 hồ sơ: nhân bản hồ sơ làm bản dự phòng.",
+      "Be What You Want to Be: chọn đúng 9 lựa chọn ở đoạn karaoke; sai thì tải lại save cũ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 1,
+      "silver": 16,
+      "bronze": 32,
+      "total": 50
+    },
+    "hidden_count": 10,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo (20–30 giờ), mở mọi khu và khả năng di chuyển.",
+      "trophies": [
+        "repeating_refracting",
+        "stop_it_at_the_source",
+        "the_first_link",
+        "sibling_reunion",
+        "enemy_of_my_enemy",
+        "rescue_mission",
+        "thermal_termination",
+        "curtain_fall",
+        "artistic_liberation",
+        "love_to_deep_dive",
+        "up_to_the_task",
+        "fbc_recruit",
+        "core_competency",
+        "field_work",
+        "finalization_protocol",
+        "paranatural_apprentice",
+        "promising_recruit",
+        "astral_construction",
+        "parautilitarian",
+        "assigned_to_accept"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Nội dung phụ",
+      "note_vi": "Nhiệm vụ phụ, sưu tầm theo từng khu, FBC Task.",
+      "trophies": [
+        "honorable_discharge",
+        "astral_reconfiguration",
+        "insidious_growth",
+        "versatile_expert",
+        "personal_development",
+        "zone_warden",
+        "astral",
+        "diligent_consultant",
+        "form_over_function",
+        "panopticon_intern",
+        "be_what_you_want_to_be",
+        "threshold_researcher",
+        "budding_analyst",
+        "work_life_balance",
+        "dog_s_best_friend",
+        "backroom_espionage",
+        "budding_mycologist",
+        "shum"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Huấn luyện ở the Gap, chế Artifact, Aberrant Strength 100, rồi Graffiti Artist.",
+      "trophies": [
+        "interdimensional_protector",
+        "graffiti_artist",
+        "astral_potency",
+        "combat_rediness",
+        "paranatural_artisan",
+        "astral_adept",
+        "field_control",
+        "paranatural_craftsman",
+        "psychic_domination",
+        "intense_precision",
+        "paranatural_agility",
+        "out_of_uniform"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "interdimensional_protector",
+      "name": "Interdimensional Protector",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "graffiti_artist",
+      "name": "Graffiti Artist",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ mọi Resonant và Hedron, hoàn thành bức Mural.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Trophy khó nhất."
+    },
+    {
+      "id": "repeating_refracting",
+      "name": "Repeating, Refracting",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Hedron.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "stop_it_at_the_source",
+      "name": "Stop it at the Source",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cắt mọi Hedron Link.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_first_link",
+      "name": "The First Link",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cắt Pattern Link đầu tiên.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "sibling_reunion",
+      "name": "Sibling Reunion",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành mọi Fault Ritual.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "enemy_of_my_enemy",
+      "name": "Enemy of My Enemy",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giúp CFD.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "rescue_mission",
+      "name": "Rescue Mission",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giải cứu Arish.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "honorable_discharge",
+      "name": "Honorable Discharge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Resonant ở Unknown.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Boss khu tùy chọn."
+    },
+    {
+      "id": "astral_reconfiguration",
+      "name": "Astral Reconfiguration",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Resonant ở Underpass.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần khóa Spire."
+    },
+    {
+      "id": "insidious_growth",
+      "name": "Insidious Growth",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Resonant ở Park.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ nấm mốc."
+    },
+    {
+      "id": "thermal_termination",
+      "name": "Thermal Termination",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Resonant ở Central.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "curtain_fall",
+      "name": "Curtain Fall",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Resonant ở West Incursion.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "artistic_liberation",
+      "name": "Artistic Liberation",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Resonant ở Downtown.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "astral_potency",
+      "name": "Astral Potency",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt Aberrant Strength 100.",
+      "tags": [],
+      "step": 3,
+      "counter": 100
+    },
+    {
+      "id": "versatile_expert",
+      "name": "Versatile Expert",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở 30 Talent.",
+      "tags": [],
+      "step": 2,
+      "counter": 30,
+      "tip_vi": "Mua ở the Gap."
+    },
+    {
+      "id": "personal_development",
+      "name": "Personal Development",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt 12 mảnh Health Upgrade (4 nâng cấp).",
+      "tags": [],
+      "step": 2,
+      "counter": 12,
+      "tip_vi": "Mở thùng hình chú hề."
+    },
+    {
+      "id": "zone_warden",
+      "name": "Zone Warden",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở 40 Zone Upgrade.",
+      "tags": [],
+      "step": 2,
+      "counter": 40
+    },
+    {
+      "id": "astral",
+      "name": "Astral",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt 12 mảnh Power Upgrade (4 nâng cấp).",
+      "tags": [],
+      "step": 2,
+      "counter": 12,
+      "tip_vi": "Mở thùng kim loại."
+    },
+    {
+      "id": "combat_rediness",
+      "name": "Combat Rediness",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trang bị kỹ năng ở cả 6 ô.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần token Pope's Research."
+    },
+    {
+      "id": "paranatural_artisan",
+      "name": "Paranatural Artisan",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chế tạo 30 Artifact.",
+      "tags": [],
+      "step": 3,
+      "counter": 30,
+      "tip_vi": "Chế lặp món rẻ."
+    },
+    {
+      "id": "diligent_consultant",
+      "name": "Diligent Consultant",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 20 FBC Task.",
+      "tags": [],
+      "step": 2,
+      "counter": 20,
+      "tip_vi": "Bất kỳ 20 trong 42."
+    },
+    {
+      "id": "form_over_function",
+      "name": "Form Over Function",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có 12 món trang phục.",
+      "tags": [],
+      "step": 2,
+      "counter": 12,
+      "tip_vi": "Thương nhân, arcade, mã code."
+    },
+    {
+      "id": "panopticon_intern",
+      "name": "Panopticon Intern",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 6 nhiệm vụ Altered Items.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "be_what_you_want_to_be",
+      "name": "Be What You Want to Be",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cứu mọi người ở đoạn karaoke.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Cần đúng 9 lựa chọn.",
+        "how_to_avoid_vi": "Sai thì tải lại save trước đó."
+      }
+    },
+    {
+      "id": "threshold_researcher",
+      "name": "Threshold Researcher",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Unsupervised Science, The Last Taxi, Crossing the Threshold.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "budding_analyst",
+      "name": "Budding Analyst",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Pope's Research.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Ở khu Unknown."
+    },
+    {
+      "id": "work_life_balance",
+      "name": "Work-Life Balance",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành đủ 11 Dylan's Sketchbook.",
+      "tags": [],
+      "step": 2,
+      "counter": 11
+    },
+    {
+      "id": "dog_s_best_friend",
+      "name": "Dog's Best Friend",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm thú bông của chó ở cả 8 khu rồi tương tác ở the Gap.",
+      "tags": [],
+      "step": 2,
+      "counter": 8
+    },
+    {
+      "id": "backroom_espionage",
+      "name": "Backroom Espionage",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Ghé đủ 6 Secret Hideout.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "budding_mycologist",
+      "name": "Budding Mycologist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chuỗi nhiệm vụ nấm mốc.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "astral_adept",
+      "name": "Astral Adept",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một Aberrant Form.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "field_control",
+      "name": "Field Control",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 5 ở mọi khu.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "paranatural_craftsman",
+      "name": "Paranatural Craftsman",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trang bị 3 Artifact.",
+      "tags": [],
+      "step": 3,
+      "counter": 3
+    },
+    {
+      "id": "psychic_domination",
+      "name": "Psychic Domination",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Điều khiển một địch Breaker.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần 3 lượt sạc."
+    },
+    {
+      "id": "intense_precision",
+      "name": "Intense Precision",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giữ Dominance 60 giây.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Farm địch huấn luyện ở the Gap."
+    },
+    {
+      "id": "paranatural_agility",
+      "name": "Paranatural Agility",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "3 lần né hoàn hảo trong 6 giây.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Nâng Dodge Window 400 cho dễ."
+    },
+    {
+      "id": "love_to_deep_dive",
+      "name": "Love to Deep Dive",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vào the Gap 3 lần trong 5 phút.",
+      "tags": [],
+      "step": 1,
+      "counter": 3
+    },
+    {
+      "id": "shum",
+      "name": "SHÜM!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chơi xong một game arcade.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "out_of_uniform",
+      "name": "Out of Uniform",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trang bị trang phục ở mọi ô.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Mua kính ở thương nhân Downtown."
+    },
+    {
+      "id": "up_to_the_task",
+      "name": "Up to the Task",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một World Feat.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fbc_recruit",
+      "name": "FBC Recruit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một FBC Task.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "core_competency",
+      "name": "Core Competency",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt một Health hoặc Power Upgrade.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "field_work",
+      "name": "Field Work",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 3 ở một khu.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "finalization_protocol",
+      "name": "Finalization Protocol",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua một Combo Finisher (Aberrant Strength 15+).",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Cột lớn ở the Gap."
+    },
+    {
+      "id": "paranatural_apprentice",
+      "name": "Paranatural Apprentice",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo một Artifact.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Giếng nhỏ ở the Gap."
+    },
+    {
+      "id": "promising_recruit",
+      "name": "Promising Recruit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở một Talent.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Vòng đá ở the Gap."
+    },
+    {
+      "id": "astral_construction",
+      "name": "Astral Construction",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua một Aberrant Upgrade.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "parautilitarian",
+      "name": "Parautilitarian",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có Combat Ability đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "assigned_to_accept",
+      "name": "Assigned to Accept",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Nhận Aberrant.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    }
+  ]
+}

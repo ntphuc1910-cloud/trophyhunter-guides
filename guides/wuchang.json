@@ -1,0 +1,667 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "wuchang",
+    "title": "Wuchang: Fallen Feathers",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-07-24",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/wuchang-fallen-feathers-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Wuchang"
+    ]
+  },
+  "platinum": {
+    "difficulty": 6,
+    "hours_estimate": 50,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Soulslike khó vừa, khoảng 40 giờ nếu sao lưu save (PS Plus), 60 giờ nếu không. Có 4 kết thúc; hầu hết trophy có thể bỏ lỡ, chỉ 10 boss cốt truyện là an toàn.",
+    "warnings_vi": [
+      "Không có save tay và không đi tự do sau cốt truyện: dùng sao lưu save cloud/USB để lấy cả 4 kết thúc trong một lần chơi (không sao lưu thì cần 4 lần).",
+      "Nói chuyện với Storyteller ở Zhenwu Altar sẽ khóa Vùng 1.",
+      "Lựa chọn thoại sai có thể khóa kết thúc. Bamboozling Return dễ bị lỗi."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 4,
+      "silver": 11,
+      "bronze": 24,
+      "total": 40
+    },
+    "hidden_count": 14,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Một lần chơi đầy đủ",
+      "note_vi": "Theo hướng dẫn sưu tầm từng khu, làm đúng thoại NPC, boss tùy chọn trước điểm không quay lại.",
+      "trophies": [
+        "sage",
+        "legendary_collector",
+        "pendant_gatherer",
+        "commander_honglan",
+        "eternal_glory_zhao_yun",
+        "perfect_bride_fang_ling",
+        "fierce_tiger_zhang_xianzhong",
+        "demon_of_obsession",
+        "monstrous_toddler_bai_kru",
+        "vermilion_feathers_honglan",
+        "bo_magus",
+        "i_call_thee",
+        "bamboozling_return",
+        "quelling_madness",
+        "discerning_eye",
+        "well_traveled",
+        "shop_of_plenty",
+        "radiant_faith",
+        "well_met_divines",
+        "disciplinary_discipline",
+        "overflowing_manna",
+        "surging_manna",
+        "wielder_of_power",
+        "master_raider_man_eating_dhutanga",
+        "blightweaver_great_centipede",
+        "gluttonous_monstrosity_lu_hongliu",
+        "reborn_treant_soulwood",
+        "feathered_priest_lu_bingzhang",
+        "general_of_the_north_ai_nengqi",
+        "ming_general_liu_cheng_en",
+        "mistress_of_the_night_huang_yan",
+        "south_general_liu_wenxiu",
+        "bo_sorcerer"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Các kết thúc",
+      "note_vi": "Sao lưu save trước các lựa chọn để lấy đủ 4 kết thúc.",
+      "trophies": [
+        "dream_s_sweet_deceit",
+        "successor_of_the_bo",
+        "bound_by_fate_s_threads",
+        "jarful_of_medicine",
+        "dragon_emperor_zhu_youjian",
+        "feathery_ambition_xuanyangzi"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "NG+ (tùy chọn)",
+      "note_vi": "Vét Bamboozling và trophy còn thiếu.",
+      "trophies": [
+        "fallen_feathers"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "fallen_feathers",
+      "name": "Fallen Feathers",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "dream_s_sweet_deceit",
+      "name": "Dream's Sweet Deceit",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc này.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo lựa chọn.",
+        "how_to_avoid_vi": "Sao lưu save trước lựa chọn cuối."
+      }
+    },
+    {
+      "id": "successor_of_the_bo",
+      "name": "Successor of the Bo",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc này.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Bỏ qua Dragon Emperor; kết thúc này khóa vài boss.",
+        "how_to_avoid_vi": "Lấy bằng save dự phòng."
+      }
+    },
+    {
+      "id": "bound_by_fate_s_threads",
+      "name": "Bound by Fate's Threads",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc này.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo lựa chọn.",
+        "how_to_avoid_vi": "Sao lưu save trước lựa chọn cuối."
+      }
+    },
+    {
+      "id": "jarful_of_medicine",
+      "name": "Jarful of Medicine",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc này.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Theo lựa chọn.",
+        "how_to_avoid_vi": "Sao lưu save trước lựa chọn cuối."
+      }
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Trả lời đúng cả 3 cửa câu đố.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 3,
+      "missable": {
+        "deadline_vi": "Sai cửa sẽ bị dịch chuyển.",
+        "how_to_avoid_vi": "Theo đáp án hướng dẫn."
+      }
+    },
+    {
+      "id": "legendary_collector",
+      "name": "Legendary Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ 24 vũ khí.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 24,
+      "missable": {
+        "deadline_vi": "Một số từ nhiệm vụ NPC và thương nhân.",
+        "how_to_avoid_vi": "Làm nhiệm vụ NPC đầy đủ."
+      }
+    },
+    {
+      "id": "pendant_gatherer",
+      "name": "Pendant Gatherer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm đủ 31 ngọc bội.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 31,
+      "missable": {
+        "deadline_vi": "Một số từ địch và thương nhân.",
+        "how_to_avoid_vi": "Theo hướng dẫn sưu tầm."
+      }
+    },
+    {
+      "id": "commander_honglan",
+      "name": "Commander – Honglan",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Gặp Honglan ở Tang Palace.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "eternal_glory_zhao_yun",
+      "name": "Eternal Glory – Zhao Yun",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Zhao Yun.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Boss ẩn qua White-Robed Elder.",
+        "how_to_avoid_vi": "Theo hướng dẫn boss ẩn."
+      }
+    },
+    {
+      "id": "perfect_bride_fang_ling",
+      "name": "Perfect Bride – Fang Ling",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Fang Ling.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "fierce_tiger_zhang_xianzhong",
+      "name": "Fierce Tiger – Zhang Xianzhong",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Zhang Xianzhong.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "dragon_emperor_zhu_youjian",
+      "name": "Dragon Emperor – Zhu Youjian",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Zhu Youjian.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Mất nếu đi kết thúc Successor of the Bo.",
+        "how_to_avoid_vi": "Đánh ở save khác."
+      }
+    },
+    {
+      "id": "feathery_ambition_xuanyangzi",
+      "name": "Feathery Ambition – Xuanyangzi",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Xuanyangzi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Mất nếu đi kết thúc Successor of the Bo.",
+        "how_to_avoid_vi": "Đánh ở save khác."
+      }
+    },
+    {
+      "id": "demon_of_obsession",
+      "name": "Demon of Obsession",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ boss bí mật.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Rất dễ lỡ: cần trả lời câu đố đúng.",
+        "how_to_avoid_vi": "Theo hướng dẫn chính xác."
+      }
+    },
+    {
+      "id": "monstrous_toddler_bai_kru",
+      "name": "Monstrous Toddler – Bai Kru",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Bai Kru.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Có thể bị bỏ qua nếu đi qua Storyteller.",
+        "how_to_avoid_vi": "Hạ trước khi gặp Storyteller."
+      }
+    },
+    {
+      "id": "vermilion_feathers_honglan",
+      "name": "Vermilion Feathers – Honglan",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Vermilion Feathers.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Boss tùy chọn.",
+        "how_to_avoid_vi": "Hạ trước điểm không quay lại."
+      }
+    },
+    {
+      "id": "bo_magus",
+      "name": "Bo Magus",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Bo Magus.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Boss tùy chọn.",
+        "how_to_avoid_vi": "Hạ trước điểm không quay lại."
+      }
+    },
+    {
+      "id": "i_call_thee",
+      "name": "I Call Thee",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Triệu hồi NPC vào trận boss.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Cần Bone Whistle và nhiệm vụ NPC."
+    },
+    {
+      "id": "bamboozling_return",
+      "name": "Bamboozling Return",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ đủ 20 Bamboozling trong một lần chơi.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 1,
+      "counter": 20,
+      "glitch_vi": "Hay lỗi; thử lại ở NG+."
+    },
+    {
+      "id": "quelling_madness",
+      "name": "Quelling Madness",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 6 Inner Demon.",
+      "tags": [],
+      "step": 1,
+      "counter": 6,
+      "tip_vi": "Inner Demon sinh ra do chết không tính."
+    },
+    {
+      "id": "discerning_eye",
+      "name": "Discerning Eye",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở cả 7 Benediction Gate.",
+      "tags": [],
+      "step": 1,
+      "counter": 7,
+      "tip_vi": "Cửa câu đố đỏ không tính."
+    },
+    {
+      "id": "well_traveled",
+      "name": "Well Traveled",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở đủ 17 nâng cấp Tao Qing.",
+      "tags": [],
+      "step": 1,
+      "counter": 17
+    },
+    {
+      "id": "shop_of_plenty",
+      "name": "Shop of Plenty",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở đủ 9 nâng cấp Wu Gang.",
+      "tags": [],
+      "step": 1,
+      "counter": 9
+    },
+    {
+      "id": "radiant_faith",
+      "name": "Radiant Faith",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kích hoạt đủ 50 đền.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 50,
+      "missable": {
+        "deadline_vi": "Vài đền ở khu phụ ẩn.",
+        "how_to_avoid_vi": "Theo hướng dẫn sưu tầm."
+      }
+    },
+    {
+      "id": "well_met_divines",
+      "name": "Well Met, Divines",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dâng máu ở một đền.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "disciplinary_discipline",
+      "name": "Disciplinary Discipline",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học một kỹ năng discipline.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "overflowing_manna",
+      "name": "Overflowing Manna",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa dung tích Manna Vase.",
+      "tags": [],
+      "step": 1,
+      "counter": 12,
+      "tip_vi": "Cần 12 Forgotten Remembrance."
+    },
+    {
+      "id": "surging_manna",
+      "name": "Surging Manna",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa hiệu lực Manna Vase.",
+      "tags": [],
+      "step": 1,
+      "counter": 10,
+      "tip_vi": "Cần 10 Lost Remains."
+    },
+    {
+      "id": "wielder_of_power",
+      "name": "Wielder of Power",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng một vũ khí lên +10.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Cần Red Feathers; Wu Gang bán phần lớn."
+    },
+    {
+      "id": "master_raider_man_eating_dhutanga",
+      "name": "Master Raider – Man-eating Dhutanga",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "blightweaver_great_centipede",
+      "name": "Blightweaver – Great Centipede",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "gluttonous_monstrosity_lu_hongliu",
+      "name": "Gluttonous Monstrosity – Lu Hongliu",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Boss tùy chọn.",
+        "how_to_avoid_vi": "Hạ trước điểm không quay lại."
+      }
+    },
+    {
+      "id": "reborn_treant_soulwood",
+      "name": "Reborn Treant – Soulwood",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "feathered_priest_lu_bingzhang",
+      "name": "Feathered Priest – Lu Bingzhang",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "general_of_the_north_ai_nengqi",
+      "name": "General of the North – Ai Nengqi",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Boss tùy chọn.",
+        "how_to_avoid_vi": "Hạ trước điểm không quay lại."
+      }
+    },
+    {
+      "id": "ming_general_liu_cheng_en",
+      "name": "Ming General – Liu Cheng'en",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "mistress_of_the_night_huang_yan",
+      "name": "Mistress of the Night – Huang Yan",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "south_general_liu_wenxiu",
+      "name": "South General – Liu Wenxiu",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "bo_sorcerer",
+      "name": "Bo Sorcerer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Boss tùy chọn.",
+        "how_to_avoid_vi": "Hạ trước điểm không quay lại."
+      }
+    }
+  ]
+}

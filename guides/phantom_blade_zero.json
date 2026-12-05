@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "phantom_blade_zero",
+    "title": "Phantom Blade Zero",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-10-29",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://powerpyx.com/phantom-blade-zero-trophy-guide-roadmap"
+    ],
+    "aliases": [
+      "Phantom Blade 0"
+    ]
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 35,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "4/10 ở Easy (6/10 Normal), 30–40 giờ, một lần chơi, độ khó không ảnh hưởng trophy. 7 trophy có thể bỏ lỡ, phần lớn là nhiệm vụ phụ.",
+    "warnings_vi": [
+      "Có 20 ô save tay: lưu ở đầu và cuối mỗi vùng, làm xong nhiệm vụ phụ trước khi rời vùng.",
+      "Hạ boss quá sớm có thể khóa nhiệm vụ phụ vĩnh viễn.",
+      "Kết thúc thật (With Heart and Blood) cần làm các nhiệm vụ có biểu tượng tím."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 3,
+      "silver": 14,
+      "bronze": 18,
+      "total": 36
+    },
+    "hidden_count": 11,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Tới Mirage Estate",
+      "note_vi": "Chơi bình thường, save tay mỗi vùng, xong nhiệm vụ phụ trước khi đi tiếp.",
+      "trophies": [
+        "the_heart_s_journey",
+        "the_axe_s_grudge",
+        "scarlet_wraithblade",
+        "the_hunt",
+        "a_thousand_cups_drained",
+        "the_shattered_mirror",
+        "will_we_meet_again",
+        "the_lion_s_spirit_lives_on",
+        "sword_against_the_seven_stars",
+        "crossroads_of_blood",
+        "nothing_goes_to_waste",
+        "the_white_shadow",
+        "master_of_the_misty_waters",
+        "the_two_blade_masters",
+        "three_wardens_fall",
+        "forbidden_arts_beneath_the_lake",
+        "phantom_and_blade",
+        "the_last_of_baishan",
+        "together_till_the_end",
+        "a_wanderer_s_honor",
+        "spectral_blade",
+        "the_healer_s_legacy"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Điều kiện kết thúc thật",
+      "note_vi": "Khi vào được Mirage Estate (Green Serpent House ở Pangzhen), làm các nhiệm vụ tím.",
+      "trophies": [
+        "all_return_to_dust",
+        "lost_and_found",
+        "even_trees_know_sorrow",
+        "a_tempered_ten",
+        "overwhelming_force",
+        "listen_to_every_flower",
+        "collector_s_notes",
+        "phantom_arsenal",
+        "skill_over_strength"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Kết thúc thật",
+      "note_vi": "Xong Mount Soulrend, kích hoạt kết thúc thật.",
+      "trophies": [
+        "with_heart_and_blood",
+        "saw_it_through",
+        "all_dreams_must_end",
+        "the_four_freed"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Sau trùm cuối, quay lại đi tự do (hoặc NG+) lấy phần còn thiếu.",
+      "trophies": [
+        "defy_destiny"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "defy_destiny",
+      "name": "Defy Destiny",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "the_heart_s_journey",
+      "name": "The Heart's Journey",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thoát khỏi truy binh trên Main Road.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "with_heart_and_blood",
+      "name": "With Heart and Blood",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc thật.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Cần các nhiệm vụ tím trước trận cuối.",
+        "how_to_avoid_vi": "Theo hướng dẫn kết thúc thật."
+      }
+    },
+    {
+      "id": "the_axe_s_grudge",
+      "name": "The Axe's Grudge",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Axemaster Peng Meng.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "scarlet_wraithblade",
+      "name": "Scarlet Wraithblade",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Hua, the Bride.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Boss tùy chọn; nhặt Flesh Lily trong đấu trường của cô."
+    },
+    {
+      "id": "the_hunt",
+      "name": "The Hunt",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ The Hunt.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_thousand_cups_drained",
+      "name": "A Thousand Cups Drained",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Hua Qianxiao.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_shattered_mirror",
+      "name": "The Shattered Mirror",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Bai Chilian.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "will_we_meet_again",
+      "name": "Will We Meet Again?",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Mu Xiaokui.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_lion_s_spirit_lives_on",
+      "name": "The Lion's Spirit Lives On",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Flame.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "sword_against_the_seven_stars",
+      "name": "Sword Against the Seven-Stars",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Chief Disciple.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Boss tùy chọn."
+    },
+    {
+      "id": "crossroads_of_blood",
+      "name": "Crossroads of Blood",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Huangxing.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Boss tùy chọn."
+    },
+    {
+      "id": "nothing_goes_to_waste",
+      "name": "Nothing Goes to Waste",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Puppet Scavenger.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Khu phụ Crimson Manor."
+    },
+    {
+      "id": "all_return_to_dust",
+      "name": "All Return to Dust",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Lei Dang.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "the_white_shadow",
+      "name": "The White Shadow",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Blizzard Blademaster.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Tùy chọn, ở Meigu Lake."
+    },
+    {
+      "id": "saw_it_through",
+      "name": "Saw It Through",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Saw và the Crusher.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "all_dreams_must_end",
+      "name": "All Dreams Must End",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Meng Hua.",
+      "tags": [
+        "story"
+      ],
+      "step": 3
+    },
+    {
+      "id": "master_of_the_misty_waters",
+      "name": "Master of the Misty Waters",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ You Loong, Yan Qiansui và One-Eyed Archer.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Tùy chọn, ở Meigu Lake."
+    },
+    {
+      "id": "the_four_freed",
+      "name": "The Four Freed",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ cả 4 Great Puppet.",
+      "tags": [],
+      "step": 3,
+      "counter": 4
+    },
+    {
+      "id": "the_two_blade_masters",
+      "name": "The Two Blade Masters",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Zhu Yuan và Bi Feng.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Tùy chọn."
+    },
+    {
+      "id": "three_wardens_fall",
+      "name": "Three Wardens Fall",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 3 Shadow Warden.",
+      "tags": [],
+      "step": 1,
+      "counter": 3
+    },
+    {
+      "id": "forbidden_arts_beneath_the_lake",
+      "name": "Forbidden Arts Beneath the Lake",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Secrets at the Heart of the Lake\".",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Nhiệm vụ phụ.",
+        "how_to_avoid_vi": "Làm trước khi rời vùng."
+      }
+    },
+    {
+      "id": "phantom_and_blade",
+      "name": "Phantom and Blade",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Bloodline Awakening\".",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Thắng cả 5 trận Long Pillar."
+    },
+    {
+      "id": "the_last_of_baishan",
+      "name": "The Last of Baishan",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Secrets of the Baishan Sect\".",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Nhận trước khi hạ Bai Chilian, làm tiếp trước Yubi.",
+        "how_to_avoid_vi": "Nhận sớm."
+      }
+    },
+    {
+      "id": "together_till_the_end",
+      "name": "Together Till the End",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"The Journey Home\".",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Nhận ở Village of Lu.",
+        "how_to_avoid_vi": "Nhận và làm ngay."
+      }
+    },
+    {
+      "id": "a_wanderer_s_honor",
+      "name": "A Wanderer's Honor",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Young Master Lan\".",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Cần Lan Manor Key ở Pangzhen.",
+        "how_to_avoid_vi": "Làm khi ở Pangzhen."
+      }
+    },
+    {
+      "id": "spectral_blade",
+      "name": "Spectral Blade",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"A Severed Mindseal\".",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Nhiệm vụ 3 giai đoạn.",
+        "how_to_avoid_vi": "Theo dõi từng giai đoạn."
+      }
+    },
+    {
+      "id": "the_healer_s_legacy",
+      "name": "The Healer's Legacy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 3 nhiệm vụ: Flesh Lily, Apprentice Healer, A Healer's Mercy.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ thầy thuốc.",
+        "how_to_avoid_vi": "Làm sớm."
+      }
+    },
+    {
+      "id": "lost_and_found",
+      "name": "Lost and Found",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi yêu cầu của Quick Hand Zhang.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Trả kho báu theo từng vùng."
+    },
+    {
+      "id": "even_trees_know_sorrow",
+      "name": "Even Trees Know Sorrow",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành \"Heart of the Banyan\".",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Thắng cả 5 thử thách Banyan."
+    },
+    {
+      "id": "a_tempered_ten",
+      "name": "A Tempered Ten",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tôi luyện 10 vũ khí.",
+      "tags": [],
+      "step": 2,
+      "counter": 10,
+      "tip_vi": "Cần Myst ở Pangzhen."
+    },
+    {
+      "id": "overwhelming_force",
+      "name": "Overwhelming Force",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng một vũ khí lên cấp 30.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần lò rèn ở Weeping Creek Valley."
+    },
+    {
+      "id": "listen_to_every_flower",
+      "name": "Listen to Every Flower",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 10 Memory Flower.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "collector_s_notes",
+      "name": "Collector's Notes",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt 30 phụ kiện.",
+      "tags": [],
+      "step": 2,
+      "counter": 30,
+      "tip_vi": "Có hơn 60 món, thiếu vài món vẫn được."
+    },
+    {
+      "id": "phantom_arsenal",
+      "name": "Phantom Arsenal",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tôi luyện 10 Phantom Edge.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "skill_over_strength",
+      "name": "Skill Over Strength",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng một Phantom Edge lên cấp 30.",
+      "tags": [],
+      "step": 2
+    }
+  ]
+}
