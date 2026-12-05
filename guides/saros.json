@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "saros",
+    "title": "Saros",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-04-30",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/saros-trophy-guide-roadmap/"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 25,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Roguelite của Housemarque, 20–25+ giờ. Không có độ khó, bật Unlimited Protection Modifiers (mở sau khu 2) để dễ hơn mà không mất trophy.",
+    "warnings_vi": [
+      "Không có save tay (autosave kiểu roguelite).",
+      "Có người báo bỏ qua Banyan Tree trong cốt truyện có thể lỡ Shattered Glass (chưa xác minh): vào Banyan Tree khi gặp."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 16,
+      "bronze": 26,
+      "total": 45
+    },
+    "hidden_count": 12,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Act 1",
+      "note_vi": "Hạ 2 Overlord đầu để mở Carcosan modifier; bắt đầu gom Halcyon, Integrity Augment, kill vũ khí.",
+      "trophies": [
+        "prophet",
+        "bastion",
+        "rhabdom",
+        "legion",
+        "never_let_go",
+        "strange_is_the_night",
+        "second_chance",
+        "approach_vector",
+        "come_back_stronger"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Hạ các Overlord còn lại, chạy Nightmare Gate, farm Halcyon ở Yellow Shore.",
+      "trophies": [
+        "architect",
+        "shepherd",
+        "priestess",
+        "king",
+        "into_yellow",
+        "the_blazing_throne",
+        "shattered_glass",
+        "bullet_paradise",
+        "break_the_cycle",
+        "reinforced_carapace",
+        "eclipse_s_gift",
+        "carcosan_conqueror",
+        "catch_and_release",
+        "overdriven",
+        "countermand",
+        "enforcer",
+        "relentless",
+        "spread_the_cost",
+        "vicious_circle",
+        "all_shall_bow",
+        "broadside",
+        "atrophy",
+        "angle_of_attack",
+        "radiance",
+        "fatal_triptych",
+        "war_within",
+        "never_enough",
+        "fall_from_grace",
+        "vincible"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Epilogue & dọn dẹp",
+      "note_vi": "Hoàn thành Epilogue, chạy lại biome để lấy trophy còn thiếu.",
+      "trophies": [
+        "the_sun_is_forever",
+        "let_go",
+        "nightmare_strands",
+        "full_arsenal",
+        "carcosan_cartographer",
+        "soltari_r_d",
+        "untouchable"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_sun_is_forever",
+      "name": "The Sun Is Forever",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "prophet",
+      "name": "Prophet",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Shattered Rise.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Dùng nâng cấp Armor Matrix như Second Chance."
+    },
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Ancient Depths.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Dùng bệ nhảy để tránh tường Nova."
+    },
+    {
+      "id": "rhabdom",
+      "name": "Rhabdom",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Shattered Descent.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "legion",
+      "name": "Legion",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Blighted Marsh.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Đỡ (parry) đạn Nova bắn ngược lại boss."
+    },
+    {
+      "id": "architect",
+      "name": "Architect",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Desecrated Fortress.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "shepherd",
+      "name": "Shepherd",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Acolyte's Haven.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Hấp thụ đạn xanh, đỡ đạn đỏ."
+    },
+    {
+      "id": "priestess",
+      "name": "Priestess",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Cathedral.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Rung chuông đỏ ở pha 2 và 3."
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Overlord ở Yellow Shore.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Đánh cận chiến các khiên vàng."
+    },
+    {
+      "id": "let_go",
+      "name": "Let Go",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Xong Epilogue rồi hạ King lần nữa.",
+      "tags": [
+        "story"
+      ],
+      "step": 3,
+      "tip_vi": "Đi qua cổng, đừng kết liễu hắn."
+    },
+    {
+      "id": "never_let_go",
+      "name": "Never Let Go",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "into_yellow",
+      "name": "Into Yellow",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "the_blazing_throne",
+      "name": "The Blazing Throne",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "strange_is_the_night",
+      "name": "Strange Is The Night",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vào Banyan Tree một lần.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Mở sau Bastion."
+    },
+    {
+      "id": "shattered_glass",
+      "name": "Shattered Glass",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả 4 sự kiện ở Banyan Tree.",
+      "tags": [],
+      "step": 2,
+      "counter": 4,
+      "tip_vi": "Vào Banyan Tree mỗi khi xuất hiện trong cốt truyện."
+    },
+    {
+      "id": "nightmare_strands",
+      "name": "Nightmare Strands",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả 7 Nightmare Gate một lần.",
+      "tags": [],
+      "step": 3,
+      "counter": 7,
+      "tip_vi": "Vài cổng cần Grapple."
+    },
+    {
+      "id": "full_arsenal",
+      "name": "Full Arsenal",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mọi vũ khí chính và Power Weapon, mỗi loại 25 kill.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Xem thanh sử dụng trong Databank."
+    },
+    {
+      "id": "bullet_paradise",
+      "name": "Bullet Paradise",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 1.995 địch thường.",
+      "tags": [],
+      "step": 2,
+      "counter": 1995
+    },
+    {
+      "id": "carcosan_cartographer",
+      "name": "Carcosan Cartographer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "33 chuyến thám hiểm có Carcosan modifier.",
+      "tags": [],
+      "step": 3,
+      "counter": 33,
+      "tip_vi": "Shattered Descent nhanh nhất."
+    },
+    {
+      "id": "soltari_r_d",
+      "name": "Soltari R&D",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bắn thử mọi trait/biến thể vũ khí.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Nhặt và bắn thử mọi thứ."
+    },
+    {
+      "id": "break_the_cycle",
+      "name": "Break The Cycle",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hấp thụ 2.021 viên đạn bằng khiên.",
+      "tags": [],
+      "step": 2,
+      "counter": 2021
+    },
+    {
+      "id": "reinforced_carapace",
+      "name": "Reinforced Carapace",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt 20 Integrity Augment.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "eclipse_s_gift",
+      "name": "Eclipse's Gift",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt 70 Halcyon.",
+      "tags": [],
+      "step": 2,
+      "counter": 70,
+      "tip_vi": "Luôn chọn Halcyon ở rương đỏ."
+    },
+    {
+      "id": "carcosan_conqueror",
+      "name": "Carcosan Conqueror",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 10 địch Alpha.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "catch_and_release",
+      "name": "Catch And Release",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hấp thụ 3 thanh Power rồi hạ địch bằng Power Weapon.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần 90+ Power."
+    },
+    {
+      "id": "untouchable",
+      "name": "Untouchable",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Qua một biome không mất máu (trừ corruption) và không mất Adrenaline.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Để cuối; modifier giúp dễ hơn."
+    },
+    {
+      "id": "second_chance",
+      "name": "Second Chance",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Second Chance một lần.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Mua bằng 2 Halcyon ở Armor Matrix."
+    },
+    {
+      "id": "approach_vector",
+      "name": "Approach Vector",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh cận chiến trên không vào địch có khiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "overdriven",
+      "name": "OverDriven",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 30 địch bằng Overdrive trong một vòng.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "countermand",
+      "name": "Countermand",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm choáng 2 địch bằng một lần đỡ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "enforcer",
+      "name": "Enforcer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 7 địch trong 5 giây bằng Handcannon.",
+      "tags": [],
+      "step": 2,
+      "counter": 7
+    },
+    {
+      "id": "relentless",
+      "name": "Relentless",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "50 phát Rifle trúng liên tiếp.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "spread_the_cost",
+      "name": "Spread The Cost",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "7 phát shotgun liên tiếp trúng hết đạn chì.",
+      "tags": [],
+      "step": 2,
+      "counter": 7
+    },
+    {
+      "id": "vicious_circle",
+      "name": "Vicious Circle",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chakram trúng 4 địch trong 2 giây.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "all_shall_bow",
+      "name": "All Shall Bow",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nỏ trúng 3 địch cùng lúc.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "broadside",
+      "name": "Broadside",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 5 địch bằng một phát Prominence.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "atrophy",
+      "name": "Atrophy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 5 địch cùng lúc bằng Dispiritor.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "angle_of_attack",
+      "name": "Angle Of Attack",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ địch bằng đạn Nova Lance bật tường.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "radiance",
+      "name": "Radiance",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 3 địch cùng lúc bằng Illumine.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "fatal_triptych",
+      "name": "Fatal Triptych",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chết 3 lần trong một vòng.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dùng Second Chance giữa các lần chết."
+    },
+    {
+      "id": "war_within",
+      "name": "War Within",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt corruption tối đa và sống sót.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cầm Power Weapon nhưng đừng dùng."
+    },
+    {
+      "id": "never_enough",
+      "name": "Never Enough",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 20 Halcyon ở Yellow Shore.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "fall_from_grace",
+      "name": "Fall From Grace",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ địch bằng môi trường, không bắn.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Đỡ đạn đỏ khi chúng đứng trên khe vực."
+    },
+    {
+      "id": "vincible",
+      "name": "Vincible",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Qua một biome không dùng khiên.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "come_back_stronger",
+      "name": "Come Back Stronger",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chết lần đầu tiên.",
+      "tags": [],
+      "step": 1
+    }
+  ]
+}

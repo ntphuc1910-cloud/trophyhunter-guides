@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "pragmata",
+    "title": "Pragmata",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-04-17",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/pragmata-trophy-guide-roadmap/"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 6,
+    "hours_estimate": 30,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Khó vừa, khoảng 30 giờ, 2 lần chơi: một lần độ khó bất kỳ và một lần Lunatic (không mở trong New Game+).",
+    "warnings_vi": [
+      "You're Not Getting Away That Easy có thể bỏ lỡ: Sweeper xuất hiện ngẫu nhiên, gặp là hạ ngay.",
+      "Có 10 ô save tay: giữ save trước trận cuối."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 5,
+      "silver": 9,
+      "bronze": 21,
+      "total": 36
+    },
+    "hidden_count": 9,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần 1 + sưu tầm",
+      "note_vi": "Phá đảo và gom sưu tầm (12–15 giờ).",
+      "trophies": [
+        "rendezvous",
+        "power_trip",
+        "the_purr_fect_guide",
+        "another_pragmata",
+        "entrusted_memory",
+        "mission_unveiled",
+        "awakening",
+        "sentinel_breach",
+        "our_promise",
+        "small_talk",
+        "thanks_for_everything",
+        "peekaboo",
+        "for_me",
+        "you_re_not_getting_away_that_easy",
+        "wall_what_wall",
+        "well_spotted",
+        "top_shelf_item",
+        "can_t_stop_won_t_stop",
+        "round_em_up",
+        "courage_in_desperation",
+        "can_i_borrow_that",
+        "clean_up_on_aisle_three"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Unknown Signal",
+      "note_vi": "100% từng khu, boss mạnh hơn, 10 thử thách; lắp Black Box cho kết thúc.",
+      "trophies": [
+        "the_right_man_for_the_job",
+        "replicating_extraordinaire",
+        "blackout",
+        "mister_simulator",
+        "master_of_the_simulator",
+        "red_zoned_and_loving_it",
+        "mini_hunter_supreme",
+        "cradle_surveyor",
+        "escape_artist",
+        "a_lunar_challenge",
+        "it_s_over_6000",
+        "who_needs_guns"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Lunatic",
+      "note_vi": "Chơi lại cốt truyện ở Lunatic (khoảng 10 giờ, tùy kỹ năng).",
+      "trophies": [
+        "pragmata",
+        "lunar_supremacy"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "pragmata",
+      "name": "Pragmata",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "rendezvous",
+      "name": "Rendezvous",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Shelter.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "power_trip",
+      "name": "Power Trip",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Khôi phục điện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_purr_fect_guide",
+      "name": "The Purr-fect Guide",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Comms Tower.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "another_pragmata",
+      "name": "Another Pragmata",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Gặp cô bé bị mắc kẹt.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "entrusted_memory",
+      "name": "Entrusted Memory",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy mã dừng.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "mission_unveiled",
+      "name": "Mission Unveiled",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Nexus Tower.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "awakening",
+      "name": "Awakening",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Sửa Diana.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "sentinel_breach",
+      "name": "Sentinel Breach",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Sentinel.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "our_promise",
+      "name": "Our Promise",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo ở độ khó bất kỳ.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_right_man_for_the_job",
+      "name": "The Right Man for the Job",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Unknown Signal.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Lắp mod Black Box cho trùm cuối."
+    },
+    {
+      "id": "lunar_supremacy",
+      "name": "Lunar Supremacy",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở Lunatic.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 3,
+      "tip_vi": "Trophy khó nhất."
+    },
+    {
+      "id": "small_talk",
+      "name": "Small Talk",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nói chuyện với Diana ở Shelter.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "thanks_for_everything",
+      "name": "Thanks for Everything!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận một bức tranh từ Diana.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Tặng REM cho cô bé; có 4 bức."
+    },
+    {
+      "id": "peekaboo",
+      "name": "Peekaboo",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng trò trốn tìm với Diana.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "for_me",
+      "name": "For Me?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tặng một REM làm quà.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "replicating_extraordinaire",
+      "name": "Replicating Extraordinaire!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một bộ REM.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "blackout",
+      "name": "Blackout!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một Cabin Stamp Board.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần 9 Cabin Coin cho bảng đầu."
+    },
+    {
+      "id": "mister_simulator",
+      "name": "Mister Simulator",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mục tiêu chính của một Training Sim.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "master_of_the_simulator",
+      "name": "Master of the Simulator",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mục tiêu chính của mọi Training Sim.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "red_zoned_and_loving_it",
+      "name": "Red-Zoned and Loving It",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chiếm một Red Zone.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần Red Gate Key."
+    },
+    {
+      "id": "you_re_not_getting_away_that_easy",
+      "name": "You're Not Getting Away That Easy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một bot Sweeper.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Sweeper xuất hiện ngẫu nhiên.",
+        "how_to_avoid_vi": "Gặp là hạ ngay."
+      }
+    },
+    {
+      "id": "wall_what_wall",
+      "name": "Wall? What Wall?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một Holo-Wall.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "well_spotted",
+      "name": "Well Spotted!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn một Mini Cabin.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "mini_hunter_supreme",
+      "name": "Mini-Hunter Supreme",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Bắn đủ 15 Mini Cabin.",
+      "tags": [],
+      "step": 2,
+      "counter": 15,
+      "tip_vi": "3 cái mỗi khu, không có ở Advanced Pragmatics."
+    },
+    {
+      "id": "top_shelf_item",
+      "name": "Top-Shelf Item",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng vũ khí bằng Pure Lunum.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "can_t_stop_won_t_stop",
+      "name": "Can't Stop, Won't Stop",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "In mọi vũ khí, node và kỹ năng trong cốt truyện.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Cấp 1 là đủ."
+    },
+    {
+      "id": "cradle_surveyor",
+      "name": "Cradle Surveyor",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt 100% một khu.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Mọi sưu tầm trừ Mini Cabin."
+    },
+    {
+      "id": "escape_artist",
+      "name": "Escape Artist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở mọi cửa thoát hiểm.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_lunar_challenge",
+      "name": "A Lunar Challenge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành thử thách Unknown Signal đầu tiên.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "round_em_up",
+      "name": "Round 'Em Up",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 3 địch cùng lúc bằng Lim Recycler.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "MPA 05 hoặc Training Sim 10."
+    },
+    {
+      "id": "courage_in_desperation",
+      "name": "Courage in Desperation",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đẩy lùi LunaDigger ở Lunum Mines.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhảy xuống để dụ nó ra."
+    },
+    {
+      "id": "can_i_borrow_that",
+      "name": "Can I Borrow That?",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cướp khiên của bot Defender bằng Confuse.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lunum Mines 03."
+    },
+    {
+      "id": "clean_up_on_aisle_three",
+      "name": "Clean Up on Aisle Three",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tẩy sạch 3+ địch bị nhiễm cùng lúc.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Có từ Central Port."
+    },
+    {
+      "id": "it_s_over_6000",
+      "name": "IT'S OVER 6000!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Gây 6.000 sát thương súng trong một giây.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Training Mission 07."
+    },
+    {
+      "id": "who_needs_guns",
+      "name": "Who Needs Guns!?",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Gây 3.000 sát thương hack trong một lần hack.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chip Offense Mode; trận cuối cũng được."
+    }
+  ]
+}

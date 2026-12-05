@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "nioh_3",
+    "title": "Nioh 3",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-02-06",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/nioh-3-trophy-guide-roadmap/"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 5,
+    "hours_estimate": 50,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Trung bình, 40–60 giờ, một lần chơi, không có trophy bỏ lỡ. Phần lớn là sưu tầm theo từng vùng (Kodama, đền, suối nước nóng, Jizo, Scampuss, Chijiko...).",
+    "warnings_vi": [
+      "Chỉ có một autosave, không save tay.",
+      "Kodama đôi khi không xuất hiện: khởi động lại game hoặc đổi bản đồ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 10,
+      "bronze": 38,
+      "total": 51
+    },
+    "hidden_count": 8,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện + sưu tầm",
+      "note_vi": "Gom sưu tầm từng vùng, đạt Exploration Level 4 để tự đánh dấu phần còn lại.",
+      "trophies": [
+        "budding_talent",
+        "wanderer_in_time",
+        "guiding_mirror",
+        "the_old_tiger_departs",
+        "unbreakable_cause",
+        "the_queen_s_eyes_open",
+        "what_must_be_done",
+        "delusion_destroyed",
+        "as_shogun",
+        "guardian_spirit_s_aid",
+        "devotee",
+        "explorer",
+        "masterful_pupil",
+        "keen_eyed",
+        "eagle_eyed",
+        "unimpeded",
+        "spa_healer",
+        "spa_lover",
+        "kodama_leader",
+        "visiting_the_six_jizo",
+        "scampuss_enthusiast",
+        "soul_core_owner",
+        "base_captured",
+        "total_control",
+        "lesser_crucible_cleanser",
+        "lesser_crucible_eradicator"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Chiến đấu & hệ thống",
+      "note_vi": "Burst Break, Ninjutsu, Arts, vũ khí Crucible, Soul Core, triệu hồi yokai.",
+      "trophies": [
+        "grizzled_veteran",
+        "crucible_arts_adopter",
+        "arts_proficiency",
+        "ninjutsu",
+        "burst_break",
+        "yokai_manipulator",
+        "armor_s_real_value",
+        "latest_masterpiece",
+        "match_made_in_heaven",
+        "remodeler",
+        "teamwork",
+        "a_scampuss_s_best_friend",
+        "ruckus_in_the_sanctuary",
+        "pain_pain_go_away",
+        "distant_memories"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Hậu game",
+      "note_vi": "Myth còn lại, boss Demon ẩn, nhiệm vụ veteran, Dung Ball để cuối.",
+      "trophies": [
+        "you_are_nioh",
+        "answering_to_the_people",
+        "a_god_among_men",
+        "kunimatsu_s_pride",
+        "kunimatsu_s_envy",
+        "kunimatsu_s_obsession",
+        "senji_toyo",
+        "like_minded_friends",
+        "dung_ball_roller",
+        "nothing_left_to_learn"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "you_are_nioh",
+      "name": "You Are Nioh",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "answering_to_the_people",
+      "name": "Answering to the People",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Myth.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Hai Myth ẩn phải tự tìm."
+    },
+    {
+      "id": "budding_talent",
+      "name": "Budding Talent",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 10.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "grizzled_veteran",
+      "name": "Grizzled Veteran",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 100.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "wanderer_in_time",
+      "name": "Wanderer in Time",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Xong nhiệm vụ chính đầu tiên.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "guiding_mirror",
+      "name": "Guiding Mirror",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Nhận Guiding Mirror từ Ii Naotora.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_old_tiger_departs",
+      "name": "The Old Tiger Departs",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá Crucinite của Takeda Shingen.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "unbreakable_cause",
+      "name": "Unbreakable Cause",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá Crucinite của Minamoto no Yoritomo.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_queen_s_eyes_open",
+      "name": "The Queen's Eyes Open",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá Crucinite của Himiko.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "what_must_be_done",
+      "name": "What Must Be Done",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá Crucinite của Tokugawa Yoshinobu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "delusion_destroyed",
+      "name": "Delusion Destroyed",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá Crucinite của Hiruko.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "as_shogun",
+      "name": "As Shogun",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Trở thành shogun thứ ba.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "crucible_arts_adopter",
+      "name": "Crucible Arts Adopter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học Martial Art từ vũ khí Crucible.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Tăng độ thân thuộc vũ khí tối đa."
+    },
+    {
+      "id": "arts_proficiency",
+      "name": "Arts Proficiency",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "10 kill bằng Strong Attack hoặc Martial Art cường hóa.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "ninjutsu",
+      "name": "Ninjutsu",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "10 kill bằng Ninjutsu.",
+      "tags": [],
+      "step": 2,
+      "counter": 10,
+      "tip_vi": "Đòn cuối phải là Ninjutsu."
+    },
+    {
+      "id": "burst_break",
+      "name": "Burst Break",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "10 lần Burst Break.",
+      "tags": [],
+      "step": 2,
+      "counter": 10,
+      "tip_vi": "Bấm R2 đúng lúc đòn đỏ chạm tới."
+    },
+    {
+      "id": "guardian_spirit_s_aid",
+      "name": "Guardian Spirit's Aid",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Burst Break bằng Guardian Spirit lần đầu.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Mở sau Takeda Shingen."
+    },
+    {
+      "id": "yokai_manipulator",
+      "name": "Yokai Manipulator",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Triệu hồi yokai bằng Summoning Seal.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần Soul Core đã thanh tẩy."
+    },
+    {
+      "id": "devotee",
+      "name": "Devotee",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi đền có tên và tượng Bồ Tát.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đi gần là mở."
+    },
+    {
+      "id": "explorer",
+      "name": "Explorer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Exploration Level 4 ở một vùng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "masterful_pupil",
+      "name": "Masterful Pupil",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một master.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_god_among_men",
+      "name": "A God Among Men",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ mọi master.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "armor_s_real_value",
+      "name": "Armor's Real Value",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kích hoạt hiệu ứng đủ bộ giáp.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "latest_masterpiece",
+      "name": "Latest Masterpiece",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Rèn một món.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Mở Eternal Rift trước."
+    },
+    {
+      "id": "match_made_in_heaven",
+      "name": "Match Made in Heaven",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Soul Match một lần.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần Myth \"A Fierce Flame\"."
+    },
+    {
+      "id": "remodeler",
+      "name": "Remodeler",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tân trang một món.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Thợ rèn ở Eternal Rift."
+    },
+    {
+      "id": "keen_eyed",
+      "name": "Keen-Eyed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vuốt ve một Chijiko.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "eagle_eyed",
+      "name": "Eagle-Eyed",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vuốt ve mọi Chijiko.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "unimpeded",
+      "name": "Unimpeded",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng mọi loại Spirit Vein.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "teamwork",
+      "name": "Teamwork",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xong 3 nhiệm vụ cùng NPC hoặc Expedition.",
+      "tags": [],
+      "step": 2,
+      "counter": 3,
+      "tip_vi": "Acolyte tính khi chơi một mình."
+    },
+    {
+      "id": "a_scampuss_s_best_friend",
+      "name": "A Scampuss's Best Friend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tặng Furball cho Scampuss lớn.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Ở Eternal Rift."
+    },
+    {
+      "id": "spa_healer",
+      "name": "Spa Healer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tắm suối nước nóng đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "spa_lover",
+      "name": "Spa Lover",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tắm mọi suối nước nóng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "kodama_leader",
+      "name": "Kodama Leader",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dẫn mọi Kodama về nhà.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 1,
+      "glitch_vi": "Kodama đôi khi không hiện; khởi động lại game."
+    },
+    {
+      "id": "visiting_the_six_jizo",
+      "name": "Visiting the Six Jizo",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cầu nguyện ở cả 6 tượng Jizo.",
+      "tags": [],
+      "step": 1,
+      "counter": 6
+    },
+    {
+      "id": "scampuss_enthusiast",
+      "name": "Scampuss Enthusiast",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vuốt ve mọi Scampuss.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "soul_core_owner",
+      "name": "Soul Core Owner",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thanh tẩy một Soul Core.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Mang tới đền bất kỳ."
+    },
+    {
+      "id": "base_captured",
+      "name": "Base Captured",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chiếm một căn cứ địch.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "total_control",
+      "name": "Total Control",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chiếm mọi căn cứ địch.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "lesser_crucible_cleanser",
+      "name": "Lesser Crucible Cleanser",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thanh tẩy một Lesser Crucible.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "lesser_crucible_eradicator",
+      "name": "Lesser Crucible Eradicator",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thanh tẩy mọi Lesser Crucible.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "kunimatsu_s_pride",
+      "name": "Kunimatsu's Pride",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Demon of Pride.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss ẩn ở Warring States; để sau cốt truyện."
+    },
+    {
+      "id": "kunimatsu_s_envy",
+      "name": "Kunimatsu's Envy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Demon of Envy.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss ẩn ở Heian."
+    },
+    {
+      "id": "kunimatsu_s_obsession",
+      "name": "Kunimatsu's Obsession",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Demon of Obsession.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Boss ẩn ở Bakumatsu."
+    },
+    {
+      "id": "senji_toyo",
+      "name": "Senji Toyo",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Myth \"Memories in the Blade\".",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Tìm 3 thanh kiếm ẩn."
+    },
+    {
+      "id": "ruckus_in_the_sanctuary",
+      "name": "Ruckus in the Sanctuary",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn hết quạ và hạ Otoroshi.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ Black Feather Sanctuary; chơi lại được."
+    },
+    {
+      "id": "pain_pain_go_away",
+      "name": "Pain, Pain, Go Away",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đẩy lùi đòn chim của Murakumo.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ A Sinister End."
+    },
+    {
+      "id": "distant_memories",
+      "name": "Distant Memories",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xem cảnh suối nước nóng ở hai nhiệm vụ.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dark Roots, rồi Apparition of Ryotan Temple."
+    },
+    {
+      "id": "like_minded_friends",
+      "name": "Like-Minded Friends",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm hài lòng Toriyama Sekien trong Seeking Rare Yokai.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần Yokai Horde Picture Scroll trước."
+    },
+    {
+      "id": "dung_ball_roller",
+      "name": "Dung Ball Roller",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tặng 30 Dung Ball cho Tatsumaro.",
+      "tags": [],
+      "step": 3,
+      "counter": 30,
+      "tip_vi": "Farm ong; để cuối cùng."
+    },
+    {
+      "id": "nothing_left_to_learn",
+      "name": "Nothing Left to Learn",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả hai nhiệm vụ veteran.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần xong Novice và Adept trước."
+    }
+  ]
+}

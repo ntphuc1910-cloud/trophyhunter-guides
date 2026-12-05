@@ -1,0 +1,937 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "silent_hill_f",
+    "title": "Silent Hill f",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-09-25",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/silent-hill-f-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "SILENT HILL f"
+    ]
+  },
+  "platinum": {
+    "difficulty": 6,
+    "hours_estimate": 35,
+    "min_playthroughs": 3,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Khó vừa, 30–40 giờ, 3 lượt chơi đầy đủ + 1 lượt ngắn. 36 trophy có thể bỏ lỡ (mọi trophy ngoài cốt truyện), 5 kết thúc.",
+    "warnings_vi": [
+      "Trophy độ khó hành động cộng dồn (Lost in the Fog gồm cả Story/Hard), nhưng độ khó giải đố thì không: phải xong từng mức.",
+      "Có 10 ô save tay + 3 autosave: luôn lưu file Clear sau mỗi kết thúc.",
+      "Một số trophy có thể không mở khi chơi offline."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 1,
+      "silver": 9,
+      "bronze": 46,
+      "total": 57
+    },
+    "hidden_count": 18,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lượt 1 (NG)",
+      "note_vi": "Action Story + Puzzle Story; sưu tầm NG, kết thúc 1, lưu file Clear.",
+      "trophies": [
+        "surrounded_by_fog",
+        "the_fox_s_guidance",
+        "scarecrows_whispers",
+        "cleansed",
+        "on_the_way_to_school",
+        "shell_of_the_past",
+        "the_farewell_party",
+        "a_dangerous_path",
+        "plucked_wings",
+        "parting_on_good_terms",
+        "solar_lunar_eclipse",
+        "the_path_of_self_preservation",
+        "the_path_of_exultation",
+        "coming_home_to_roost",
+        "thankful_to_be_here",
+        "intellectual_pursuits",
+        "like_the_fleeing_hare",
+        "untouchable",
+        "acupuncture_specialist",
+        "a_federal_offense",
+        "the_sound_of_silence",
+        "go_away_you_ll_ruin_the_shop_s_reputation",
+        "no_one_left_behind",
+        "agile_escape",
+        "echoes_of_jealousy",
+        "o_divine_tree",
+        "just_shut_up_for_once_dad",
+        "sly_like_the_fox",
+        "where_are_you_going",
+        "the_bird_that_flies_highest",
+        "winners_don_t_do_drugs",
+        "the_truth_about_the_tsuneki_family"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Lượt 2 (NG+)",
+      "note_vi": "Puzzle Hard; sưu tầm NG+, kết thúc 2, 3 và 5; lưu file Clear sau kết thúc 2 và 3.",
+      "trophies": [
+        "fox_s_wedding",
+        "the_fox_wets_its_tail",
+        "the_great_space_invasion",
+        "grateful_for_a_worthy_foe",
+        "wise_researcher",
+        "fox_tamer",
+        "puppetmaster",
+        "the_malevolent_blade_never_rusts",
+        "treasured_belonging",
+        "be_free_of_your_hatred",
+        "close_to_the_sun",
+        "fervent_collector",
+        "omamori_collector",
+        "omamori_sage",
+        "inari_sama_s_secrets",
+        "fate_of_the_apostate"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Lượt 3 (NG+2)",
+      "note_vi": "Action và Puzzle Lost in the Fog; kết thúc 4 và tài liệu còn lại.",
+      "trophies": [
+        "ebisugaoka_in_silence",
+        "clear_skies",
+        "puzzle_master",
+        "god_slayer",
+        "a_gift_i_cannot_accept",
+        "a_miko_possessed",
+        "fires_of_jealousy",
+        "good_intentions"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Chơi lại từ file Clear NG+2 để lấy trophy lẻ còn thiếu.",
+      "trophies": [
+        "i_still_have_wings"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "i_still_have_wings",
+      "name": "I Still Have Wings",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "surrounded_by_fog",
+      "name": "Surrounded by Fog",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_fox_s_guidance",
+      "name": "The Fox's Guidance",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "scarecrows_whispers",
+      "name": "Scarecrows' Whispers",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "cleansed",
+      "name": "Cleansed",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "on_the_way_to_school",
+      "name": "On the Way to School",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shell_of_the_past",
+      "name": "Shell of the Past",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_farewell_party",
+      "name": "The Farewell Party",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_dangerous_path",
+      "name": "A Dangerous Path",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "plucked_wings",
+      "name": "Plucked Wings",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "parting_on_good_terms",
+      "name": "Parting on Good Terms",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "solar_lunar_eclipse",
+      "name": "Solar & Lunar Eclipse",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_path_of_self_preservation",
+      "name": "The Path of Self-Preservation",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_path_of_exultation",
+      "name": "The Path of Exultation",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "coming_home_to_roost",
+      "name": "Coming Home to Roost",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "fox_s_wedding",
+      "name": "Fox's Wedding",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Không dùng Red Capsule, lấy Sacred Sword (thanh tẩy hoặc bỏ lại), nhặt Agura no Hotei-sama."
+    },
+    {
+      "id": "the_fox_wets_its_tail",
+      "name": "The Fox Wets Its Tail",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Không dùng Red Capsule, lấy Sacred Sword nhưng không thanh tẩy."
+    },
+    {
+      "id": "ebisugaoka_in_silence",
+      "name": "Ebisugaoka in Silence",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc 4.",
+      "tags": [
+        "story"
+      ],
+      "step": 3,
+      "tip_vi": "Cần save đã có 2 kết thúc, không Red Capsule, thanh tẩy kiếm, dâng Brooch cho Ancient Jizo."
+    },
+    {
+      "id": "the_great_space_invasion",
+      "name": "The Great Space Invasion!",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc 5 (UFO).",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Nghe phát thanh UFO, đọc áp phích và bài review. Không tính trophy độ khó."
+    },
+    {
+      "id": "thankful_to_be_here",
+      "name": "Thankful to Be Here",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá đảo Action Story trở lên.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 1
+    },
+    {
+      "id": "grateful_for_a_worthy_foe",
+      "name": "Grateful for a Worthy Foe",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá đảo Action Hard trở lên.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 2
+    },
+    {
+      "id": "clear_skies",
+      "name": "Clear Skies",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo Action Lost in the Fog.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 3,
+      "tip_vi": "Đừng hạ độ khó khi game gợi ý sau nhiều lần chết."
+    },
+    {
+      "id": "intellectual_pursuits",
+      "name": "Intellectual Pursuits",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá đảo Puzzle Story.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 1
+    },
+    {
+      "id": "wise_researcher",
+      "name": "Wise Researcher",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá đảo Puzzle Hard.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 2
+    },
+    {
+      "id": "puzzle_master",
+      "name": "Puzzle Master",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo Puzzle Lost in the Fog.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 3
+    },
+    {
+      "id": "like_the_fleeing_hare",
+      "name": "Like the Fleeing Hare",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thoát Fog Monster ở Ebisugaoka không bị trúng đòn.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Thoát lại nếu bị trúng (tải checkpoint)."
+      }
+    },
+    {
+      "id": "untouchable",
+      "name": "Untouchable",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở Shrine Vault không bị trúng đòn.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Boss Shrine Path.",
+        "how_to_avoid_vi": "Dễ hơn ở NG+."
+      }
+    },
+    {
+      "id": "acupuncture_specialist",
+      "name": "Acupuncture Specialist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải câu đố bù nhìn không sai lần nào.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Sai thì thoát ra và làm lại từ đầu khu."
+      }
+    },
+    {
+      "id": "a_federal_offense",
+      "name": "A Federal Offense",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở hộp thư nhà Igarashi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Chìa khóa gần Sennensugi Shrine."
+      }
+    },
+    {
+      "id": "the_sound_of_silence",
+      "name": "The Sound of Silence",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Sakuko không trúng đòn chuông suzu.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Đâm để ngắt mỗi lần lao tới."
+      }
+    },
+    {
+      "id": "go_away_you_ll_ruin_the_shop_s_reputation",
+      "name": "Go Away! You'll Ruin the Shop's Reputation!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ quái khổng lồ ở cửa hàng tạp hóa.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Dụ quái nhỏ ra trước."
+      }
+    },
+    {
+      "id": "no_one_left_behind",
+      "name": "No One Left Behind",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chặn 8 địch hồi sinh dưới ánh đèn lồng xanh.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 8,
+      "missable": {
+        "deadline_vi": "Đoạn Eastern Worship Hall.",
+        "how_to_avoid_vi": "Lưu trước đoạn này."
+      }
+    },
+    {
+      "id": "agile_escape",
+      "name": "Agile Escape",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thoát Fog Monster ở Sugisato không bị trúng đòn.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Thoát ra và làm lại trước các con hét."
+      }
+    },
+    {
+      "id": "echoes_of_jealousy",
+      "name": "Echoes of Jealousy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Rinko mà không bị con rối gây sát thương.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Diệt nhanh con rối khi chúng chậm lại."
+      }
+    },
+    {
+      "id": "o_divine_tree",
+      "name": "O Divine Tree",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm cây tuyết tùng ngàn năm.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Lần ghé thứ 4 hoặc 5.",
+        "how_to_avoid_vi": "Theo hướng dẫn sưu tầm."
+      }
+    },
+    {
+      "id": "just_shut_up_for_once_dad",
+      "name": "Just Shut Up for Once, Dad!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ người cha trước người mẹ.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Bỏ qua boss nhỏ hơn."
+      }
+    },
+    {
+      "id": "sly_like_the_fox",
+      "name": "Sly Like the Fox",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải câu đố Inari không sai lần nào.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Treasure Hall.",
+        "how_to_avoid_vi": "Sai thì làm lại."
+      }
+    },
+    {
+      "id": "where_are_you_going",
+      "name": "Where Are You Going?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đuổi kịp Fog Monster 3 lần.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 3,
+      "missable": {
+        "deadline_vi": "Lần ghé Ebisugaoka thứ 6.",
+        "how_to_avoid_vi": "Lưu trước đoạn này."
+      }
+    },
+    {
+      "id": "the_bird_that_flies_highest",
+      "name": "The Bird that Flies Highest",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Shiromuku mà không chết.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Chỉ ở kết thúc 1.",
+        "how_to_avoid_vi": "Blessed Hand Mirror giúp ích."
+      }
+    },
+    {
+      "id": "fox_tamer",
+      "name": "Fox Tamer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ mọi quái triệu hồi trước Shichibi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Trận ở kết thúc 2.",
+        "how_to_avoid_vi": "Lưu trước trận."
+      }
+    },
+    {
+      "id": "puppetmaster",
+      "name": "Puppetmaster",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Tsukumogami không trúng mũi tên.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Trận ở kết thúc 2.",
+        "how_to_avoid_vi": "Lưu trước trận."
+      }
+    },
+    {
+      "id": "god_slayer",
+      "name": "God Slayer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ cả hai boss trong 10 phút.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Trận cuối kết thúc 4.",
+        "how_to_avoid_vi": "Chết ở checkpoint vẫn được."
+      }
+    },
+    {
+      "id": "winners_don_t_do_drugs",
+      "name": "Winners Don't Do Drugs",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tới nhà Iwai mà không dùng capsule nào.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "",
+        "how_to_avoid_vi": "Vứt capsule, không nhặt ở xưởng."
+      }
+    },
+    {
+      "id": "the_malevolent_blade_never_rusts",
+      "name": "The Malevolent Blade Never Rusts",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy Sacred Sword.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Cần NG+ và 5 lần dâng lễ Jizo.",
+        "how_to_avoid_vi": "Theo lộ trình NG+."
+      }
+    },
+    {
+      "id": "treasured_belonging",
+      "name": "Treasured Belonging",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy Agura no Hotei-sama.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Main Hall ở NG+, kết thúc 2.",
+        "how_to_avoid_vi": "Nhặt trong lượt NG+."
+      }
+    },
+    {
+      "id": "be_free_of_your_hatred",
+      "name": "Be Free of Your Hatred",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thanh tẩy Sacred Sword.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Câu đố Crimson Water, kết thúc 2 và 4.",
+        "how_to_avoid_vi": "Giải câu đố khi tới."
+      }
+    },
+    {
+      "id": "a_gift_i_cannot_accept",
+      "name": "A Gift I Cannot Accept",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dâng Brooch cho Ancient Jizo.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Lần ghé thứ 5 ở NG+2.",
+        "how_to_avoid_vi": "Theo lộ trình NG+2."
+      }
+    },
+    {
+      "id": "close_to_the_sun",
+      "name": "Close to the Sun",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tối đa Health, Sanity, Stamina.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần 18 Ema và 22.500 Faith."
+    },
+    {
+      "id": "fervent_collector",
+      "name": "Fervent Collector",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có đủ 6 nâng cấp túi đồ.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 6,
+      "missable": {
+        "deadline_vi": "Vật phẩm chia theo NG và NG+.",
+        "how_to_avoid_vi": "Nhặt đủ ở cả hai lượt theo hướng dẫn sưu tầm."
+      }
+    },
+    {
+      "id": "omamori_collector",
+      "name": "Omamori Collector",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Rút đủ mọi Omamori ở Hokora.",
+      "tags": [],
+      "step": 2,
+      "counter": 23,
+      "tip_vi": "23 lần rút, tổng 20.200 Faith."
+    },
+    {
+      "id": "omamori_sage",
+      "name": "Omamori Sage",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm đủ 17 Omamori ẩn.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 17,
+      "missable": {
+        "deadline_vi": "Vật phẩm chia theo NG và NG+.",
+        "how_to_avoid_vi": "Nhặt đủ ở cả hai lượt theo hướng dẫn sưu tầm."
+      }
+    },
+    {
+      "id": "inari_sama_s_secrets",
+      "name": "Inari-sama's Secrets",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở 4 cửa và 7 hộp.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Cần Brooch, NG+.",
+        "how_to_avoid_vi": "Theo lộ trình NG+."
+      }
+    },
+    {
+      "id": "the_truth_about_the_tsuneki_family",
+      "name": "The Truth about the Tsuneki Family",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 14 tài liệu gia đình.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 14,
+      "missable": {
+        "deadline_vi": "Chỉ ở NG.",
+        "how_to_avoid_vi": "Nhặt đủ ở lượt đầu."
+      }
+    },
+    {
+      "id": "fate_of_the_apostate",
+      "name": "Fate of the Apostate",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 6 Diary of Revenge.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "counter": 6,
+      "missable": {
+        "deadline_vi": "NG+, trong hộp Inari.",
+        "how_to_avoid_vi": "Nhặt ở NG+."
+      }
+    },
+    {
+      "id": "a_miko_possessed",
+      "name": "A Miko Possessed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 8 trang nhật ký của Sakuko.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "counter": 8,
+      "missable": {
+        "deadline_vi": "Worship Hall qua NG, NG+, NG+2.",
+        "how_to_avoid_vi": "Nhặt ở mỗi lượt."
+      }
+    },
+    {
+      "id": "fires_of_jealousy",
+      "name": "Fires of Jealousy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 5 trang nhật ký của Rinko.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "counter": 5,
+      "missable": {
+        "deadline_vi": "Worship Hall ở NG+2.",
+        "how_to_avoid_vi": "Nhặt ở NG+2."
+      }
+    },
+    {
+      "id": "good_intentions",
+      "name": "Good Intentions…",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 3 trang Clinical Trial.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "counter": 3,
+      "missable": {
+        "deadline_vi": "Lần ghé Ebisugaoka thứ 5, mỗi lượt một trang.",
+        "how_to_avoid_vi": "Nhặt ở mỗi lượt."
+      }
+    }
+  ]
+}
