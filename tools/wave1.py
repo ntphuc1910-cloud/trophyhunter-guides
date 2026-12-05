@@ -2,6 +2,7 @@
 Ghost of Tsushima, Elden Ring, Red Dead Redemption 2."""
 from guidelib import build, S, P
 from checklists_b import GOT_ALL
+from checklists_d import ER_ALL
 
 CS = "Lỡ thì chơi lại bằng Chọn chương."
 
@@ -353,7 +354,8 @@ build("elden_ring", "Elden Ring", "2022-02-25", P(
 1|B|Great Rune|Khôi phục sức mạnh một Great Rune.
 1|B|Erdtree Aflame|Đốt cây Erdtree.|h
 """, ["https://www.powerpyx.com/elden-ring-trophy-guide-roadmap/"],
-    platforms=("PS4", "PS5"), expect=(1, 3, 14, 24))
+    platforms=("PS4", "PS5"), expect=(1, 3, 14, 24),
+    version="0.2", checklists=ER_ALL)
 
 # ------------------------------------------------------------------ Red Dead Redemption 2
 RDR_MISS = "Trước khi hết Chương 4"

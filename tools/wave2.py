@@ -2,6 +2,7 @@
 from guidelib import build, S, P
 from checklists_a import SM_BACKPACKS, SM_LANDMARKS, SM_RESEARCH
 from checklists_c import AB_ALL
+from checklists_d import HZD_ALL
 
 # ------------------------------------------------------------------ Marvel's Spider-Man
 build("marvels_spider_man", "Marvel's Spider-Man Remastered", "2018-09-07", P(
@@ -134,7 +135,8 @@ build("horizon_zero_dawn", "Horizon Zero Dawn", "2017-02-28", P(
 2|B|Aided the defectors|Giúp nhóm đào ngũ.|t=Nhiệm vụ Traitor's Bounty và Queen's Gambit.
 2|B|Hunted Redmaw with Talanah|Cùng Talanah săn Redmaw.|t=Hoàn thành chuỗi nhiệm vụ Hunter's Lodge.
 """, ["https://powerpyx.com/horizon-zero-dawn-trophy-guide"],
-    platforms=("PS4", "PS5"), aliases=["Horizon Zero Dawn Remastered", "Horizon Zero Dawn Complete Edition"], expect=(1, 2, 5, 48))
+    platforms=("PS4", "PS5"), aliases=["Horizon Zero Dawn Remastered", "Horizon Zero Dawn Complete Edition"], expect=(1, 2, 5, 48),
+    version="0.2", checklists=HZD_ALL)
 
 # ------------------------------------------------------------------ GTA V
 GTA_C = "Chọn kết thúc C (Deathwish) ở nhiệm vụ cuối để còn làm được sau cốt truyện."

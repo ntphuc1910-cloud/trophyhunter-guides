@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2017-02-28",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -737,6 +737,158 @@
       "tags": [],
       "step": 2,
       "tip_vi": "Hoàn thành chuỗi nhiệm vụ Hunter's Lodge."
+    }
+  ],
+  "checklists": [
+    {
+      "id": "tallnecks",
+      "title_vi": "Tallneck (6)",
+      "trophies": [
+        "all_tallnecks_overridden"
+      ],
+      "groups": [
+        {
+          "title_vi": "",
+          "items": [
+            {
+              "id": "1",
+              "name": "Devil's Thirst",
+              "hint_vi": "Tallneck đầu tiên; leo xong sẽ hiện vị trí các Tallneck khác."
+            },
+            {
+              "id": "2",
+              "name": "Copper Deeps"
+            },
+            {
+              "id": "3",
+              "name": "Sun-Steps"
+            },
+            {
+              "id": "4",
+              "name": "Spearshafts"
+            },
+            {
+              "id": "5",
+              "name": "Rustwash"
+            },
+            {
+              "id": "6",
+              "name": "Frostfigures"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Leo lên đầu Tallneck và override để mở bản đồ khu vực. Không bỏ lỡ được."
+    },
+    {
+      "id": "bandit_camps",
+      "title_vi": "Trại cướp (6)",
+      "trophies": [
+        "cleared_all_the_bandit_camps"
+      ],
+      "groups": [
+        {
+          "title_vi": "",
+          "items": [
+            {
+              "id": "1",
+              "name": "Devil's Thirst Camp"
+            },
+            {
+              "id": "2",
+              "name": "Two Teeth"
+            },
+            {
+              "id": "3",
+              "name": "Hollow Fort"
+            },
+            {
+              "id": "4",
+              "name": "Gatelands Camp"
+            },
+            {
+              "id": "5",
+              "name": "Blackwing Snag"
+            },
+            {
+              "id": "6",
+              "name": "Shattered Kiln"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Trại hiện bằng biểu tượng đầu lâu xanh khi lại gần hoặc sau khi leo Tallneck. Xong cả 6 sẽ mở nhiệm vụ phụ mới."
+    },
+    {
+      "id": "cauldrons",
+      "title_vi": "Cauldron (4)",
+      "trophies": [
+        "all_cores_overridden"
+      ],
+      "groups": [
+        {
+          "title_vi": "",
+          "items": [
+            {
+              "id": "1",
+              "name": "Cauldron SIGMA",
+              "hint_vi": "Override: Grazer, Lancehorn, Sawtooth, Scrapper."
+            },
+            {
+              "id": "2",
+              "name": "Cauldron RHO",
+              "hint_vi": "Sườn núi tây nam Daytower Gate; đu dây xuống hang."
+            },
+            {
+              "id": "3",
+              "name": "Cauldron XI",
+              "hint_vi": "Cướp Excavation Key từ lính gác để mở cửa."
+            },
+            {
+              "id": "4",
+              "name": "Cauldron ZETA",
+              "hint_vi": "Cấp đề nghị khoảng 20; có Thunderjaw."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Bên trong cauldron không có lửa trại để lưu, nên lưu ở lửa trại gần nhất trước khi vào."
+    },
+    {
+      "id": "hunting_grounds",
+      "title_vi": "Bãi săn (5)",
+      "trophies": [
+        "all_suns_at_all_grounds",
+        "blazing_suns_at_all_grounds"
+      ],
+      "groups": [
+        {
+          "title_vi": "",
+          "items": [
+            {
+              "id": "1",
+              "name": "Nora Hunting Grounds"
+            },
+            {
+              "id": "2",
+              "name": "Valleymeet Hunting Grounds"
+            },
+            {
+              "id": "3",
+              "name": "Spurflints Hunting Grounds"
+            },
+            {
+              "id": "4",
+              "name": "Greatrun Hunting Grounds"
+            },
+            {
+              "id": "5",
+              "name": "Sun Furrows Hunting Grounds"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mỗi bãi có 3 thử thách. Tích khi đã đạt Blazing Sun cả 3 thử thách của bãi đó."
     }
   ]
 }

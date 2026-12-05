@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2022-02-25",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -582,6 +582,221 @@
         "story"
       ],
       "step": 1
+    }
+  ],
+  "checklists": [
+    {
+      "id": "legendary_armaments",
+      "title_vi": "Vũ khí huyền thoại (9)",
+      "trophies": [
+        "legendary_armaments"
+      ],
+      "groups": [
+        {
+          "title_vi": "",
+          "items": [
+            {
+              "id": "1",
+              "name": "Ruins Greatsword",
+              "hint_vi": "Redmane Castle (Caelid): canh giữ bởi Misbegotten Warrior và Crucible Knight."
+            },
+            {
+              "id": "2",
+              "name": "Eclipse Shotel",
+              "hint_vi": "Castle Sol (Mountaintops): Church of the Eclipse."
+            },
+            {
+              "id": "3",
+              "name": "Grafted Blade Greatsword",
+              "hint_vi": "Castle Morne (Weeping Peninsula): Leonine Misbegotten đánh rơi."
+            },
+            {
+              "id": "4",
+              "name": "Sword of Night and Flame",
+              "hint_vi": "Caria Manor (Liurnia): giấu trong lâu đài."
+            },
+            {
+              "id": "5",
+              "name": "Marais Executioner's Sword",
+              "hint_vi": "The Shaded Castle (Altus): Elemer of the Briar đánh rơi."
+            },
+            {
+              "id": "6",
+              "name": "Dark Moon Greatsword",
+              "hint_vi": "Moonlight Altar: nhận khi xong chuỗi nhiệm vụ của Ranni."
+            },
+            {
+              "id": "7",
+              "name": "Devourer's Scepter",
+              "hint_vi": "Crumbling Farum Azula: hạ Recusant Bernahl."
+            },
+            {
+              "id": "8",
+              "name": "Golden Order Greatsword",
+              "hint_vi": "Cave of the Forlorn (Consecrated Snowfield): Misbegotten Crusader đánh rơi."
+            },
+            {
+              "id": "9",
+              "name": "Bolt of Gransax",
+              "hint_vi": "Leyndell: cắm trên ngọn giáo của Gransax.",
+              "missable": true
+            }
+          ]
+        }
+      ],
+      "note_vi": "Bolt of Gransax mất nếu đi qua Farum Azula (Leyndell biến thành Ashen Capital) mà chưa nhặt."
+    },
+    {
+      "id": "legendary_ashes",
+      "title_vi": "Tro linh hồn huyền thoại (6)",
+      "trophies": [
+        "legendary_ashen_remains"
+      ],
+      "groups": [
+        {
+          "title_vi": "",
+          "items": [
+            {
+              "id": "1",
+              "name": "Lhutel the Headless",
+              "hint_vi": "Tombsward Catacombs: Cemetery Shade đánh rơi."
+            },
+            {
+              "id": "2",
+              "name": "Black Knife Tiche",
+              "hint_vi": "Ringleader's Evergaol: hạ Alecto."
+            },
+            {
+              "id": "3",
+              "name": "Redmane Knight Ogha",
+              "hint_vi": "War-Dead Catacombs: Putrid Tree Spirit đánh rơi."
+            },
+            {
+              "id": "4",
+              "name": "Mimic Tear",
+              "hint_vi": "Night's Sacred Ground (Nokron): rương sau cửa tượng imp."
+            },
+            {
+              "id": "5",
+              "name": "Ancient Dragon Knight Kristoff",
+              "hint_vi": "Sainted Hero's Grave, phía tây Leyndell."
+            },
+            {
+              "id": "6",
+              "name": "Cleanrot Knight Finlay",
+              "hint_vi": "Elphael, Brace of the Haligtree: rương có hiệp sĩ canh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legendary_spells",
+      "title_vi": "Phép huyền thoại (7)",
+      "trophies": [
+        "legendary_sorceries_and_incantations"
+      ],
+      "groups": [
+        {
+          "title_vi": "Incantation",
+          "items": [
+            {
+              "id": "1",
+              "name": "Flame of the Fell God",
+              "hint_vi": "Hạ Adan, Thief of Fire."
+            },
+            {
+              "id": "2",
+              "name": "Greyoll's Roar",
+              "hint_vi": "Đổi 3 Dragon Heart ở Cathedral of Dragon Communion sau khi hạ Greyoll."
+            },
+            {
+              "id": "3",
+              "name": "Elden Stars",
+              "hint_vi": "Deeproot Depths: gần grace Great Waterfall Crest."
+            }
+          ]
+        },
+        {
+          "title_vi": "Sorcery",
+          "items": [
+            {
+              "id": "4",
+              "name": "Founding Rain of Stars",
+              "hint_vi": "Heretical Rise: rương, đi qua cây cầu tàng hình."
+            },
+            {
+              "id": "5",
+              "name": "Ranni's Dark Moon",
+              "hint_vi": "Chelona's Rise: giải đố để vào tháp, rương trên đỉnh."
+            },
+            {
+              "id": "6",
+              "name": "Comet Azur",
+              "hint_vi": "Primeval Sorcerer Azur, vách đá đông bắc Hermit Village."
+            },
+            {
+              "id": "7",
+              "name": "Stars of Ruin",
+              "hint_vi": "Master Lusat ở Sellia Hideaway, sau Comet Azur và chuỗi nhiệm vụ Sellen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legendary_talismans",
+      "title_vi": "Bùa huyền thoại (8)",
+      "trophies": [
+        "legendary_talismans"
+      ],
+      "groups": [
+        {
+          "title_vi": "",
+          "items": [
+            {
+              "id": "1",
+              "name": "Radagon Icon",
+              "hint_vi": "Raya Lucaria: rương tầng hai gần grace Debate Parlor."
+            },
+            {
+              "id": "2",
+              "name": "Radagon's Soreseal",
+              "hint_vi": "Fort Faroth: trên một xác chết."
+            },
+            {
+              "id": "3",
+              "name": "Godfrey Icon",
+              "hint_vi": "Golden Lineage Evergaol: hạ Godefroy the Grafted."
+            },
+            {
+              "id": "4",
+              "name": "Moon of Nokstella",
+              "hint_vi": "Nokstella: rương bên dưới ngai lớn."
+            },
+            {
+              "id": "5",
+              "name": "Dragoncrest Greatshield Talisman",
+              "hint_vi": "Rương gần grace Drainage Channel."
+            },
+            {
+              "id": "6",
+              "name": "Marika's Soreseal",
+              "hint_vi": "Elphael: bệ thờ trong phòng cần Stonesword Key."
+            },
+            {
+              "id": "7",
+              "name": "Old Lord's Talisman",
+              "hint_vi": "Crumbling Farum Azula: trong rương."
+            },
+            {
+              "id": "8",
+              "name": "Erdtree's Favor +2",
+              "hint_vi": "Leyndell, Ashen Capital (cuối game): cây chết giữa các Ulcerated Tree Spirit."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

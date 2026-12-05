@@ -2,6 +2,7 @@
 Cyberpunk 2077, The Witcher 3, Death Stranding."""
 from guidelib import build, S, P, CL
 from checklists_a import RE4_VILLAGE, RE4_CASTLE, RE4_ISLAND
+from checklists_d import CP_TAROT
 
 RE4_CASTELLANS = CL("castellans", "Clockwork Castellan (16)", ["revolution_wind_up", "revolt_against_the_revolting"], """
 ## Làng (Ch.1–6)
@@ -368,7 +369,8 @@ build("cyberpunk_2077", "Cyberpunk 2077", "2020-12-10", P(
 4|B|Right Back At Ya|Hạ một địch vừa ném lựu đạn vào bạn.
 4|S|Legend of The Afterlife|Đạt Street Cred tối đa (50).|c=50
 """, ["https://www.powerpyx.com/cyberpunk-2077-trophy-guide-roadmap/"],
-    platforms=("PS4", "PS5"), aliases=["Cyberpunk"], expect=(1, 1, 17, 26))
+    platforms=("PS4", "PS5"), aliases=["Cyberpunk"], expect=(1, 1, 17, 26),
+    version="0.2", checklists=[CP_TAROT])
 
 # ------------------------------------------------------------------ The Witcher 3
 build("witcher_3", "The Witcher 3: Wild Hunt", "2015-05-19", P(

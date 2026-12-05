@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2020-12-10",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -678,6 +678,153 @@
       "tags": [],
       "step": 4,
       "counter": 50
+    }
+  ],
+  "checklists": [
+    {
+      "id": "tarot",
+      "title_vi": "Tranh Tarot (20)",
+      "trophies": [
+        "the_wandering_fool"
+      ],
+      "groups": [
+        {
+          "title_vi": "Watson (8)",
+          "items": [
+            {
+              "id": "1",
+              "name": "The Hanged Man",
+              "hint_vi": "Thành bên một tháp nước."
+            },
+            {
+              "id": "2",
+              "name": "The Emperor",
+              "hint_vi": "Biển quảng cáo ven đường."
+            },
+            {
+              "id": "3",
+              "name": "The Magician",
+              "hint_vi": "Bức tường dưới đường cao tốc."
+            },
+            {
+              "id": "4",
+              "name": "The Fool",
+              "hint_vi": "Bên phải cửa ngoài căn hộ của V."
+            },
+            {
+              "id": "5",
+              "name": "The Sun",
+              "hint_vi": "Bức tường ven đường."
+            },
+            {
+              "id": "6",
+              "name": "The World",
+              "hint_vi": "Sân thượng trên tiệm của Misty, lên bằng thang máy."
+            },
+            {
+              "id": "7",
+              "name": "The Chariot",
+              "hint_vi": "Hẻm trong khu chợ."
+            },
+            {
+              "id": "8",
+              "name": "The Empress",
+              "hint_vi": "Tường gần cầu thang club Afterlife."
+            }
+          ]
+        },
+        {
+          "title_vi": "Westbrook (4)",
+          "items": [
+            {
+              "id": "9",
+              "name": "The Hierophant",
+              "hint_vi": "Thành một đường hầm ngắn đầy rác."
+            },
+            {
+              "id": "10",
+              "name": "The Lovers",
+              "hint_vi": "Trong rạp chiếu phim ngoài trời, sau cánh cổng."
+            },
+            {
+              "id": "11",
+              "name": "The Moon",
+              "hint_vi": "Bức tường có graffiti con sói."
+            },
+            {
+              "id": "12",
+              "name": "Temperance",
+              "hint_vi": "North Oak Columbarium."
+            }
+          ]
+        },
+        {
+          "title_vi": "City Center (1)",
+          "items": [
+            {
+              "id": "13",
+              "name": "The Tower",
+              "hint_vi": "Bức tranh trưng bày trong một tòa nhà."
+            }
+          ]
+        },
+        {
+          "title_vi": "Heywood (2)",
+          "items": [
+            {
+              "id": "14",
+              "name": "The High Priestess",
+              "hint_vi": "Tầng trên cùng một khách sạn."
+            },
+            {
+              "id": "15",
+              "name": "Death",
+              "hint_vi": "Bên ngoài tòa nhà Embers."
+            }
+          ]
+        },
+        {
+          "title_vi": "Santo Domingo (2)",
+          "items": [
+            {
+              "id": "16",
+              "name": "Justice",
+              "hint_vi": "Trong một khu có địch."
+            },
+            {
+              "id": "17",
+              "name": "Strength",
+              "hint_vi": "Thành bên một căn nhà nhỏ."
+            }
+          ]
+        },
+        {
+          "title_vi": "Pacifica (1)",
+          "items": [
+            {
+              "id": "18",
+              "name": "The Hermit",
+              "hint_vi": "Thành bên nhà nguyện của Voodoo Boys."
+            }
+          ]
+        },
+        {
+          "title_vi": "Badlands (2)",
+          "items": [
+            {
+              "id": "19",
+              "name": "The Star",
+              "hint_vi": "Thành bên một căn nhà nhỏ."
+            },
+            {
+              "id": "20",
+              "name": "Wheel of Fortune",
+              "hint_vi": "Đống rác ngoài Sunset Motel."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mở từ Hồi 2 (nhiệm vụ Fool on the Hill của Misty). Bấm L1 để quét bức tranh. Hai lá Judgement và The Devil gắn với cốt truyện, không cần cho trophy."
     }
   ]
 }
