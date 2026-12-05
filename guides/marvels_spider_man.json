@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2018-09-07",
-    "guide_version": "0.2",
+    "guide_version": "0.3",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -1005,6 +1005,400 @@
         }
       ],
       "note_vi": "Kích hoạt tháp giám sát của từng quận thì ba lô hiện trên bản đồ; bấm R3 khi ở gần để quét. Không có ba lô nào bị bỏ lỡ."
+    },
+    {
+      "id": "landmarks",
+      "title_vi": "Địa danh chụp ảnh (47)",
+      "trophies": [
+        "sightseeing"
+      ],
+      "groups": [
+        {
+          "title_vi": "Midtown (15)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Daily Bugle HQ"
+            },
+            {
+              "id": "2",
+              "name": "Chrysler Building"
+            },
+            {
+              "id": "3",
+              "name": "Empire State Building",
+              "hint_vi": "Chụp trong một nhiệm vụ chính."
+            },
+            {
+              "id": "4",
+              "name": "Grand Central Terminal"
+            },
+            {
+              "id": "5",
+              "name": "Madison Square Park"
+            },
+            {
+              "id": "6",
+              "name": "New York Library"
+            },
+            {
+              "id": "7",
+              "name": "Queensboro Bridge"
+            },
+            {
+              "id": "8",
+              "name": "Radio City Music Hall"
+            },
+            {
+              "id": "9",
+              "name": "Rand Corporation"
+            },
+            {
+              "id": "10",
+              "name": "Rockefeller Center"
+            },
+            {
+              "id": "11",
+              "name": "Saint Patrick's Cathedral"
+            },
+            {
+              "id": "12",
+              "name": "Times Square"
+            },
+            {
+              "id": "13",
+              "name": "United Nations"
+            },
+            {
+              "id": "14",
+              "name": "Wakandan Embassy"
+            },
+            {
+              "id": "15",
+              "name": "Symkarian Embassy"
+            }
+          ]
+        },
+        {
+          "title_vi": "Financial District (7)",
+          "items": [
+            {
+              "id": "16",
+              "name": "Battery Park"
+            },
+            {
+              "id": "17",
+              "name": "Brooklyn Bridge",
+              "hint_vi": "Đi lên cầu tới chỗ giao nhau, chụp cả hai tháp."
+            },
+            {
+              "id": "18",
+              "name": "City Hall"
+            },
+            {
+              "id": "19",
+              "name": "Damage Control HQ"
+            },
+            {
+              "id": "20",
+              "name": "Municipal Building"
+            },
+            {
+              "id": "21",
+              "name": "Trinity Church"
+            },
+            {
+              "id": "22",
+              "name": "Wall Street"
+            }
+          ]
+        },
+        {
+          "title_vi": "Hell's Kitchen (6)",
+          "items": [
+            {
+              "id": "23",
+              "name": "Alias Investigations"
+            },
+            {
+              "id": "24",
+              "name": "Clinton Mission Shelter",
+              "hint_vi": "Từ tòa nhà đối diện, chụp cửa chính."
+            },
+            {
+              "id": "25",
+              "name": "Fisk Tower"
+            },
+            {
+              "id": "26",
+              "name": "Fogwell's Gym"
+            },
+            {
+              "id": "27",
+              "name": "Josie's Bar"
+            },
+            {
+              "id": "28",
+              "name": "Madison Square Garden"
+            }
+          ]
+        },
+        {
+          "title_vi": "Greenwich (5)",
+          "items": [
+            {
+              "id": "29",
+              "name": "FACT Channel Station HQ",
+              "hint_vi": "Lên tòa cao nhất phía trước, chụp tòa nhà có logo."
+            },
+            {
+              "id": "30",
+              "name": "Sanctum Sanctorum"
+            },
+            {
+              "id": "31",
+              "name": "The Flatiron Building",
+              "hint_vi": "Đứng trên cột đèn gần chân tòa nhà, chụp mặt tiền."
+            },
+            {
+              "id": "32",
+              "name": "Union Square Park"
+            },
+            {
+              "id": "33",
+              "name": "Washington Square Park"
+            }
+          ]
+        },
+        {
+          "title_vi": "Chinatown (4)",
+          "items": [
+            {
+              "id": "34",
+              "name": "Confucius Plaza"
+            },
+            {
+              "id": "35",
+              "name": "Manhattan Bridge"
+            },
+            {
+              "id": "36",
+              "name": "Mott Street"
+            },
+            {
+              "id": "37",
+              "name": "Williamsburg Bridge"
+            }
+          ]
+        },
+        {
+          "title_vi": "Upper East Side (3)",
+          "items": [
+            {
+              "id": "38",
+              "name": "Avengers Tower"
+            },
+            {
+              "id": "39",
+              "name": "The Raft"
+            },
+            {
+              "id": "40",
+              "name": "The Solomon R Guggenheim Museum",
+              "hint_vi": "Đứng trên cột đèn ngoài phố, chụp tên bảo tàng."
+            }
+          ]
+        },
+        {
+          "title_vi": "Upper West Side (3)",
+          "items": [
+            {
+              "id": "41",
+              "name": "Lincoln Center",
+              "hint_vi": "Khung hình gồm lối đi chính và các tòa nhà."
+            },
+            {
+              "id": "42",
+              "name": "Morningside University Main Campus",
+              "hint_vi": "Chụp tòa chính từ cạnh tòa nhà đối diện khuôn viên."
+            },
+            {
+              "id": "43",
+              "name": "Natural History Museum",
+              "hint_vi": "Đứng trên cột đèn dọc phố, chụp mặt tiền."
+            }
+          ]
+        },
+        {
+          "title_vi": "Central Park (2)",
+          "items": [
+            {
+              "id": "44",
+              "name": "Bethesda Fountain"
+            },
+            {
+              "id": "45",
+              "name": "Manhattan Museum of Contemporary Art"
+            }
+          ]
+        },
+        {
+          "title_vi": "Harlem (1)",
+          "items": [
+            {
+              "id": "46",
+              "name": "The Bar With No Name",
+              "hint_vi": "Từ dưới phố, chụp mặt tiền quán."
+            }
+          ]
+        },
+        {
+          "title_vi": "Khác",
+          "items": [
+            {
+              "id": "47",
+              "name": "ESU (Empire State University)",
+              "hint_vi": "Xem vị trí trên bản đồ."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mở camera bằng nhiệm vụ Landmarking. Địa danh có đánh dấu trên bản đồ; tới gần, mở camera và chỉnh tới khi khung chuyển xanh rồi chụp. Không bỏ lỡ được."
+    },
+    {
+      "id": "research",
+      "title_vi": "Trạm nghiên cứu Oscorp (17)",
+      "trophies": [
+        "r_d"
+      ],
+      "groups": [
+        {
+          "title_vi": "Harlem (3)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Ventilate the Problem",
+              "hint_vi": "Bắn 15 lỗ thông gió trên các tòa được đánh dấu trong 45 giây, rồi vặn van."
+            },
+            {
+              "id": "2",
+              "name": "Shaking Harlem",
+              "hint_vi": "Cần kỹ năng Ground Strike: dùng nó giải tỏa 3 điểm áp suất cao."
+            },
+            {
+              "id": "3",
+              "name": "Visibly Shaken",
+              "hint_vi": "Tàng hình, áp sát và phá drone mà không bị phát hiện."
+            }
+          ]
+        },
+        {
+          "title_vi": "Upper West Side (2)",
+          "items": [
+            {
+              "id": "4",
+              "name": "Spider-Bot",
+              "hint_vi": "Tìm con Spider-Bot bị lạc."
+            },
+            {
+              "id": "5",
+              "name": "Lightning Rod",
+              "hint_vi": "Mở sau khi xong mọi trạm khác: xoay ăng-ten nối các tháp tín hiệu."
+            }
+          ]
+        },
+        {
+          "title_vi": "Upper East Side (1)",
+          "items": [
+            {
+              "id": "6",
+              "name": "Dive and Dash",
+              "hint_vi": "Lấy mẫu tảo và lặn sâu vài lần."
+            }
+          ]
+        },
+        {
+          "title_vi": "Hell's Kitchen (2)",
+          "items": [
+            {
+              "id": "7",
+              "name": "Vaccinate the Fish",
+              "hint_vi": "Tìm và xử lý các thùng bị nhiễm ở bến tàu."
+            },
+            {
+              "id": "8",
+              "name": "Snapping Up Smog",
+              "hint_vi": "Đu qua 8 đám khói rồi chụp 2 xe gây ô nhiễm."
+            }
+          ]
+        },
+        {
+          "title_vi": "Midtown (4)",
+          "items": [
+            {
+              "id": "9",
+              "name": "Reboot Times Square",
+              "hint_vi": "Đu qua các bảng quảng cáo, bắn tơ điện vào các điểm."
+            },
+            {
+              "id": "10",
+              "name": "Pigeon Vaccine",
+              "hint_vi": "Tiêm vắc-xin cho bồ câu ở cả 3 công viên."
+            },
+            {
+              "id": "11",
+              "name": "Chemical Leak",
+              "hint_vi": "Giải câu đố chặn rò rỉ hóa chất."
+            },
+            {
+              "id": "12",
+              "name": "Data Chain",
+              "hint_vi": "Giải câu đố căn chỉnh máy chủ ESU."
+            }
+          ]
+        },
+        {
+          "title_vi": "Greenwich (1)",
+          "items": [
+            {
+              "id": "13",
+              "name": "Hiding in the Crowd",
+              "hint_vi": "Chặn rò rỉ nhiên liệu rồi bắt tên trộm."
+            }
+          ]
+        },
+        {
+          "title_vi": "Chinatown (2)",
+          "items": [
+            {
+              "id": "14",
+              "name": "Under Pressure",
+              "hint_vi": "Bịt chỗ rò và dọn vật cản dòng nước."
+            },
+            {
+              "id": "15",
+              "name": "Smog Alert",
+              "hint_vi": "Đu qua 8 đám khói rồi chụp 3 xe."
+            }
+          ]
+        },
+        {
+          "title_vi": "Financial District (2)",
+          "items": [
+            {
+              "id": "16",
+              "name": "Bacteria Buddies",
+              "hint_vi": "Tới ESU mà không đu tơ, rồi tìm hóa chất."
+            },
+            {
+              "id": "17",
+              "name": "Cell Tower Frequency",
+              "hint_vi": "Cần Electric Web (sau nhiệm vụ Wheels Within Wheels): reset các tháp gây nhiễu."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mỗi trạm: truy cập bảng điều khiển rồi hoàn thành thử thách. Hạng thử thách không ảnh hưởng trophy."
     }
   ]
 }

@@ -1,6 +1,7 @@
 """Đợt 1: TLOU Part I, TLOU Part II, God of War (2018), God of War Ragnarök, Spider-Man 2,
 Ghost of Tsushima, Elden Ring, Red Dead Redemption 2."""
 from guidelib import build, S, P
+from checklists_b import GOT_ALL
 
 CS = "Lỡ thì chơi lại bằng Chọn chương."
 
@@ -295,7 +296,8 @@ build("ghost_of_tsushima", "Ghost of Tsushima", "2020-07-17", P(
 2|B|A New Safe Haven|Giải phóng mọi vùng chiếm đóng ở Kamiagata.
 2|S|Master Liberator|Giải phóng toàn đảo Tsushima.
 """, ["https://www.powerpyx.com/ghost-of-tsushima-trophy-guide-roadmap/"],
-    platforms=("PS4", "PS5"), aliases=["Ghost of Tsushima Director's Cut"], expect=(1, 2, 9, 40))
+    platforms=("PS4", "PS5"), aliases=["Ghost of Tsushima Director's Cut"], expect=(1, 2, 9, 40),
+    version="0.2", checklists=GOT_ALL)
 
 # ------------------------------------------------------------------ Elden Ring
 ER_END = "Mỗi kết thúc khóa các kết thúc còn lại – backup save (USB/PS Plus) ngay trước khi chạm vào ngai/hành động cuối, rồi tải lại để lấy kết thúc khác."

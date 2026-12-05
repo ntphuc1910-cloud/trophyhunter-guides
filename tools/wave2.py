@@ -1,6 +1,6 @@
 """Đợt 2: Marvel's Spider-Man (Remastered), Horizon Zero Dawn, GTA V, Bloodborne, Demon's Souls (PS5), Astro Bot."""
 from guidelib import build, S, P
-from checklists_a import SM_BACKPACKS
+from checklists_a import SM_BACKPACKS, SM_LANDMARKS, SM_RESEARCH
 
 # ------------------------------------------------------------------ Marvel's Spider-Man
 build("marvels_spider_man", "Marvel's Spider-Man Remastered", "2018-09-07", P(
@@ -64,7 +64,7 @@ build("marvels_spider_man", "Marvel's Spider-Man Remastered", "2018-09-07", P(
 2|S|Master of Masters|Hạ Taskmaster.|t=Mở sau khi xong cả 16 thử thách.
 """, ["https://powerpyx.com/marvels-spider-man-2018-trophy-guide-roadmap"],
     platforms=("PS4", "PS5"), aliases=["Marvel's Spider-Man", "Spider-Man Remastered"], expect=(1, 2, 10, 38),
-    version="0.2", checklists=[SM_BACKPACKS])
+    version="0.3", checklists=[SM_BACKPACKS, SM_LANDMARKS, SM_RESEARCH])
 
 # ------------------------------------------------------------------ Horizon Zero Dawn
 build("horizon_zero_dawn", "Horizon Zero Dawn", "2017-02-28", P(

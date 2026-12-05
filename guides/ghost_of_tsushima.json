@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2020-07-17",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -693,6 +693,1252 @@
       "desc_vi": "Giải phóng toàn đảo Tsushima.",
       "tags": [],
       "step": 2
+    }
+  ],
+  "checklists": [
+    {
+      "id": "side_tales",
+      "title_vi": "Tales of Tsushima (61)",
+      "trophies": [
+        "helping_sword_hand"
+      ],
+      "groups": [
+        {
+          "title_vi": "Izuhara (21)",
+          "items": [
+            {
+              "id": "1",
+              "name": "The Sensei and the Student",
+              "hint_vi": "Ishikawa 2/9"
+            },
+            {
+              "id": "2",
+              "name": "The Past Never Passes",
+              "hint_vi": "Ishikawa 3/9"
+            },
+            {
+              "id": "3",
+              "name": "The Way of the Bow",
+              "hint_vi": "Ishikawa 4/9"
+            },
+            {
+              "id": "4",
+              "name": "The Headman",
+              "hint_vi": "Masako 2/9"
+            },
+            {
+              "id": "5",
+              "name": "The Husband",
+              "hint_vi": "Masako 3/9"
+            },
+            {
+              "id": "6",
+              "name": "The Traitor",
+              "hint_vi": "Masako 4/9"
+            },
+            {
+              "id": "7",
+              "name": "Servant of the People",
+              "hint_vi": "Kenji 1/3"
+            },
+            {
+              "id": "8",
+              "name": "Unfinished Business"
+            },
+            {
+              "id": "9",
+              "name": "Lost at Sea"
+            },
+            {
+              "id": "10",
+              "name": "A Healer's Touch"
+            },
+            {
+              "id": "11",
+              "name": "Empty Baskets"
+            },
+            {
+              "id": "12",
+              "name": "Honor Buried Deep"
+            },
+            {
+              "id": "13",
+              "name": "The Value of Sake"
+            },
+            {
+              "id": "14",
+              "name": "For Tsushima"
+            },
+            {
+              "id": "15",
+              "name": "The Cost of Iron"
+            },
+            {
+              "id": "16",
+              "name": "A Place to Call Home"
+            },
+            {
+              "id": "17",
+              "name": "The Other Side of Honor"
+            },
+            {
+              "id": "18",
+              "name": "Whispers in the Woods"
+            },
+            {
+              "id": "19",
+              "name": "Incident at Hiyoshi Pass"
+            },
+            {
+              "id": "20",
+              "name": "A Mother's Peace",
+              "hint_vi": "Masako"
+            },
+            {
+              "id": "21",
+              "name": "The Laughing Bandits"
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama (32)",
+          "items": [
+            {
+              "id": "22",
+              "name": "The Last Warrior Monk",
+              "hint_vi": "Norio 1/9"
+            },
+            {
+              "id": "23",
+              "name": "Three Actions, Three Illusions",
+              "hint_vi": "Norio 2/9"
+            },
+            {
+              "id": "24",
+              "name": "Ghosts in the Fog",
+              "hint_vi": "Norio 3/9"
+            },
+            {
+              "id": "25",
+              "name": "The Birth of Suffering",
+              "hint_vi": "Norio 4/9"
+            },
+            {
+              "id": "26",
+              "name": "The Blood Sutra",
+              "hint_vi": "Norio 5/9"
+            },
+            {
+              "id": "27",
+              "name": "The Cause of Suffering",
+              "hint_vi": "Norio 6/9"
+            },
+            {
+              "id": "28",
+              "name": "The End of Suffering",
+              "hint_vi": "Norio 7/9"
+            },
+            {
+              "id": "29",
+              "name": "Dreams of Conquest",
+              "hint_vi": "Ishikawa 5/9"
+            },
+            {
+              "id": "30",
+              "name": "The Ghost and the Demon Sensei",
+              "hint_vi": "Ishikawa 6/9"
+            },
+            {
+              "id": "31",
+              "name": "The Terror of Otsuna",
+              "hint_vi": "Ishikawa 7/9"
+            },
+            {
+              "id": "32",
+              "name": "Laid to Rest",
+              "hint_vi": "Ishikawa 9/9"
+            },
+            {
+              "id": "33",
+              "name": "Nattou and the Sake Seller",
+              "hint_vi": "Kenji 2/3"
+            },
+            {
+              "id": "34",
+              "name": "The Delicate Art of Negotiation",
+              "hint_vi": "Kenji 3/3"
+            },
+            {
+              "id": "35",
+              "name": "The Tale of Yuna",
+              "hint_vi": "Yuna 1/4"
+            },
+            {
+              "id": "36",
+              "name": "Silent Death",
+              "hint_vi": "Yuna 2/4"
+            },
+            {
+              "id": "37",
+              "name": "The Black Wolf",
+              "hint_vi": "Yuna 3/4"
+            },
+            {
+              "id": "38",
+              "name": "Message in Blood",
+              "hint_vi": "Yuna 4/4"
+            },
+            {
+              "id": "39",
+              "name": "The Fool",
+              "hint_vi": "Masako 5/9"
+            },
+            {
+              "id": "40",
+              "name": "The Family Man",
+              "hint_vi": "Masako 6/9"
+            },
+            {
+              "id": "41",
+              "name": "The Thief",
+              "hint_vi": "Masako 7/9"
+            },
+            {
+              "id": "42",
+              "name": "The Conspirator",
+              "hint_vi": "Masako 8/9"
+            },
+            {
+              "id": "43",
+              "name": "The Proud Do Not Endure",
+              "hint_vi": "Yuriko 1/2"
+            },
+            {
+              "id": "44",
+              "name": "The Art of Seeing",
+              "hint_vi": "Yuriko 2/2"
+            },
+            {
+              "id": "45",
+              "name": "A Wealthy Man Has All He Needs"
+            },
+            {
+              "id": "46",
+              "name": "A Thief of Innocence"
+            },
+            {
+              "id": "47",
+              "name": "The River Children"
+            },
+            {
+              "id": "48",
+              "name": "The Generosity of Lady Sanjo"
+            },
+            {
+              "id": "49",
+              "name": "Peace for the Divine"
+            },
+            {
+              "id": "50",
+              "name": "Flesh and Stone"
+            },
+            {
+              "id": "51",
+              "name": "The Burden of Theft"
+            },
+            {
+              "id": "52",
+              "name": "A Final Request"
+            },
+            {
+              "id": "53",
+              "name": "A Debt Repaid"
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata (8)",
+          "items": [
+            {
+              "id": "54",
+              "name": "Friends in Passing",
+              "hint_vi": "Ishikawa 8/9"
+            },
+            {
+              "id": "55",
+              "name": "The Sister Betrayed",
+              "hint_vi": "Masako 9/9"
+            },
+            {
+              "id": "56",
+              "name": "The Guardian of Tsushima",
+              "hint_vi": "Norio 8/9"
+            },
+            {
+              "id": "57",
+              "name": "This Threefold World",
+              "hint_vi": "Norio 9/9"
+            },
+            {
+              "id": "58",
+              "name": "Fit for the Khan"
+            },
+            {
+              "id": "59",
+              "name": "A Father's Choice"
+            },
+            {
+              "id": "60",
+              "name": "Hidden in Snow"
+            },
+            {
+              "id": "61",
+              "name": "The Cost of Fear"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Không gồm Mythic Tales. Đối chiếu trong Journal > Tales of Tsushima để biết còn thiếu nhiệm vụ nào."
+    },
+    {
+      "id": "companions",
+      "title_vi": "Tale của đồng đội (31)",
+      "trophies": [
+        "the_warrior_monk",
+        "the_vengeful_warrior",
+        "the_unbending_archer",
+        "the_headstrong_thief"
+      ],
+      "groups": [
+        {
+          "title_vi": "Ishikawa (9)",
+          "items": [
+            {
+              "id": "1",
+              "name": "The Tale of Sensei Ishikawa",
+              "hint_vi": "Nhiệm vụ chính, Hồi 1."
+            },
+            {
+              "id": "2",
+              "name": "The Sensei and the Student"
+            },
+            {
+              "id": "3",
+              "name": "The Past Never Passes"
+            },
+            {
+              "id": "4",
+              "name": "The Way of the Bow"
+            },
+            {
+              "id": "5",
+              "name": "Dreams of Conquest"
+            },
+            {
+              "id": "6",
+              "name": "The Ghost and the Demon Sensei"
+            },
+            {
+              "id": "7",
+              "name": "The Terror of Otsuna"
+            },
+            {
+              "id": "8",
+              "name": "Friends in Passing"
+            },
+            {
+              "id": "9",
+              "name": "Laid to Rest"
+            }
+          ]
+        },
+        {
+          "title_vi": "Masako (9)",
+          "items": [
+            {
+              "id": "10",
+              "name": "The Tale of Lady Masako",
+              "hint_vi": "Nhiệm vụ chính, Hồi 1."
+            },
+            {
+              "id": "11",
+              "name": "The Headman"
+            },
+            {
+              "id": "12",
+              "name": "The Husband"
+            },
+            {
+              "id": "13",
+              "name": "The Traitor"
+            },
+            {
+              "id": "14",
+              "name": "The Fool"
+            },
+            {
+              "id": "15",
+              "name": "The Family Man"
+            },
+            {
+              "id": "16",
+              "name": "The Thief"
+            },
+            {
+              "id": "17",
+              "name": "The Conspirator"
+            },
+            {
+              "id": "18",
+              "name": "The Sister Betrayed"
+            }
+          ]
+        },
+        {
+          "title_vi": "Norio (9)",
+          "items": [
+            {
+              "id": "19",
+              "name": "The Last Warrior Monk"
+            },
+            {
+              "id": "20",
+              "name": "Three Actions, Three Illusions"
+            },
+            {
+              "id": "21",
+              "name": "Ghosts in the Fog"
+            },
+            {
+              "id": "22",
+              "name": "The Birth of Suffering"
+            },
+            {
+              "id": "23",
+              "name": "The Blood Sutra"
+            },
+            {
+              "id": "24",
+              "name": "The Cause of Suffering"
+            },
+            {
+              "id": "25",
+              "name": "The End of Suffering"
+            },
+            {
+              "id": "26",
+              "name": "The Guardian of Tsushima"
+            },
+            {
+              "id": "27",
+              "name": "This Threefold World"
+            }
+          ]
+        },
+        {
+          "title_vi": "Yuna (4)",
+          "items": [
+            {
+              "id": "28",
+              "name": "The Tale of Yuna"
+            },
+            {
+              "id": "29",
+              "name": "Silent Death"
+            },
+            {
+              "id": "30",
+              "name": "The Black Wolf"
+            },
+            {
+              "id": "31",
+              "name": "Message in Blood"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mỗi nhóm ứng với một trophy (Ishikawa: The Unbending Archer, Masako: The Vengeful Warrior, Norio: The Warrior Monk, Yuna: The Headstrong Thief)."
+    },
+    {
+      "id": "mythic",
+      "title_vi": "Mythic Tales (7)",
+      "trophies": [
+        "teller_of_tales"
+      ],
+      "groups": [
+        {
+          "title_vi": "Izuhara",
+          "items": [
+            {
+              "id": "1",
+              "name": "The Heavenly Strike"
+            },
+            {
+              "id": "2",
+              "name": "The Curse of Uchitsune"
+            },
+            {
+              "id": "3",
+              "name": "The Legend of Tadayori"
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama",
+          "items": [
+            {
+              "id": "4",
+              "name": "The Six Blades of Kojiro"
+            },
+            {
+              "id": "5",
+              "name": "The Unbreakable Gosaku"
+            },
+            {
+              "id": "6",
+              "name": "The Spirit of Yarikawa's Vengeance"
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata",
+          "items": [
+            {
+              "id": "7",
+              "name": "The Undying Flame"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Không bỏ lỡ được. Theo dõi trong Journal > Mythic Tales."
+    },
+    {
+      "id": "shinto",
+      "title_vi": "Đền Thần đạo (16)",
+      "trophies": [
+        "favor_of_the_kami"
+      ],
+      "groups": [
+        {
+          "title_vi": "Izuhara (7)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Arrow Peak Shrine"
+            },
+            {
+              "id": "2",
+              "name": "Winding Mountain Shrine"
+            },
+            {
+              "id": "3",
+              "name": "Plum Blossom Shrine"
+            },
+            {
+              "id": "4",
+              "name": "Golden Summit Shrine"
+            },
+            {
+              "id": "5",
+              "name": "Stone Dragon Shrine"
+            },
+            {
+              "id": "6",
+              "name": "Spring Falls Shrine"
+            },
+            {
+              "id": "7",
+              "name": "Mending Rock Shrine"
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama (6)",
+          "items": [
+            {
+              "id": "8",
+              "name": "Marsh Rock Shrine"
+            },
+            {
+              "id": "9",
+              "name": "Scarlet Rock Shrine"
+            },
+            {
+              "id": "10",
+              "name": "Hazy Cliff Shrine"
+            },
+            {
+              "id": "11",
+              "name": "Lush Peak Shrine"
+            },
+            {
+              "id": "12",
+              "name": "Cloud Ridge Shrine"
+            },
+            {
+              "id": "13",
+              "name": "Turtle Rock Shrine",
+              "hint_vi": "Cần móc leo (grappling hook)."
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata (3)",
+          "items": [
+            {
+              "id": "14",
+              "name": "Frost Cliff Shrine"
+            },
+            {
+              "id": "15",
+              "name": "Crane Mountain Shrine"
+            },
+            {
+              "id": "16",
+              "name": "Snowlit Peak Shrine"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Tìm cổng torii nhỏ dọc đường để lần ra đền. Một số đền cần móc leo (mở ở Hồi 2). Không bỏ lỡ được; đền trên đảo Iki (DLC) không tính."
+    },
+    {
+      "id": "lighthouses",
+      "title_vi": "Hải đăng (8)",
+      "trophies": [
+        "light_the_way"
+      ],
+      "groups": [
+        {
+          "title_vi": "Cốt truyện (tự thắp)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Tsutsu",
+              "hint_vi": "Tự thắp trong \"The Tale of Ryuzo\" (Hồi 1)."
+            },
+            {
+              "id": "2",
+              "name": "Akashima",
+              "hint_vi": "Tự thắp trong \"A New Horizon\" (Hồi 2)."
+            }
+          ]
+        },
+        {
+          "title_vi": "Izuhara",
+          "items": [
+            {
+              "id": "3",
+              "name": "Ariake"
+            },
+            {
+              "id": "4",
+              "name": "Komoda"
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama",
+          "items": [
+            {
+              "id": "5",
+              "name": "Kubara"
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata",
+          "items": [
+            {
+              "id": "6",
+              "name": "Sago"
+            },
+            {
+              "id": "7",
+              "name": "Kin"
+            },
+            {
+              "id": "8",
+              "name": "Jogaku",
+              "hint_vi": "Có người báo chỉ thắp được sau nhiệm vụ \"Eternal Blue Sky\"; nên lưu trước khi thắp."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Giải phóng vùng Mông Cổ chiếm đóng sẽ hiện dấu ? của hải đăng trên bản đồ. Leo lên đỉnh và châm lửa. Không bỏ lỡ được."
+    },
+    {
+      "id": "hot_springs",
+      "title_vi": "Suối nước nóng (18)",
+      "trophies": [
+        "body_mind_and_spirit"
+      ],
+      "groups": [
+        {
+          "title_vi": "Izuhara (9)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Seaside Hot Spring"
+            },
+            {
+              "id": "2",
+              "name": "Quiet Basin Hot Spring"
+            },
+            {
+              "id": "3",
+              "name": "Rising Trees Hot Spring"
+            },
+            {
+              "id": "4",
+              "name": "Mountain View Hot Spring"
+            },
+            {
+              "id": "5",
+              "name": "Golden Leaf Hot Spring"
+            },
+            {
+              "id": "6",
+              "name": "Carved Mountain Hot Spring"
+            },
+            {
+              "id": "7",
+              "name": "Hiyoshi Springs Hot Spring",
+              "hint_vi": "Nói chuyện với người phụ nữ cạnh biển hiệu bồn tắm."
+            },
+            {
+              "id": "8",
+              "name": "Castle Lookout Hot Spring"
+            },
+            {
+              "id": "9",
+              "name": "Firefly Hill Hot Spring"
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama (6)",
+          "items": [
+            {
+              "id": "10",
+              "name": "Marsh Tide Hot Spring"
+            },
+            {
+              "id": "11",
+              "name": "Mossy Rest Hot Spring"
+            },
+            {
+              "id": "12",
+              "name": "Yoshinaka Hot Spring"
+            },
+            {
+              "id": "13",
+              "name": "Morning Glory Hot Spring"
+            },
+            {
+              "id": "14",
+              "name": "Bamboo Forest Hot Spring"
+            },
+            {
+              "id": "15",
+              "name": "Maple Shade Hot Spring"
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata (3)",
+          "items": [
+            {
+              "id": "16",
+              "name": "Jito's Foothills Hot Spring"
+            },
+            {
+              "id": "17",
+              "name": "White Mist Hot Spring"
+            },
+            {
+              "id": "18",
+              "name": "Morimae Hot Spring"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Một trong 4 phần của trophy Body, Mind, and Spirit. Đi theo chim vàng để tìm. Không bỏ lỡ được."
+    },
+    {
+      "id": "haiku",
+      "title_vi": "Haiku (19)",
+      "trophies": [
+        "body_mind_and_spirit"
+      ],
+      "groups": [
+        {
+          "title_vi": "Cốt truyện / nhiệm vụ phụ",
+          "items": [
+            {
+              "id": "1",
+              "name": "Haiku Hồi 2",
+              "hint_vi": "Trong nhiệm vụ \"Ghosts from the Past\"."
+            },
+            {
+              "id": "2",
+              "name": "Haiku Hồi 3",
+              "hint_vi": "Trong nhiệm vụ \"The Tale of Lord Shimura\"."
+            },
+            {
+              "id": "3",
+              "name": "Haiku nhiệm vụ phụ",
+              "hint_vi": "Trong Yuriko Tale \"The Proud Do Not Endure\"."
+            }
+          ]
+        },
+        {
+          "title_vi": "Izuhara (7)",
+          "items": [
+            {
+              "id": "4",
+              "name": "Tsutsu Haiku"
+            },
+            {
+              "id": "5",
+              "name": "Azamo Haiku"
+            },
+            {
+              "id": "6",
+              "name": "Komatsu Haiku"
+            },
+            {
+              "id": "7",
+              "name": "Kashine Haiku"
+            },
+            {
+              "id": "8",
+              "name": "Ariake Haiku"
+            },
+            {
+              "id": "9",
+              "name": "Komoda Haiku"
+            },
+            {
+              "id": "10",
+              "name": "Hiyoshi Haiku"
+            }
+          ]
+        },
+        {
+          "title_vi": "Hiyoshi Springs",
+          "items": [
+            {
+              "id": "11",
+              "name": "Hiyoshi Springs Haiku",
+              "hint_vi": "NPC ở rìa bắc khu Hiyoshi Springs."
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama (5)",
+          "items": [
+            {
+              "id": "12",
+              "name": "Akashima Haiku"
+            },
+            {
+              "id": "13",
+              "name": "Umugi Haiku"
+            },
+            {
+              "id": "14",
+              "name": "Otsuna Haiku"
+            },
+            {
+              "id": "15",
+              "name": "Kushi Haiku"
+            },
+            {
+              "id": "16",
+              "name": "Kubara Haiku"
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata (3)",
+          "items": [
+            {
+              "id": "17",
+              "name": "Kin Haiku"
+            },
+            {
+              "id": "18",
+              "name": "Sago Haiku"
+            },
+            {
+              "id": "19",
+              "name": "Jogaku Haiku"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Một trong 4 phần của trophy Body, Mind, and Spirit."
+    },
+    {
+      "id": "bamboo",
+      "title_vi": "Chém tre (16)",
+      "trophies": [
+        "body_mind_and_spirit"
+      ],
+      "groups": [
+        {
+          "title_vi": "Izuhara (7)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Azamo"
+            },
+            {
+              "id": "2",
+              "name": "Tsutsu"
+            },
+            {
+              "id": "3",
+              "name": "Komatsu"
+            },
+            {
+              "id": "4",
+              "name": "Ariake"
+            },
+            {
+              "id": "5",
+              "name": "Hiyoshi",
+              "hint_vi": "Nói chuyện với NPC ở Hiyoshi Springs."
+            },
+            {
+              "id": "6",
+              "name": "Kashine"
+            },
+            {
+              "id": "7",
+              "name": "Komoda"
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama (6)",
+          "items": [
+            {
+              "id": "8",
+              "name": "Akashima"
+            },
+            {
+              "id": "9",
+              "name": "Umugi"
+            },
+            {
+              "id": "10",
+              "name": "Yarikawa"
+            },
+            {
+              "id": "11",
+              "name": "Kushi"
+            },
+            {
+              "id": "12",
+              "name": "Kubara"
+            },
+            {
+              "id": "13",
+              "name": "Otsuna"
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata (3)",
+          "items": [
+            {
+              "id": "14",
+              "name": "Endless Forest"
+            },
+            {
+              "id": "15",
+              "name": "Kin"
+            },
+            {
+              "id": "16",
+              "name": "Sago"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Một trong 4 phần của trophy Body, Mind, and Spirit. Bấm đúng chuỗi nút hiện trên màn hình."
+    },
+    {
+      "id": "inari",
+      "title_vi": "Đền Inari (49)",
+      "trophies": [
+        "body_mind_and_spirit"
+      ],
+      "groups": [
+        {
+          "title_vi": "Izuhara (22)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Đền Inari #1 – Azamo",
+              "hint_vi": "Vùng Azamo (1/3)"
+            },
+            {
+              "id": "2",
+              "name": "Đền Inari #2 – Azamo",
+              "hint_vi": "Vùng Azamo (2/3)"
+            },
+            {
+              "id": "3",
+              "name": "Đền Inari #3 – Azamo",
+              "hint_vi": "Vùng Azamo (3/3)"
+            },
+            {
+              "id": "4",
+              "name": "Đền Inari #4 – Tsutsu",
+              "hint_vi": "Vùng Tsutsu (1/3)"
+            },
+            {
+              "id": "5",
+              "name": "Đền Inari #5 – Tsutsu",
+              "hint_vi": "Vùng Tsutsu (2/3)"
+            },
+            {
+              "id": "6",
+              "name": "Đền Inari #6 – Tsutsu",
+              "hint_vi": "Vùng Tsutsu (3/3)"
+            },
+            {
+              "id": "7",
+              "name": "Đền Inari #7 – Ariake",
+              "hint_vi": "Vùng Ariake (1/5)"
+            },
+            {
+              "id": "8",
+              "name": "Đền Inari #8 – Ariake",
+              "hint_vi": "Vùng Ariake (2/5)"
+            },
+            {
+              "id": "9",
+              "name": "Đền Inari #9 – Ariake",
+              "hint_vi": "Vùng Ariake (3/5)"
+            },
+            {
+              "id": "10",
+              "name": "Đền Inari #10 – Ariake",
+              "hint_vi": "Vùng Ariake (4/5)"
+            },
+            {
+              "id": "11",
+              "name": "Đền Inari #11 – Ariake",
+              "hint_vi": "Vùng Ariake (5/5)"
+            },
+            {
+              "id": "12",
+              "name": "Đền Inari #12 – Komatsu",
+              "hint_vi": "Vùng Komatsu (1/3)"
+            },
+            {
+              "id": "13",
+              "name": "Đền Inari #13 – Komatsu",
+              "hint_vi": "Vùng Komatsu (2/3)"
+            },
+            {
+              "id": "14",
+              "name": "Đền Inari #14 – Komatsu",
+              "hint_vi": "Vùng Komatsu (3/3)"
+            },
+            {
+              "id": "15",
+              "name": "Đền Inari #15 – Kashine",
+              "hint_vi": "Vùng Kashine (1/3)"
+            },
+            {
+              "id": "16",
+              "name": "Đền Inari #16 – Kashine",
+              "hint_vi": "Vùng Kashine (2/3)"
+            },
+            {
+              "id": "17",
+              "name": "Đền Inari #17 – Kashine",
+              "hint_vi": "Vùng Kashine (3/3)"
+            },
+            {
+              "id": "18",
+              "name": "Đền Inari #18 – Komoda",
+              "hint_vi": "Vùng Komoda (1/3)"
+            },
+            {
+              "id": "19",
+              "name": "Đền Inari #19 – Komoda",
+              "hint_vi": "Vùng Komoda (2/3)"
+            },
+            {
+              "id": "20",
+              "name": "Đền Inari #20 – Komoda",
+              "hint_vi": "Vùng Komoda (3/3)"
+            },
+            {
+              "id": "21",
+              "name": "Đền Inari #21 – Hiyoshi",
+              "hint_vi": "Vùng Hiyoshi (1/2)"
+            },
+            {
+              "id": "22",
+              "name": "Đền Inari #22 – Hiyoshi",
+              "hint_vi": "Vùng Hiyoshi (2/2)"
+            }
+          ]
+        },
+        {
+          "title_vi": "Toyotama (17)",
+          "items": [
+            {
+              "id": "23",
+              "name": "Đền Inari #23 – Akashima",
+              "hint_vi": "Vùng Akashima (1/4)"
+            },
+            {
+              "id": "24",
+              "name": "Đền Inari #24 – Akashima",
+              "hint_vi": "Vùng Akashima (2/4)"
+            },
+            {
+              "id": "25",
+              "name": "Đền Inari #25 – Akashima",
+              "hint_vi": "Vùng Akashima (3/4)"
+            },
+            {
+              "id": "26",
+              "name": "Đền Inari #26 – Akashima",
+              "hint_vi": "Vùng Akashima (4/4)"
+            },
+            {
+              "id": "27",
+              "name": "Đền Inari #27 – Umugi",
+              "hint_vi": "Vùng Umugi (1/2)"
+            },
+            {
+              "id": "28",
+              "name": "Đền Inari #28 – Umugi",
+              "hint_vi": "Vùng Umugi (2/2)"
+            },
+            {
+              "id": "29",
+              "name": "Đền Inari #29 – Yarikawa",
+              "hint_vi": "Vùng Yarikawa (1/2)"
+            },
+            {
+              "id": "30",
+              "name": "Đền Inari #30 – Yarikawa",
+              "hint_vi": "Vùng Yarikawa (2/2)"
+            },
+            {
+              "id": "31",
+              "name": "Đền Inari #31 – Otsuna",
+              "hint_vi": "Vùng Otsuna (1/2)"
+            },
+            {
+              "id": "32",
+              "name": "Đền Inari #32 – Otsuna",
+              "hint_vi": "Vùng Otsuna (2/2)"
+            },
+            {
+              "id": "33",
+              "name": "Đền Inari #33 – Kushi",
+              "hint_vi": "Vùng Kushi (1/4)"
+            },
+            {
+              "id": "34",
+              "name": "Đền Inari #34 – Kushi",
+              "hint_vi": "Vùng Kushi (2/4)"
+            },
+            {
+              "id": "35",
+              "name": "Đền Inari #35 – Kushi",
+              "hint_vi": "Vùng Kushi (3/4)"
+            },
+            {
+              "id": "36",
+              "name": "Đền Inari #36 – Kushi",
+              "hint_vi": "Vùng Kushi (4/4)"
+            },
+            {
+              "id": "37",
+              "name": "Đền Inari #37 – Kubara",
+              "hint_vi": "Vùng Kubara (1/3)"
+            },
+            {
+              "id": "38",
+              "name": "Đền Inari #38 – Kubara",
+              "hint_vi": "Vùng Kubara (2/3)"
+            },
+            {
+              "id": "39",
+              "name": "Đền Inari #39 – Kubara",
+              "hint_vi": "Vùng Kubara (3/3)"
+            }
+          ]
+        },
+        {
+          "title_vi": "Kamiagata (10)",
+          "items": [
+            {
+              "id": "40",
+              "name": "Đền Inari #40 – Kin",
+              "hint_vi": "Vùng Kin (1/5)"
+            },
+            {
+              "id": "41",
+              "name": "Đền Inari #41 – Kin",
+              "hint_vi": "Vùng Kin (2/5)"
+            },
+            {
+              "id": "42",
+              "name": "Đền Inari #42 – Kin",
+              "hint_vi": "Vùng Kin (3/5)"
+            },
+            {
+              "id": "43",
+              "name": "Đền Inari #43 – Kin",
+              "hint_vi": "Vùng Kin (4/5)"
+            },
+            {
+              "id": "44",
+              "name": "Đền Inari #44 – Kin",
+              "hint_vi": "Vùng Kin (5/5)"
+            },
+            {
+              "id": "45",
+              "name": "Đền Inari #45 – Sago",
+              "hint_vi": "Vùng Sago (1/2)"
+            },
+            {
+              "id": "46",
+              "name": "Đền Inari #46 – Sago",
+              "hint_vi": "Vùng Sago (2/2)"
+            },
+            {
+              "id": "47",
+              "name": "Đền Inari #47 – Jogaku",
+              "hint_vi": "Vùng Jogaku (1/3)"
+            },
+            {
+              "id": "48",
+              "name": "Đền Inari #48 – Jogaku",
+              "hint_vi": "Vùng Jogaku (2/3)"
+            },
+            {
+              "id": "49",
+              "name": "Đền Inari #49 – Jogaku",
+              "hint_vi": "Vùng Jogaku (3/3)"
+            }
+          ]
+        }
+      ],
+      "note_vi": "Đi theo con cáo tới đền. Đếm theo vùng như trong menu game. Một trong 4 phần của trophy Body, Mind, and Spirit."
     }
   ]
 }

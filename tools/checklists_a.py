@@ -201,3 +201,91 @@ SM_BACKPACKS = CL("backpacks", "Ba lô (55)", ["backpacker", "lost_and_found"], 
 #50 Helmet Fragment | Cạnh thùng rác lớn.
 #51 Spider-Signal | Đỉnh ống khói.
 """, note="Kích hoạt tháp giám sát của từng quận thì ba lô hiện trên bản đồ; bấm R3 khi ở gần để quét. Không có ba lô nào bị bỏ lỡ.", expect=55)
+
+SM_LANDMARKS = CL("landmarks", "Địa danh chụp ảnh (47)", ["sightseeing"], """
+## Midtown (15)
+Daily Bugle HQ
+Chrysler Building
+Empire State Building | Chụp trong một nhiệm vụ chính.
+Grand Central Terminal
+Madison Square Park
+New York Library
+Queensboro Bridge
+Radio City Music Hall
+Rand Corporation
+Rockefeller Center
+Saint Patrick's Cathedral
+Times Square
+United Nations
+Wakandan Embassy
+Symkarian Embassy
+## Financial District (7)
+Battery Park
+Brooklyn Bridge | Đi lên cầu tới chỗ giao nhau, chụp cả hai tháp.
+City Hall
+Damage Control HQ
+Municipal Building
+Trinity Church
+Wall Street
+## Hell's Kitchen (6)
+Alias Investigations
+Clinton Mission Shelter | Từ tòa nhà đối diện, chụp cửa chính.
+Fisk Tower
+Fogwell's Gym
+Josie's Bar
+Madison Square Garden
+## Greenwich (5)
+FACT Channel Station HQ | Lên tòa cao nhất phía trước, chụp tòa nhà có logo.
+Sanctum Sanctorum
+The Flatiron Building | Đứng trên cột đèn gần chân tòa nhà, chụp mặt tiền.
+Union Square Park
+Washington Square Park
+## Chinatown (4)
+Confucius Plaza
+Manhattan Bridge
+Mott Street
+Williamsburg Bridge
+## Upper East Side (3)
+Avengers Tower
+The Raft
+The Solomon R Guggenheim Museum | Đứng trên cột đèn ngoài phố, chụp tên bảo tàng.
+## Upper West Side (3)
+Lincoln Center | Khung hình gồm lối đi chính và các tòa nhà.
+Morningside University Main Campus | Chụp tòa chính từ cạnh tòa nhà đối diện khuôn viên.
+Natural History Museum | Đứng trên cột đèn dọc phố, chụp mặt tiền.
+## Central Park (2)
+Bethesda Fountain
+Manhattan Museum of Contemporary Art
+## Harlem (1)
+The Bar With No Name | Từ dưới phố, chụp mặt tiền quán.
+## Khác
+ESU (Empire State University) | Xem vị trí trên bản đồ.
+""", note="Mở camera bằng nhiệm vụ Landmarking. Địa danh có đánh dấu trên bản đồ; tới gần, mở camera và chỉnh tới khi khung chuyển xanh rồi chụp. Không bỏ lỡ được.", expect=47)
+
+SM_RESEARCH = CL("research", "Trạm nghiên cứu Oscorp (17)", ["r_d"], """
+## Harlem (3)
+Ventilate the Problem | Bắn 15 lỗ thông gió trên các tòa được đánh dấu trong 45 giây, rồi vặn van.
+Shaking Harlem | Cần kỹ năng Ground Strike: dùng nó giải tỏa 3 điểm áp suất cao.
+Visibly Shaken | Tàng hình, áp sát và phá drone mà không bị phát hiện.
+## Upper West Side (2)
+Spider-Bot | Tìm con Spider-Bot bị lạc.
+Lightning Rod | Mở sau khi xong mọi trạm khác: xoay ăng-ten nối các tháp tín hiệu.
+## Upper East Side (1)
+Dive and Dash | Lấy mẫu tảo và lặn sâu vài lần.
+## Hell's Kitchen (2)
+Vaccinate the Fish | Tìm và xử lý các thùng bị nhiễm ở bến tàu.
+Snapping Up Smog | Đu qua 8 đám khói rồi chụp 2 xe gây ô nhiễm.
+## Midtown (4)
+Reboot Times Square | Đu qua các bảng quảng cáo, bắn tơ điện vào các điểm.
+Pigeon Vaccine | Tiêm vắc-xin cho bồ câu ở cả 3 công viên.
+Chemical Leak | Giải câu đố chặn rò rỉ hóa chất.
+Data Chain | Giải câu đố căn chỉnh máy chủ ESU.
+## Greenwich (1)
+Hiding in the Crowd | Chặn rò rỉ nhiên liệu rồi bắt tên trộm.
+## Chinatown (2)
+Under Pressure | Bịt chỗ rò và dọn vật cản dòng nước.
+Smog Alert | Đu qua 8 đám khói rồi chụp 3 xe.
+## Financial District (2)
+Bacteria Buddies | Tới ESU mà không đu tơ, rồi tìm hóa chất.
+Cell Tower Frequency | Cần Electric Web (sau nhiệm vụ Wheels Within Wheels): reset các tháp gây nhiễu.
+""", note="Mỗi trạm: truy cập bảng điều khiển rồi hoàn thành thử thách. Hạng thử thách không ảnh hưởng trophy.", expect=17)
