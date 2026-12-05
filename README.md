@@ -28,3 +28,6 @@ Sau khoảng 5 phút (bộ nhớ đệm của GitHub), app sẽ thấy bản m�
 - `game.aliases`: các tên khác của game để khớp và tìm kiếm (ví dụ `["GTA 6", "GTA VI"]`).
 - Tên trophy (`name`) giữ đúng tiếng Anh như trên PSN để app khớp trạng thái đã đạt.
 - Hướng dẫn chưa ai kiểm chứng để `verified: false`.
+
+## Thông báo cập nhật app
+`app/latest.json` cho app biết bản mới nhất. Khi ra bản mới: đưa APK lên chỗ tải công khai (vd Google Drive, chia sẻ "Bất kỳ ai có đường liên kết"), rồi sửa `version_code`, `version_name`, `apk_url` (dán link chia sẻ Drive, app tự đổi sang link tải thẳng) và `notes_vi`. App chỉ báo khi `version_code` lớn hơn bản đang cài và có `apk_url` hoặc `page_url`.
