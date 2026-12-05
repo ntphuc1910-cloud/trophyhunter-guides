@@ -2,7 +2,7 @@
 Ghost of Tsushima, Elden Ring, Red Dead Redemption 2."""
 from guidelib import build, S, P
 from checklists_b import GOT_ALL
-from checklists_d import ER_ALL
+from checklists_d import ER_ALL, GOW_VALKYRIES
 
 CS = "Lỡ thì chơi lại bằng Chọn chương."
 
@@ -130,7 +130,8 @@ build("god_of_war_2018", "God of War", "2018-04-20", P(
 2|B|Trilingual|Học ngôn ngữ của Muspelheim và Niflheim.
 1|B|Hello, Old Friend|Lấy lại Blades of Chaos.|h
 """, ["https://powerpyx.com/god-of-war-2018-trophy-guide-roadmap", "https://www.gamepressure.com/god-of-war/trophies/z4ad78"],
-    platforms=("PS4",), aliases=["God of War 2018", "God of War 4", "GoW 2018"], expect=(1, 5, 9, 22))
+    platforms=("PS4",), aliases=["God of War 2018", "God of War 4", "GoW 2018"], expect=(1, 5, 9, 22),
+    version="0.2", checklists=[GOW_VALKYRIES])
 
 # ------------------------------------------------------------------ God of War Ragnarök
 build("god_of_war_ragnarok", "God of War Ragnarök", "2022-11-09", P(

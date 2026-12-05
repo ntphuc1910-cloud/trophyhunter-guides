@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T14:21:51Z",
+  "updated_at": "2026-12-05T14:22:08Z",
   "games": [
     {
       "id": "007_first_light",
@@ -346,7 +346,7 @@
         "PS4"
       ],
       "release_date": "2018-04-20",
-      "guide_version": "0.1",
+      "guide_version": "0.2",
       "updated_at": "2026-12-05",
       "trophy_count": {
         "platinum": 1,

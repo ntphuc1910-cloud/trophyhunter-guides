@@ -113,3 +113,19 @@ The Hermit | Thành bên nhà nguyện của Voodoo Boys.
 The Star | Thành bên một căn nhà nhỏ.
 Wheel of Fortune | Đống rác ngoài Sunset Motel.
 """, note="Mở từ Hồi 2 (nhiệm vụ Fool on the Hill của Misty). Bấm L1 để quét bức tranh. Hai lá Judgement và The Devil gắn với cốt truyện, không cần cho trophy.", expect=20)
+
+# ------------------------------------------------------------------ God of War (2018)
+GOW_VALKYRIES = CL("valkyries", "Valkyrie (9)", ["chooser_of_the_slain"], """
+## Midgard (4)
+Eir | Hidden Chamber of Odin: The Mountain.
+Geirdriful | Hidden Chamber of Odin: Foothills.
+Gunnr | Hidden Chamber of Odin: Thamur's Corpse.
+Kara | Hidden Chamber of Odin: Witch's Basement.
+## Cõi khác (4)
+Olrun | Alfheim: Hidden Chamber of Odin ở Light Elf Shore.
+Rota | Helheim: Hidden Chamber of Odin.
+Gondul | Muspelheim: thử thách VI (vượt 5 thử thách trước).
+Hildr | Niflheim: Cursed Mists, qua bẫy bên trái, đi xuống lối cụt.
+## Nữ hoàng
+Sigrun | Council of Valkyries: đặt đủ 8 mũ lên ngai sau khi hạ 8 Valkyrie.
+""", note="Đánh Valkyrie là nội dung cuối game, nên trang bị đủ mạnh trước khi vào. Muspelheim và Niflheim cần gom đủ mảnh mật mã (cipher) ở Midgard.", expect=9)

@@ -8,7 +8,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2018-04-20",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -509,6 +509,78 @@
         "story"
       ],
       "step": 1
+    }
+  ],
+  "checklists": [
+    {
+      "id": "valkyries",
+      "title_vi": "Valkyrie (9)",
+      "trophies": [
+        "chooser_of_the_slain"
+      ],
+      "groups": [
+        {
+          "title_vi": "Midgard (4)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Eir",
+              "hint_vi": "Hidden Chamber of Odin: The Mountain."
+            },
+            {
+              "id": "2",
+              "name": "Geirdriful",
+              "hint_vi": "Hidden Chamber of Odin: Foothills."
+            },
+            {
+              "id": "3",
+              "name": "Gunnr",
+              "hint_vi": "Hidden Chamber of Odin: Thamur's Corpse."
+            },
+            {
+              "id": "4",
+              "name": "Kara",
+              "hint_vi": "Hidden Chamber of Odin: Witch's Basement."
+            }
+          ]
+        },
+        {
+          "title_vi": "Cõi khác (4)",
+          "items": [
+            {
+              "id": "5",
+              "name": "Olrun",
+              "hint_vi": "Alfheim: Hidden Chamber of Odin ở Light Elf Shore."
+            },
+            {
+              "id": "6",
+              "name": "Rota",
+              "hint_vi": "Helheim: Hidden Chamber of Odin."
+            },
+            {
+              "id": "7",
+              "name": "Gondul",
+              "hint_vi": "Muspelheim: thử thách VI (vượt 5 thử thách trước)."
+            },
+            {
+              "id": "8",
+              "name": "Hildr",
+              "hint_vi": "Niflheim: Cursed Mists, qua bẫy bên trái, đi xuống lối cụt."
+            }
+          ]
+        },
+        {
+          "title_vi": "Nữ hoàng",
+          "items": [
+            {
+              "id": "9",
+              "name": "Sigrun",
+              "hint_vi": "Council of Valkyries: đặt đủ 8 mũ lên ngai sau khi hạ 8 Valkyrie."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Đánh Valkyrie là nội dung cuối game, nên trang bị đủ mạnh trước khi vào. Muspelheim và Niflheim cần gom đủ mảnh mật mã (cipher) ở Midgard."
     }
   ]
 }
