@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2023-03-24",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -578,6 +578,114 @@
       "tags": [],
       "step": 1,
       "tip_vi": "Súng bắn tỉa, trường bắn Ch.14."
+    }
+  ],
+  "checklists": [
+    {
+      "id": "castellans",
+      "title_vi": "Clockwork Castellan (16)",
+      "trophies": [
+        "revolution_wind_up",
+        "revolt_against_the_revolting"
+      ],
+      "groups": [
+        {
+          "title_vi": "Làng (Ch.1–6)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Castellan #1 – Ch.1",
+              "hint_vi": "Lakeside Settlement: trên mái thủng của căn nhà cạnh tên dân làng ném thuốc nổ."
+            },
+            {
+              "id": "2",
+              "name": "Castellan #2 – Ch.2",
+              "hint_vi": "Abandoned Factory: trong túp lều phía bắc, nằm trên đống rơm."
+            },
+            {
+              "id": "3",
+              "name": "Castellan #3 – Ch.3",
+              "hint_vi": "Quarry: trên chồng thùng gần mặt nước, phía trên một thùng phuy."
+            },
+            {
+              "id": "4",
+              "name": "Castellan #4 – Ch.4",
+              "hint_vi": "Forest Altar: dưới đất sau hàng rào ở phía bắc."
+            },
+            {
+              "id": "5",
+              "name": "Castellan #5 – Ch.5",
+              "hint_vi": "Village Chief's Manor: trên gác mái, đặt trên bàn cạnh cái xô."
+            },
+            {
+              "id": "6",
+              "name": "Castellan #6 – Ch.6",
+              "hint_vi": "Checkpoint: bên phải qua khoảng trống, cạnh đống củi đang cháy."
+            }
+          ]
+        },
+        {
+          "title_vi": "Lâu đài (Ch.7–12)",
+          "items": [
+            {
+              "id": "7",
+              "name": "Castellan #7 – Ch.7",
+              "hint_vi": "Treasury: dưới hầm, trên kệ ở giữa phòng."
+            },
+            {
+              "id": "8",
+              "name": "Castellan #8 – Ch.8",
+              "hint_vi": "Castle Battlements: trên đỉnh tháp, đặt trên bao cát."
+            },
+            {
+              "id": "9",
+              "name": "Castellan #9 – Ch.9",
+              "hint_vi": "Courtyard: góc tây bắc, sau chồng thùng và cột đá."
+            },
+            {
+              "id": "10",
+              "name": "Castellan #10 – Ch.10",
+              "hint_vi": "Depths: trên song chắn tường đối diện phòng thương nhân."
+            },
+            {
+              "id": "11",
+              "name": "Castellan #11 – Ch.11",
+              "hint_vi": "Stopover: trên mái căn nhà gần đó."
+            },
+            {
+              "id": "12",
+              "name": "Castellan #12 – Ch.12",
+              "hint_vi": "Clock Tower: phía bắc, trên thùng trắng dưới cầu thang."
+            }
+          ]
+        },
+        {
+          "title_vi": "Đảo (Ch.13–16)",
+          "items": [
+            {
+              "id": "13",
+              "name": "Castellan #13 – Ch.13",
+              "hint_vi": "Wharf: khu đông nam, cạnh xe tải đỏ gần xe nâng xanh."
+            },
+            {
+              "id": "14",
+              "name": "Castellan #14 – Ch.14",
+              "hint_vi": "Campsite: trên nóc tủ trong phòng nhỏ phía tây."
+            },
+            {
+              "id": "15",
+              "name": "Castellan #15 – Ch.15",
+              "hint_vi": "Specimen Storage: trên xà nhà của phòng có rương kho báu."
+            },
+            {
+              "id": "16",
+              "name": "Castellan #16 – Ch.16",
+              "hint_vi": "Underground Passage: sau xe nâng xanh, trên các container ở khu phía bắc."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mỗi chương có đúng một con; nghe tiếng lên dây cót khi lại gần. Bắn vỡ mới tính. Tiến độ cộng dồn qua các save, và cuối mỗi chương game báo đã tìm hay chưa."
     }
   ]
 }

@@ -1,6 +1,28 @@
 """Đợt 3: Sekiro, Black Myth: Wukong, Stellar Blade, Resident Evil 4 (Remake), FF VII Rebirth,
 Cyberpunk 2077, The Witcher 3, Death Stranding."""
-from guidelib import build, S, P
+from guidelib import build, S, P, CL
+
+RE4_CASTELLANS = CL("castellans", "Clockwork Castellan (16)", ["revolution_wind_up", "revolt_against_the_revolting"], """
+## Làng (Ch.1–6)
+Castellan #1 – Ch.1 | Lakeside Settlement: trên mái thủng của căn nhà cạnh tên dân làng ném thuốc nổ.
+Castellan #2 – Ch.2 | Abandoned Factory: trong túp lều phía bắc, nằm trên đống rơm.
+Castellan #3 – Ch.3 | Quarry: trên chồng thùng gần mặt nước, phía trên một thùng phuy.
+Castellan #4 – Ch.4 | Forest Altar: dưới đất sau hàng rào ở phía bắc.
+Castellan #5 – Ch.5 | Village Chief's Manor: trên gác mái, đặt trên bàn cạnh cái xô.
+Castellan #6 – Ch.6 | Checkpoint: bên phải qua khoảng trống, cạnh đống củi đang cháy.
+## Lâu đài (Ch.7–12)
+Castellan #7 – Ch.7 | Treasury: dưới hầm, trên kệ ở giữa phòng.
+Castellan #8 – Ch.8 | Castle Battlements: trên đỉnh tháp, đặt trên bao cát.
+Castellan #9 – Ch.9 | Courtyard: góc tây bắc, sau chồng thùng và cột đá.
+Castellan #10 – Ch.10 | Depths: trên song chắn tường đối diện phòng thương nhân.
+Castellan #11 – Ch.11 | Stopover: trên mái căn nhà gần đó.
+Castellan #12 – Ch.12 | Clock Tower: phía bắc, trên thùng trắng dưới cầu thang.
+## Đảo (Ch.13–16)
+Castellan #13 – Ch.13 | Wharf: khu đông nam, cạnh xe tải đỏ gần xe nâng xanh.
+Castellan #14 – Ch.14 | Campsite: trên nóc tủ trong phòng nhỏ phía tây.
+Castellan #15 – Ch.15 | Specimen Storage: trên xà nhà của phòng có rương kho báu.
+Castellan #16 – Ch.16 | Underground Passage: sau xe nâng xanh, trên các container ở khu phía bắc.
+""", note="Mỗi chương có đúng một con; nghe tiếng lên dây cót khi lại gần. Bắn vỡ mới tính. Tiến độ cộng dồn qua các save, và cuối mỗi chương game báo đã tìm hay chưa.", expect=16)
 
 SHURA = "Kết thúc Shura khóa nhiều khu vực và boss.;;Lấy Shura bằng save dự phòng (cloud/USB) ở quyết định với Owl, hoặc để lần chơi cuối."
 
@@ -211,7 +233,8 @@ build("re4_remake", "Resident Evil 4", "2023-03-24", P(
 1|G|Real Deadeye|Hạng S ở mọi lượt trường bắn.|t=Bắn mục tiêu thưởng.
 1|B|Trick Shot|Phá 5 mục tiêu bằng một phát.|t=Súng bắn tỉa, trường bắn Ch.14.
 """, ["https://www.powerpyx.com/resident-evil-4-remake-trophy-guide-roadmap/"],
-    platforms=("PS4", "PS5"), aliases=["Resident Evil 4 Remake", "RE4 Remake", "Biohazard RE:4"], expect=(1, 4, 10, 25))
+    platforms=("PS4", "PS5"), aliases=["Resident Evil 4 Remake", "RE4 Remake", "Biohazard RE:4"], expect=(1, 4, 10, 25),
+    version="0.2", checklists=[RE4_CASTELLANS])
 
 # ------------------------------------------------------------------ Final Fantasy VII Rebirth
 build("ff7_rebirth", "Final Fantasy VII Rebirth", "2024-02-29", P(

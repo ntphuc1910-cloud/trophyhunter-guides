@@ -60,8 +60,43 @@ def parse(lines):
     return out
 
 
+def CL(cid, title, trophies, text, note=None, expect=None):
+    """Checklist sưu tầm. text: dòng '## Tên nhóm' mở nhóm mới; dòng vật phẩm 'Tên | Gợi ý vị trí | cờ'.
+    cờ: m (có thể bỏ lỡ), v=videoId@giây (video hướng dẫn đúng đoạn)."""
+    groups, n = [], 0
+    for raw in text.strip().splitlines():
+        raw = raw.strip()
+        if not raw or raw.startswith("#") and not raw.startswith("##"):
+            continue
+        if raw.startswith("##"):
+            groups.append({"title_vi": raw[2:].strip(), "items": []})
+            continue
+        if not groups:
+            groups.append({"title_vi": "", "items": []})
+        parts = [x.strip() for x in raw.split("|")]
+        n += 1
+        it = {"id": str(n), "name": parts[0]}
+        if len(parts) > 1 and parts[1]:
+            it["hint_vi"] = parts[1]
+        for f in [x.strip() for x in (parts[2] if len(parts) > 2 else "").split("~") if x.strip()]:
+            if f == "m":
+                it["missable"] = True
+            elif f.startswith("v="):
+                vid, _, start = f[2:].partition("@")
+                it["video"] = {"id": vid, "start": int(start or 0)}
+            else:
+                raise ValueError(f"cờ checklist lạ '{f}' ở: {raw}")
+        groups[-1]["items"].append(it)
+    if expect:
+        assert n == expect, f"checklist {cid}: {n} món, cần {expect}"
+    c = {"id": cid, "title_vi": title, "trophies": list(trophies), "groups": groups}
+    if note:
+        c["note_vi"] = note
+    return c
+
+
 def build(gid, title, release, plat, steps, trophies_text, refs, platforms=("PS5",), aliases=(),
-          expect=None, updated="2026-12-05", version="0.1"):
+          expect=None, updated="2026-12-05", version="0.1", checklists=()):
     trophies = parse(trophies_text)
     ids = [t["id"] for t in trophies]
     dup = {i for i in ids if ids.count(i) > 1}
@@ -96,6 +131,12 @@ def build(gid, title, release, plat, steps, trophies_text, refs, platforms=("PS5
         "steps": steps,
         "trophies": trophies,
     }
+    tids = {t["id"] for t in trophies}
+    for c in checklists:
+        for x in c["trophies"]:
+            assert x in tids, f"{gid}: checklist {c['id']} trỏ tới trophy lạ {x}"
+    if checklists:
+        g["checklists"] = list(checklists)
     path = os.path.join(ROOT, "guides", f"{gid}.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(g, f, ensure_ascii=False, indent=2)
