@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:43:59Z",
+  "updated_at": "2026-12-05T13:48:13Z",
   "games": [
     {
       "id": "007_first_light",
@@ -268,7 +268,7 @@
         "bronze": 54,
         "total": 61
       },
-      "difficulty": 7.5,
+      "difficulty": 8,
       "hours_estimate": 175,
       "has_missable": false,
       "online_required": false,

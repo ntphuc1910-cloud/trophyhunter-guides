@@ -24,7 +24,7 @@
     ]
   },
   "platinum": {
-    "difficulty": 7.5,
+    "difficulty": 8,
     "hours_estimate": 175,
     "min_playthroughs": 2,
     "online_required": false,

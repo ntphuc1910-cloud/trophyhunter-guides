@@ -238,7 +238,7 @@ build("re4_remake", "Resident Evil 4", "2023-03-24", P(
 
 # ------------------------------------------------------------------ Final Fantasy VII Rebirth
 build("ff7_rebirth", "Final Fantasy VII Rebirth", "2024-02-29", P(
-    7.5, 175, 2, False, True,
+    8, 175, 2, False, True,
     "Rất dài (150–200 giờ) nhưng không có gì bỏ lỡ vì có Chapter Select. Cần một lần phá đảo Hard và các VR mission khó.",
     ["Bản vá tháng 6/2026 (1.005) thêm tùy chọn hỗ trợ giúp dễ hơn."]), [
     S(1, "Lần 1: 100%", "Easy/Normal, theo thế giới mở và sưu tầm (100+ giờ)."),
