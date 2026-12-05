@@ -1,0 +1,42 @@
+{
+  "missable": {
+    "label_vi": "Có thể bỏ lỡ",
+    "icon": "warning",
+    "color": "#E5484D"
+  },
+  "glitch": {
+    "label_vi": "Có thể lỗi",
+    "icon": "bug",
+    "color": "#F5A524"
+  },
+  "online": {
+    "label_vi": "Cần online",
+    "icon": "globe",
+    "color": "#3E8EF7"
+  },
+  "story": {
+    "label_vi": "Cốt truyện",
+    "icon": "book",
+    "color": "#8E8E93"
+  },
+  "grind": {
+    "label_vi": "Cày dài",
+    "icon": "clock",
+    "color": "#A35CF5"
+  },
+  "partner": {
+    "label_vi": "Cần bạn đồng hành",
+    "icon": "people",
+    "color": "#30A46C"
+  },
+  "unconfirmed": {
+    "label_vi": "Chưa xác minh",
+    "icon": "help",
+    "color": "#6E6E73"
+  },
+  "difficulty": {
+    "label_vi": "Theo độ khó",
+    "icon": "skull",
+    "color": "#D6409F"
+  }
+}
