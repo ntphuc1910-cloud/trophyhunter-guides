@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2018-09-07",
-    "guide_version": "0.1",
+    "guide_version": "0.2",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -672,6 +672,339 @@
       "tags": [],
       "step": 2,
       "tip_vi": "Mở sau khi xong cả 16 thử thách."
+    }
+  ],
+  "checklists": [
+    {
+      "id": "backpacks",
+      "title_vi": "Ba lô (55)",
+      "trophies": [
+        "backpacker",
+        "lost_and_found"
+      ],
+      "groups": [
+        {
+          "title_vi": "Chinatown (6)",
+          "items": [
+            {
+              "id": "1",
+              "name": "#1 First Date Menu",
+              "hint_vi": "Mục tiêu cuối của nhiệm vụ \"Keeping the Peace\" chỉ tới."
+            },
+            {
+              "id": "2",
+              "name": "#2 Hospital Bill",
+              "hint_vi": "Tường bệnh viện sát bờ sông, cạnh logo."
+            },
+            {
+              "id": "3",
+              "name": "#3 Nightclub VIP Card",
+              "hint_vi": "Trên chảo ăng-ten của tháp radio."
+            },
+            {
+              "id": "4",
+              "name": "#12 Plushie",
+              "hint_vi": "Tường hẻm gần hình graffiti, sát mặt đất."
+            },
+            {
+              "id": "5",
+              "name": "#21 \"Thank You\" Drawing",
+              "hint_vi": "Tường phía trên một nhà hàng Trung Hoa."
+            },
+            {
+              "id": "6",
+              "name": "#27 Failed Prototype",
+              "hint_vi": "Góc trên cùng một tòa nhà, phóng tơ lên."
+            }
+          ]
+        },
+        {
+          "title_vi": "Greenwich (6)",
+          "items": [
+            {
+              "id": "7",
+              "name": "#4 Selfie",
+              "hint_vi": "Sân thượng, dưới tấm pin mặt trời."
+            },
+            {
+              "id": "8",
+              "name": "#5 Pizza Delivery Hat",
+              "hint_vi": "Sàn phía sau bức tường gạch thấp."
+            },
+            {
+              "id": "9",
+              "name": "#6 Oscorp Visitor Pass",
+              "hint_vi": "Tường một tòa chung cư."
+            },
+            {
+              "id": "10",
+              "name": "#14 Classic Web Shooter",
+              "hint_vi": "Trần bên dưới một kết cấu."
+            },
+            {
+              "id": "11",
+              "name": "#25 Arm Webs",
+              "hint_vi": "Tường trên sân thượng."
+            },
+            {
+              "id": "12",
+              "name": "#26 Prom Flower",
+              "hint_vi": "Trên sân thượng."
+            }
+          ]
+        },
+        {
+          "title_vi": "Midtown (11)",
+          "items": [
+            {
+              "id": "13",
+              "name": "#7 Yuri's Contact Info",
+              "hint_vi": "Tường sân thượng cạnh graffiti Black Cat."
+            },
+            {
+              "id": "14",
+              "name": "#8 Spider-Tracer",
+              "hint_vi": "Trong hẻm, ở góc tòa nhà."
+            },
+            {
+              "id": "15",
+              "name": "#9 Apartment Application",
+              "hint_vi": "Tường sân thượng."
+            },
+            {
+              "id": "16",
+              "name": "#16 College Thesis",
+              "hint_vi": "Sân thượng, phía sau các bảng quảng cáo."
+            },
+            {
+              "id": "17",
+              "name": "#17 Rhino Fragment",
+              "hint_vi": "Kết cấu trên một sân thượng."
+            },
+            {
+              "id": "18",
+              "name": "#18 Knuckle Duster",
+              "hint_vi": "Tường tòa nhà cạnh mảng cây xanh."
+            },
+            {
+              "id": "19",
+              "name": "#30 Shocker's Suit",
+              "hint_vi": "Giữa mái vòm."
+            },
+            {
+              "id": "20",
+              "name": "#31 High School T-Shirt",
+              "hint_vi": "Mái nghiêng."
+            },
+            {
+              "id": "21",
+              "name": "#40 Job Application",
+              "hint_vi": "Khoảng trống hình cầu trên sân thượng."
+            },
+            {
+              "id": "22",
+              "name": "#53 Ticket Stub",
+              "hint_vi": "Dưới gầm cầu, trên trụ đỡ."
+            },
+            {
+              "id": "23",
+              "name": "#54 Snow Globe",
+              "hint_vi": "Trần đường hầm."
+            }
+          ]
+        },
+        {
+          "title_vi": "Central Park (2)",
+          "items": [
+            {
+              "id": "24",
+              "name": "#10 Wrestling Flyer",
+              "hint_vi": "Trên mái sân khấu."
+            },
+            {
+              "id": "25",
+              "name": "#41 Portable Game Device",
+              "hint_vi": "Tường dưới đường hầm."
+            }
+          ]
+        },
+        {
+          "title_vi": "Financial District (9)",
+          "items": [
+            {
+              "id": "26",
+              "name": "#11 Self-Help Book",
+              "hint_vi": "Tường sân thượng."
+            },
+            {
+              "id": "27",
+              "name": "#13 ESU Badge",
+              "hint_vi": "Tường rạp chiếu phim, phía trên logo."
+            },
+            {
+              "id": "28",
+              "name": "#22 Electrician Gloves",
+              "hint_vi": "Cạnh góc dưới bên phải một bảng quảng cáo."
+            },
+            {
+              "id": "29",
+              "name": "#32 Science Trophy",
+              "hint_vi": "Trần đường hầm."
+            },
+            {
+              "id": "30",
+              "name": "#33 Dumpling Recipe",
+              "hint_vi": "Đỉnh tháp chuông nhà thờ."
+            },
+            {
+              "id": "31",
+              "name": "#34 Hygiene Kit",
+              "hint_vi": "Tường trên sân thượng cao nhất."
+            },
+            {
+              "id": "32",
+              "name": "#35 Locket",
+              "hint_vi": "Cuối lối đi dạo ven bờ."
+            },
+            {
+              "id": "33",
+              "name": "#36 Wheatcake Recipe",
+              "hint_vi": "Tường cạnh một sân thượng."
+            },
+            {
+              "id": "34",
+              "name": "#37 Graphic Calculator",
+              "hint_vi": "Trên đỉnh cột đèn đường."
+            }
+          ]
+        },
+        {
+          "title_vi": "Hell's Kitchen (7)",
+          "items": [
+            {
+              "id": "35",
+              "name": "#15 Cracked Lens",
+              "hint_vi": "Mái nhà thờ."
+            },
+            {
+              "id": "36",
+              "name": "#19 Physics Book",
+              "hint_vi": "Bức tường thấp trên sân thượng."
+            },
+            {
+              "id": "37",
+              "name": "#20 Old Cellphone",
+              "hint_vi": "Kết cấu đỡ trong đường hầm tàu điện."
+            },
+            {
+              "id": "38",
+              "name": "#28 Spider-Menace Article",
+              "hint_vi": "Trên cần cẩu công trình."
+            },
+            {
+              "id": "39",
+              "name": "#29 Vulture Jammer",
+              "hint_vi": "Cạnh một cầu thang lớn."
+            },
+            {
+              "id": "40",
+              "name": "#44 The Lizard's Blood",
+              "hint_vi": "Kết cấu nhìn ra bờ sông."
+            },
+            {
+              "id": "41",
+              "name": "#45 Old Glasses",
+              "hint_vi": "Tường tòa nhà ven bờ, trên lỗ thông gió."
+            }
+          ]
+        },
+        {
+          "title_vi": "Upper East Side (3)",
+          "items": [
+            {
+              "id": "42",
+              "name": "#38 Vial of Sand",
+              "hint_vi": "Tường gần điểm cao nhất tòa nhà."
+            },
+            {
+              "id": "43",
+              "name": "#39 Old Camera",
+              "hint_vi": "Trên sân thượng."
+            },
+            {
+              "id": "44",
+              "name": "#52 Magnet",
+              "hint_vi": "Tường dưới đường hầm."
+            }
+          ]
+        },
+        {
+          "title_vi": "Upper West Side (5)",
+          "items": [
+            {
+              "id": "45",
+              "name": "#24 MJ Article",
+              "hint_vi": "Dưới vòm cổng một tòa nhà."
+            },
+            {
+              "id": "46",
+              "name": "#42 Good Luck Card",
+              "hint_vi": "Tường sân thượng."
+            },
+            {
+              "id": "47",
+              "name": "#46 Bottle of Spices",
+              "hint_vi": "Mái một tòa nhà trong công viên."
+            },
+            {
+              "id": "48",
+              "name": "#47 Stealth Fragment",
+              "hint_vi": "Trên đèn chiếu sân bóng rổ và bóng đá."
+            },
+            {
+              "id": "49",
+              "name": "#55 Keychain",
+              "hint_vi": "Tường sân thượng."
+            }
+          ]
+        },
+        {
+          "title_vi": "Harlem (6)",
+          "items": [
+            {
+              "id": "50",
+              "name": "#23 Comic Book",
+              "hint_vi": "Góc một tòa chung cư."
+            },
+            {
+              "id": "51",
+              "name": "#43 Lawyers' Business Card",
+              "hint_vi": "Cạnh thùng rác lớn."
+            },
+            {
+              "id": "52",
+              "name": "#48 Spider Logo Sketches",
+              "hint_vi": "Cạnh đầu cây cầu ra khỏi thành phố."
+            },
+            {
+              "id": "53",
+              "name": "#49 Spidey Squad Pin",
+              "hint_vi": "Dưới cầu thang thoát hiểm."
+            },
+            {
+              "id": "54",
+              "name": "#50 Helmet Fragment",
+              "hint_vi": "Cạnh thùng rác lớn."
+            },
+            {
+              "id": "55",
+              "name": "#51 Spider-Signal",
+              "hint_vi": "Đỉnh ống khói."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Kích hoạt tháp giám sát của từng quận thì ba lô hiện trên bản đồ; bấm R3 khi ở gần để quét. Không có ba lô nào bị bỏ lỡ."
     }
   ]
 }

@@ -1,6 +1,7 @@
 """Đợt 3: Sekiro, Black Myth: Wukong, Stellar Blade, Resident Evil 4 (Remake), FF VII Rebirth,
 Cyberpunk 2077, The Witcher 3, Death Stranding."""
 from guidelib import build, S, P, CL
+from checklists_a import RE4_VILLAGE, RE4_CASTLE, RE4_ISLAND
 
 RE4_CASTELLANS = CL("castellans", "Clockwork Castellan (16)", ["revolution_wind_up", "revolt_against_the_revolting"], """
 ## Làng (Ch.1–6)
@@ -234,7 +235,7 @@ build("re4_remake", "Resident Evil 4", "2023-03-24", P(
 1|B|Trick Shot|Phá 5 mục tiêu bằng một phát.|t=Súng bắn tỉa, trường bắn Ch.14.
 """, ["https://www.powerpyx.com/resident-evil-4-remake-trophy-guide-roadmap/"],
     platforms=("PS4", "PS5"), aliases=["Resident Evil 4 Remake", "RE4 Remake", "Biohazard RE:4"], expect=(1, 4, 10, 25),
-    version="0.2", checklists=[RE4_CASTELLANS])
+    version="0.3", checklists=[RE4_CASTELLANS, RE4_VILLAGE, RE4_CASTLE, RE4_ISLAND])
 
 # ------------------------------------------------------------------ Final Fantasy VII Rebirth
 build("ff7_rebirth", "Final Fantasy VII Rebirth", "2024-02-29", P(

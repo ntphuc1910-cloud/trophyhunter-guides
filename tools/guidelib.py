@@ -66,7 +66,7 @@ def CL(cid, title, trophies, text, note=None, expect=None):
     groups, n = [], 0
     for raw in text.strip().splitlines():
         raw = raw.strip()
-        if not raw or raw.startswith("#") and not raw.startswith("##"):
+        if not raw:
             continue
         if raw.startswith("##"):
             groups.append({"title_vi": raw[2:].strip(), "items": []})

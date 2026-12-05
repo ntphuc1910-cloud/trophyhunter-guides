@@ -9,7 +9,7 @@
     ],
     "np_communication_id": null,
     "release_date": "2023-03-24",
-    "guide_version": "0.2",
+    "guide_version": "0.3",
     "updated_at": "2026-12-05",
     "authors": [
       "Trophy Hunter VN"
@@ -686,6 +686,649 @@
         }
       ],
       "note_vi": "Mỗi chương có đúng một con; nghe tiếng lên dây cót khi lại gần. Bắn vỡ mới tính. Tiến độ cộng dồn qua các save, và cuối mỗi chương game báo đã tìm hay chưa."
+    },
+    {
+      "id": "treasure_village",
+      "title_vi": "Kho báu Làng (39)",
+      "trophies": [
+        "bandit"
+      ],
+      "groups": [
+        {
+          "title_vi": "Quảng trường làng, tòa thị chính, nông trại",
+          "items": [
+            {
+              "id": "1",
+              "name": "Elegant Bangle",
+              "hint_vi": "Ch.5: đẩy Ashley lên ở hông tòa nhà."
+            },
+            {
+              "id": "2",
+              "name": "Vintage Compass",
+              "hint_vi": "Ngăn kéo khóa, cần Small Key."
+            },
+            {
+              "id": "3",
+              "name": "Velvet Blue",
+              "hint_vi": "Trên mái căn nhà có khẩu W-870."
+            },
+            {
+              "id": "4",
+              "name": "Ruby",
+              "hint_vi": "Trong vali ở một căn nhà nhỏ."
+            },
+            {
+              "id": "5",
+              "name": "Velvet Blue",
+              "hint_vi": "Thùng kim loại treo trên bàn ăn, bắn rơi."
+            },
+            {
+              "id": "6",
+              "name": "Pearl Pendant",
+              "hint_vi": "Thùng treo ở cối xay gió nhỏ (đừng rơi xuống giếng)."
+            },
+            {
+              "id": "7",
+              "name": "Antique Pipe",
+              "hint_vi": "Mở khóa Wayshrine."
+            },
+            {
+              "id": "8",
+              "name": "Flagon",
+              "hint_vi": "Rương đỏ giữa cối xay gió lớn và nhà nông trại."
+            },
+            {
+              "id": "9",
+              "name": "Ruby",
+              "hint_vi": "Ngăn kéo tầng trệt nhà nông trại."
+            }
+          ]
+        },
+        {
+          "title_vi": "Dinh trưởng làng, nhà máy bỏ hoang, thung lũng",
+          "items": [
+            {
+              "id": "10",
+              "name": "Ruby",
+              "hint_vi": "Ngăn kéo tầng trệt dinh trưởng làng."
+            },
+            {
+              "id": "11",
+              "name": "Antique Camera",
+              "hint_vi": "Ch.5: đẩy Ashley lên gác mái dinh."
+            },
+            {
+              "id": "12",
+              "name": "Pearl Pendant",
+              "hint_vi": "Bắn tấm ván dưới nắp giếng rồi bắn thùng treo."
+            },
+            {
+              "id": "13",
+              "name": "Sapphire",
+              "hint_vi": "Thùng treo bằng dây trên cây cao."
+            },
+            {
+              "id": "14",
+              "name": "Sapphire",
+              "hint_vi": "Rương đỏ trong nhà kho, cúi người chui dưới thùng."
+            },
+            {
+              "id": "15",
+              "name": "Elegant Mask",
+              "hint_vi": "Tủ ngăn kéo phòng bánh răng Ch.2, cần Small Key."
+            },
+            {
+              "id": "16",
+              "name": "Sapphire",
+              "hint_vi": "Lò lửa bên phải phòng chính nhà máy."
+            },
+            {
+              "id": "17",
+              "name": "Ruby",
+              "hint_vi": "Rương đỏ cạnh tay quay nâng cổng ra thung lũng."
+            }
+          ]
+        },
+        {
+          "title_vi": "Nhà thờ, mỏ đá, trại cá, đền hang lớn",
+          "items": [
+            {
+              "id": "18",
+              "name": "Yellow Diamond",
+              "hint_vi": "Ngăn kéo khóa bên phải bàn thờ nhà thờ, cần Small Key."
+            },
+            {
+              "id": "19",
+              "name": "Yellow Diamond",
+              "hint_vi": "Ch.5: bắn thùng treo trong phòng nhốt Ashley."
+            },
+            {
+              "id": "20",
+              "name": "Elegant Headdress",
+              "hint_vi": "Rương đỏ trong lán sau nhà thờ."
+            },
+            {
+              "id": "21",
+              "name": "Splendid Bangle",
+              "hint_vi": "Mở khóa Wayshrine."
+            },
+            {
+              "id": "22",
+              "name": "Alexandrite",
+              "hint_vi": "Thùng treo cao trên cầu gỗ, lấy được khi có thuyền."
+            },
+            {
+              "id": "23",
+              "name": "Yellow Diamond",
+              "hint_vi": "El Gigante rơi ra sau trận boss."
+            },
+            {
+              "id": "24",
+              "name": "Butterfly Lamp",
+              "hint_vi": "Mở khóa Wayshrine."
+            },
+            {
+              "id": "25",
+              "name": "Brass Pocket Watch",
+              "hint_vi": "Ngăn kéo khóa ở bến dưới chỗ thương nhân."
+            },
+            {
+              "id": "26",
+              "name": "Depraved Idol",
+              "hint_vi": "Giải câu đố bệ đá."
+            },
+            {
+              "id": "27",
+              "name": "Antique Pipe",
+              "hint_vi": "Thùng kim loại treo trên mặt nước."
+            },
+            {
+              "id": "28",
+              "name": "Velvet Blue",
+              "hint_vi": "Thùng treo dưới mái cạnh cầu tầng một."
+            }
+          ]
+        },
+        {
+          "title_vi": "Hồ và khu dân cư ven hồ",
+          "items": [
+            {
+              "id": "29",
+              "name": "Alexandrite",
+              "hint_vi": "Rương đỏ trên con thuyền giữa hồ."
+            },
+            {
+              "id": "30",
+              "name": "Red9",
+              "hint_vi": "Rương xanh trên con thuyền giữa hồ."
+            },
+            {
+              "id": "31",
+              "name": "Velvet Blue",
+              "hint_vi": "Trên thùng phuy ở bờ đông của hồ."
+            },
+            {
+              "id": "32",
+              "name": "Pearl Bangle",
+              "hint_vi": "Mở khóa Wayshrine."
+            },
+            {
+              "id": "33",
+              "name": "Gold Bar",
+              "hint_vi": "Ngăn kéo khóa, Small Key lấy ở Forest Altar gần đó."
+            },
+            {
+              "id": "34",
+              "name": "Red Gemstone Ring",
+              "hint_vi": "Tầng hầm căn nhà ven hồ nơi tìm thấy Luis."
+            },
+            {
+              "id": "35",
+              "name": "Ruby",
+              "hint_vi": "Leo thang, thùng gần Small Cave Shrine."
+            }
+          ]
+        },
+        {
+          "title_vi": "Trạm kiểm soát (Checkpoint)",
+          "items": [
+            {
+              "id": "36",
+              "name": "Yellow Diamond",
+              "hint_vi": "Tầng hai lối đi giữa Villa và Checkpoint."
+            },
+            {
+              "id": "37",
+              "name": "Chalice of Atonement",
+              "hint_vi": "Rương đỏ trong căn nhà nhỏ dọc hẻm núi."
+            },
+            {
+              "id": "38",
+              "name": "Elegant Headdress",
+              "hint_vi": "Mở khóa Wayshrine."
+            },
+            {
+              "id": "39",
+              "name": "Emerald",
+              "hint_vi": "Thùng treo trên cây cạnh chiếc xe hơi.",
+              "missable": true
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mua bản đồ kho báu của từng khu ở thương nhân (Làng: Ch.2 ngoài nhà máy, Lâu đài: Ch.7 cổng lâu đài, Đảo: Ch.13 trong hang đầu tiên). Phải gom đủ trong CÙNG một lần chơi; nghe thương nhân cảnh báo trước khi qua điểm không quay lại. Làng chỉ chơi được ở Ch.1–6."
+    },
+    {
+      "id": "treasure_castle",
+      "title_vi": "Kho báu Lâu đài (41)",
+      "trophies": [
+        "raider"
+      ],
+      "groups": [
+        {
+          "title_vi": "Chương 7",
+          "items": [
+            {
+              "id": "1",
+              "name": "Vintage Compass",
+              "hint_vi": "Rương đỏ gần thương nhân đầu lâu đài, vào nhà từ phía sau."
+            },
+            {
+              "id": "2",
+              "name": "Elegant Bangle",
+              "hint_vi": "Sau khi hạ đối trọng đại bác, rương đỏ ở tàn tích cổng."
+            },
+            {
+              "id": "3",
+              "name": "Elegant Perfume Bottle",
+              "hint_vi": "Audience Chamber: đẩy Ashley qua tường, đi bên phải."
+            },
+            {
+              "id": "4",
+              "name": "Ruby",
+              "hint_vi": "Thùng treo trong khe sau cổng, bên trái vết nứt tường Audience Chamber."
+            },
+            {
+              "id": "5",
+              "name": "Spinel",
+              "hint_vi": "Phòng kho mở bằng Dungeon Key sau khi hạ Garrador."
+            },
+            {
+              "id": "6",
+              "name": "Gold Bangle",
+              "hint_vi": "Rương đỏ trên lối đi sau câu đố kiếm ở Treasury."
+            },
+            {
+              "id": "7",
+              "name": "Golden Hourglass",
+              "hint_vi": "Tầng hai Audience Chamber: đu đèn chùm rồi nhảy xuống lỗ."
+            }
+          ]
+        },
+        {
+          "title_vi": "Chương 8",
+          "items": [
+            {
+              "id": "8",
+              "name": "Mirror with Pearls & Rubies",
+              "hint_vi": "Wine Cellar: rương đỏ ở tường sau, chỗ Zealot đỏ xuất hiện."
+            },
+            {
+              "id": "9",
+              "name": "Extravagant Clock",
+              "hint_vi": "Bindery: rương đỏ cạnh lò sưởi."
+            },
+            {
+              "id": "10",
+              "name": "Brass Pocket Watch",
+              "hint_vi": "Bindery: ngăn kéo khóa, cần Small Key."
+            },
+            {
+              "id": "11",
+              "name": "Ornate Necklace",
+              "hint_vi": "Castle Battlements: cuối hành lang đầu có cần gạt và cổng."
+            },
+            {
+              "id": "12",
+              "name": "Emerald",
+              "hint_vi": "Tháp tây Battlements: lên đỉnh tháp, rẽ phải leo xuống chỗ El Gigante."
+            },
+            {
+              "id": "13",
+              "name": "Ruby",
+              "hint_vi": "Xuống hai tầng bằng cần gạt, thùng treo trong phòng dưới cung thủ."
+            }
+          ]
+        },
+        {
+          "title_vi": "Chương 9",
+          "items": [
+            {
+              "id": "14",
+              "name": "Elegant Chessboard",
+              "hint_vi": "Rương đỏ cuối mê cung hàng rào ở Courtyard."
+            },
+            {
+              "id": "15",
+              "name": "Depraved Idol",
+              "hint_vi": "Quay lại Wine Cellar cùng Ashley, đẩy cô qua tường mở cửa khóa."
+            },
+            {
+              "id": "16",
+              "name": "Alexandrite",
+              "hint_vi": "Grand Hall: thùng treo trên tay một bức tượng."
+            },
+            {
+              "id": "17",
+              "name": "Yellow Diamond",
+              "hint_vi": "Gallery: rương xanh dưới cầu, sau khi nâng cầu."
+            },
+            {
+              "id": "18",
+              "name": "Butterfly Lamp",
+              "hint_vi": "Grand Hall: mở bằng Square Lock Box."
+            },
+            {
+              "id": "19",
+              "name": "Justitia Statue",
+              "hint_vi": "Audience Chamber: mở bằng Square Lock Box."
+            },
+            {
+              "id": "20",
+              "name": "Gold Bar",
+              "hint_vi": "Audience Hall: ngăn kéo khóa, cần Small Key."
+            },
+            {
+              "id": "21",
+              "name": "Elegant Perfume Bottle",
+              "hint_vi": "Thư viện (chỉ Ashley, dùng Bunch of Keys)."
+            },
+            {
+              "id": "22",
+              "name": "Sapphire",
+              "hint_vi": "Phòng máy chữ, rương (chỉ Ashley, dùng Bunch of Keys)."
+            },
+            {
+              "id": "23",
+              "name": "Emerald",
+              "hint_vi": "Mausoleum (chỉ Ashley, dùng Bunch of Keys)."
+            }
+          ]
+        },
+        {
+          "title_vi": "Chương 10",
+          "items": [
+            {
+              "id": "24",
+              "name": "CQBR Assault Rifle",
+              "hint_vi": "Phía nam thư viện (vũ khí, có trên bản đồ)."
+            },
+            {
+              "id": "25",
+              "name": "Golden Lynx",
+              "hint_vi": "Phòng máy chữ phía trên thư viện, Square Lock Box."
+            },
+            {
+              "id": "26",
+              "name": "Ruby",
+              "hint_vi": "Ballroom tầng trệt: thùng treo dưới đống đổ nát."
+            },
+            {
+              "id": "27",
+              "name": "Ornate Beetle",
+              "hint_vi": "Ballroom phía bắc: đi vòng mép bắc dưới giàn giáo tới rương đỏ."
+            },
+            {
+              "id": "28",
+              "name": "Elegant Crown",
+              "hint_vi": "Depths: cạnh lỗ đá văng để rời Depths."
+            },
+            {
+              "id": "29",
+              "name": "Red Beryl",
+              "hint_vi": "Đường thủy: thùng kim loại trong hốc tường hành lang cống."
+            },
+            {
+              "id": "30",
+              "name": "Yellow Diamond",
+              "hint_vi": "Phòng thí nghiệm ngầm: phòng bên hành lang Verdugo, cần Circuit Breaker và thang máy."
+            }
+          ]
+        },
+        {
+          "title_vi": "Chương 11",
+          "items": [
+            {
+              "id": "31",
+              "name": "Sapphire",
+              "hint_vi": "Mines: thùng treo ở cầu thang đầu tiên bên phải."
+            },
+            {
+              "id": "32",
+              "name": "Golden Hourglass",
+              "hint_vi": "Hốc đá cạnh cầu gỗ sau đoạn thuốc nổ, rương đỏ."
+            },
+            {
+              "id": "33",
+              "name": "Flagon",
+              "hint_vi": "Stopover (sau xe goòng đầu): phòng trên cầu thang, ban công."
+            },
+            {
+              "id": "34",
+              "name": "Gold Bar (L)",
+              "hint_vi": "Đường hầm tổ côn trùng (Hive)."
+            }
+          ]
+        },
+        {
+          "title_vi": "Chương 12",
+          "items": [
+            {
+              "id": "35",
+              "name": "Gold Chicken Egg",
+              "hint_vi": "Phòng ngai vàng (Throne Room)."
+            },
+            {
+              "id": "36",
+              "name": "Ornate Beetle",
+              "hint_vi": "Battlements: ngăn kéo khóa cùng tầng với đại bác, cần Small Key."
+            },
+            {
+              "id": "37",
+              "name": "Gold Bar",
+              "hint_vi": "Tháp đồng hồ tầng dưới cùng, bên trái chồng thùng."
+            },
+            {
+              "id": "38",
+              "name": "Alexandrite",
+              "hint_vi": "Tháp đồng hồ tầng trên: bắn thùng treo ở ngõ cụt gần tượng Salazar."
+            },
+            {
+              "id": "39",
+              "name": "Mirror with Pearls & Rubies",
+              "hint_vi": "Đỉnh tháp: ngõ cụt nhảy qua tường trái, rương đỏ sau Zealot."
+            },
+            {
+              "id": "40",
+              "name": "Extravagant Clock",
+              "hint_vi": "Đỉnh tháp, gần thang: rương đỏ ngay sau thang máy."
+            },
+            {
+              "id": "41",
+              "name": "Yellow Diamond",
+              "hint_vi": "Giàn giáo ngoài trời: thùng treo bên trái lối gỗ cót két."
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mua bản đồ kho báu của từng khu ở thương nhân (Làng: Ch.2 ngoài nhà máy, Lâu đài: Ch.7 cổng lâu đài, Đảo: Ch.13 trong hang đầu tiên). Phải gom đủ trong CÙNG một lần chơi; nghe thương nhân cảnh báo trước khi qua điểm không quay lại. Lâu đài chơi ở Ch.7–12."
+    },
+    {
+      "id": "treasure_island",
+      "title_vi": "Kho báu Đảo (24)",
+      "trophies": [
+        "burglar"
+      ],
+      "groups": [
+        {
+          "title_vi": "Bến cảng (Wharf)",
+          "items": [
+            {
+              "id": "1",
+              "name": "Pearl Bangle",
+              "hint_vi": "Qua tháp súng tự động đầu tiên ở bến chính."
+            },
+            {
+              "id": "2",
+              "name": "Golden Lynx",
+              "hint_vi": "Qua cổng và hang, bắn thùng đỏ để phá đống đá."
+            }
+          ]
+        },
+        {
+          "title_vi": "Giám sát, tiện ích, phòng mổ, kho lạnh, phòng ấp, phòng giam",
+          "items": [
+            {
+              "id": "3",
+              "name": "Elegant Crown",
+              "hint_vi": "Tầng dưới trước Surveillance, chỗ lính cầm bazooka."
+            },
+            {
+              "id": "4",
+              "name": "Velvet Blue",
+              "hint_vi": "Vali nhỏ tầng dưới phòng Surveillance."
+            },
+            {
+              "id": "5",
+              "name": "Velvet Blue",
+              "hint_vi": "Vali trong nhà bếp."
+            },
+            {
+              "id": "6",
+              "name": "Gold Ingot",
+              "hint_vi": "Cửa đối diện, mở sau khi lấy Level 1 Keycard."
+            },
+            {
+              "id": "7",
+              "name": "LE 5",
+              "hint_vi": "Kho lạnh (Freezer), giải câu đố khóa điện tử."
+            },
+            {
+              "id": "8",
+              "name": "Red Beryl",
+              "hint_vi": "Phòng mổ sau khi có điện lại, đập kính."
+            },
+            {
+              "id": "9",
+              "name": "Biosensor Scope",
+              "hint_vi": "Phòng sau của Incubation Lab."
+            },
+            {
+              "id": "10",
+              "name": "Crystal Ore",
+              "hint_vi": "Ch.14: phòng giam Ashley sau khi giải cứu."
+            }
+          ]
+        },
+        {
+          "title_vi": "Kho hàng, Facility 2, xử lý rác thải",
+          "items": [
+            {
+              "id": "11",
+              "name": "Alexandrite",
+              "hint_vi": "Thùng treo cao thấy ngay khi vào Cargo Depot từ chỗ thương nhân."
+            },
+            {
+              "id": "12",
+              "name": "Gold Bangle",
+              "hint_vi": "Thùng rác tầng dưới cùng Cargo Depot."
+            },
+            {
+              "id": "13",
+              "name": "Velvet Blue",
+              "hint_vi": "Thùng treo ngoài phòng điều khiển Facility 2."
+            },
+            {
+              "id": "14",
+              "name": "Emerald",
+              "hint_vi": "Đường cống ngay sau Facility 2."
+            },
+            {
+              "id": "15",
+              "name": "Ornate Necklace",
+              "hint_vi": "Phòng điều khiển Waste Disposal, sau khi Ashley nâng cầu."
+            }
+          ]
+        },
+        {
+          "title_vi": "Kho hổ phách và khu trại",
+          "items": [
+            {
+              "id": "16",
+              "name": "Crystal Ore",
+              "hint_vi": "Trên một chiếc thùng trong Amber Storeroom."
+            },
+            {
+              "id": "17",
+              "name": "Gold Bar (L)",
+              "hint_vi": "Rương đỏ trong lều ở Campsite."
+            }
+          ]
+        },
+        {
+          "title_vi": "Pháo đài (Stronghold)",
+          "items": [
+            {
+              "id": "18",
+              "name": "Red Beryl",
+              "hint_vi": "Sau một căn nhà, lúc Mike bắt đầu hỗ trợ."
+            },
+            {
+              "id": "19",
+              "name": "Velvet Blue",
+              "hint_vi": "Treo phía trên cây cầu khi súng phòng không xuất hiện.",
+              "missable": true
+            }
+          ]
+        },
+        {
+          "title_vi": "Tàn tích vách đá và kho mẫu vật",
+          "items": [
+            {
+              "id": "20",
+              "name": "Staff of Royalty",
+              "hint_vi": "Vào tàn tích, leo thang xuống, rương xanh."
+            },
+            {
+              "id": "21",
+              "name": "Splendid Bangle",
+              "hint_vi": "Phòng sau của Specimen Storage."
+            }
+          ]
+        },
+        {
+          "title_vi": "Thánh đường (Sanctuary)",
+          "items": [
+            {
+              "id": "22",
+              "name": "Velvet Blue",
+              "hint_vi": "Đầu Ch.16: bắn thùng treo trên mái nhà kho."
+            },
+            {
+              "id": "23",
+              "name": "Iluminados Pendant",
+              "hint_vi": "Bò qua đống đổ nát tới bàn thờ chính phía sau."
+            },
+            {
+              "id": "24",
+              "name": "Gold Ingot",
+              "hint_vi": "Ngoài phòng thương nhân, trước thang máy xuống boss cuối.",
+              "missable": true
+            }
+          ]
+        }
+      ],
+      "note_vi": "Mua bản đồ kho báu của từng khu ở thương nhân (Làng: Ch.2 ngoài nhà máy, Lâu đài: Ch.7 cổng lâu đài, Đảo: Ch.13 trong hang đầu tiên). Phải gom đủ trong CÙNG một lần chơi; nghe thương nhân cảnh báo trước khi qua điểm không quay lại. Đảo chơi ở Ch.13–16."
     }
   ]
 }
