@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "re4_remake",
+    "title": "Resident Evil 4",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2023-03-24",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/resident-evil-4-remake-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Resident Evil 4 Remake",
+      "RE4 Remake",
+      "Biohazard RE:4"
+    ]
+  },
+  "platinum": {
+    "difficulty": 6,
+    "hours_estimate": 35,
+    "min_playthroughs": 6,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Cần chạy S+ ở Standard và Hardcore bằng New Game (không phải NG+), Professional, và các lần chơi thử thách; thực tế khoảng 6 lần chơi.",
+    "warnings_vi": [
+      "S+ Hardcore phải là New Game, dưới 5 giờ 30.",
+      "Mở Handcannon (S rank 3 map Mercenaries) và Chicago Sweeper để tiện các lần chạy nhanh."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 4,
+      "silver": 10,
+      "bronze": 25,
+      "total": 40
+    },
+    "hidden_count": 6,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần 1: 100% Assisted",
+      "note_vi": "Kho báu, yêu cầu thương nhân, Castellan, trường bắn; giữ save tay ở thương nhân Ch.16.",
+      "trophies": [
+        "knife_basics",
+        "my_preferred_piece",
+        "a_masterpiece",
+        "nice_one_stranger",
+        "talk_about_near_death_experience",
+        "revolt_against_the_revolting",
+        "harpoon_hurler",
+        "grilled_big_cheese",
+        "wave_goodbye_right_hand",
+        "no_thanks_bro",
+        "you_used_to_be_a_good_guy",
+        "you_re_small_time",
+        "shield_your_eyes",
+        "never_heard_it_coming",
+        "two_bugs_one_stone",
+        "you_talk_too_much",
+        "overkill",
+        "hope_you_like_thrill_rides",
+        "capacity_compliance",
+        "smooth_escape",
+        "astute_appraiser",
+        "bandit",
+        "raider",
+        "burglar",
+        "jack_of_all_trades",
+        "revolution_wind_up",
+        "amateur_shooter",
+        "real_deadeye",
+        "trick_shot"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Mercenaries",
+      "note_vi": "S rank 3 map để mở Handcannon.",
+      "trophies": [
+        "gun_fanatic"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "NG+ thử thách",
+      "note_vi": "Chỉ dùng súng lục/dao, không nói chuyện thương nhân, không hồi máu; Professional hạng A dưới 7 giờ.",
+      "trophies": [
+        "peerless_agent",
+        "frugalist",
+        "minimalist",
+        "silent_stranger"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "S+ New Game",
+      "note_vi": "Standard dưới 5 giờ, Hardcore dưới 5 giờ 30, đều bắt đầu New Game.",
+      "trophies": [
+        "cuz_boredom_kills_me",
+        "promising_agent",
+        "mission_accomplished_s",
+        "proficient_agent",
+        "s_rank_investigator",
+        "sprinter"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "cuz_boredom_kills_me",
+      "name": "Cuz Boredom Kills Me",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "knife_basics",
+      "name": "Knife Basics",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đỡ đòn bằng dao.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Hướng dẫn ở Ch.2."
+    },
+    {
+      "id": "my_preferred_piece",
+      "name": "My Preferred Piece",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp vũ khí một lần.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_masterpiece",
+      "name": "A Masterpiece",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua nâng cấp đặc biệt của một vũ khí.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Cần nâng đủ cấp hoặc 30 Spinel; từ Ch.7."
+    },
+    {
+      "id": "nice_one_stranger",
+      "name": "Nice One, Stranger!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một yêu cầu của thương nhân.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "talk_about_near_death_experience",
+      "name": "Talk About Near-Death Experience!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải cứu Ashley khỏi địch.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chờ tới khi địch bắt đầu mang cô đi."
+    },
+    {
+      "id": "revolt_against_the_revolting",
+      "name": "Revolt Against the Revolting",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá một Clockwork Castellan.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "harpoon_hurler",
+      "name": "Harpoon Hurler",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Del Lago.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "grilled_big_cheese",
+      "name": "Grilled Big Cheese",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Bitores Méndez.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "wave_goodbye_right_hand",
+      "name": "Wave Goodbye, Right Hand",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Verdugo.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Phải giết, không chỉ chạy thoát."
+    },
+    {
+      "id": "no_thanks_bro",
+      "name": "No Thanks, Bro!",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Ramón Salazar.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "you_used_to_be_a_good_guy",
+      "name": "You Used to Be a Good Guy",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Jack Krauser.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "you_re_small_time",
+      "name": "You're Small Time!",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ Osmund Saddler.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shield_your_eyes",
+      "name": "Shield Your Eyes",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 3 địch cùng lúc bằng lựu đạn chớp.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Bầy quạ ở Quarry Entrance (Ch.3)."
+    },
+    {
+      "id": "never_heard_it_coming",
+      "name": "Never Heard It Coming",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Garrador chỉ bằng dao.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đánh từ sau lưng."
+    },
+    {
+      "id": "two_bugs_one_stone",
+      "name": "Two Bugs, One Stone",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Diệt 2 ký sinh của Regenerador bằng một viên.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Súng bắn tỉa, Ch.13."
+    },
+    {
+      "id": "you_talk_too_much",
+      "name": "You Talk Too Much!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ném lựu đạn vào miệng Salazar.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ném khi miệng mở (Ch.12)."
+    },
+    {
+      "id": "overkill",
+      "name": "Overkill",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng đại bác giết một tín đồ.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Phải trúng địch thường."
+    },
+    {
+      "id": "hope_you_like_thrill_rides",
+      "name": "Hope You Like Thrill Rides!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Qua 2 đoạn xe goòng không mất máu.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.11; trúng thì tải lại autosave."
+    },
+    {
+      "id": "capacity_compliance",
+      "name": "Capacity Compliance",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thang máy tháp đồng hồ không dừng lần nào.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.12."
+    },
+    {
+      "id": "smooth_escape",
+      "name": "Smooth Escape",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thoát bằng mô tô nước không mất máu.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.16."
+    },
+    {
+      "id": "astute_appraiser",
+      "name": "Astute Appraiser",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bán một kho báu từ 100.000 ptas.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Gắn đủ 5 đá vào Elegant Crown."
+    },
+    {
+      "id": "bandit",
+      "name": "Bandit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gom mọi kho báu ở làng trong một lần chơi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Cùng một lần chơi.",
+        "how_to_avoid_vi": "Theo danh sách kho báu."
+      }
+    },
+    {
+      "id": "raider",
+      "name": "Raider",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gom mọi kho báu ở lâu đài trong một lần chơi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Cùng một lần chơi.",
+        "how_to_avoid_vi": "Theo danh sách kho báu."
+      }
+    },
+    {
+      "id": "burglar",
+      "name": "Burglar",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gom mọi kho báu ở đảo trong một lần chơi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Cùng một lần chơi.",
+        "how_to_avoid_vi": "Theo danh sách kho báu."
+      }
+    },
+    {
+      "id": "gun_fanatic",
+      "name": "Gun Fanatic",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có mọi vũ khí.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Gồm Handcannon và Chicago Sweeper."
+    },
+    {
+      "id": "jack_of_all_trades",
+      "name": "Jack of All Trades",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi yêu cầu thương nhân.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Cùng một lần chơi.",
+        "how_to_avoid_vi": "Làm yêu cầu ngay khi nhận."
+      }
+    },
+    {
+      "id": "revolution_wind_up",
+      "name": "Revolution Wind-up",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá mọi Clockwork Castellan.",
+      "tags": [],
+      "step": 1,
+      "counter": 16,
+      "tip_vi": "Tính qua nhiều save."
+    },
+    {
+      "id": "promising_agent",
+      "name": "Promising Agent",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở Standard trở lên.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "mission_accomplished_s",
+      "name": "Mission Accomplished S+",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo Standard hạng S+.",
+      "tags": [],
+      "step": 4,
+      "tip_vi": "Không cộng dồn với Hardcore S+."
+    },
+    {
+      "id": "proficient_agent",
+      "name": "Proficient Agent",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở Hardcore trở lên.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "s_rank_investigator",
+      "name": "S+ Rank Investigator",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Phá đảo Hardcore hạng S+.",
+      "tags": [],
+      "step": 4,
+      "tip_vi": "New Game, dưới 5 giờ 30."
+    },
+    {
+      "id": "peerless_agent",
+      "name": "Peerless Agent",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở Professional.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Hạng A, dưới 7 giờ."
+    },
+    {
+      "id": "sprinter",
+      "name": "Sprinter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo dưới 8 giờ.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "frugalist",
+      "name": "Frugalist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo không dùng vật phẩm hồi máu.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "NG+ Assisted."
+    },
+    {
+      "id": "minimalist",
+      "name": "Minimalist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo chỉ dùng dao và súng lục.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "silent_stranger",
+      "name": "Silent Stranger",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo không nói chuyện với thương nhân lần nào.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Làm ở NG+."
+    },
+    {
+      "id": "amateur_shooter",
+      "name": "Amateur Shooter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một lượt trường bắn.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "real_deadeye",
+      "name": "Real Deadeye",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạng S ở mọi lượt trường bắn.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Bắn mục tiêu thưởng."
+    },
+    {
+      "id": "trick_shot",
+      "name": "Trick Shot",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá 5 mục tiêu bằng một phát.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Súng bắn tỉa, trường bắn Ch.14."
+    }
+  ]
+}

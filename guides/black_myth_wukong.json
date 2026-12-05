@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "black_myth_wukong",
+    "title": "Black Myth: Wukong",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2024-08-20",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/black-myth-wukong-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Black Myth Wukong",
+      "Hắc Thần Thoại Ngộ Không"
+    ]
+  },
+  "platinum": {
+    "difficulty": 5,
+    "hours_estimate": 50,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Độ khó trung bình, 40–60 giờ, có 7 trophy bỏ lỡ và bắt buộc NG+ (tối thiểu 2 lần chơi).",
+    "warnings_vi": [
+      "Sau trùm Chương 6 chọn \"Continue Journey\" để dọn dẹp, đừng chọn \"Enter a New Cycle\".",
+      "Nhiều mục Journal, vật phẩm và biến hình có thể bỏ lỡ; đọc kỹ cờ missable."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 4,
+      "silver": 9,
+      "bronze": 22,
+      "total": 36
+    },
+    "hidden_count": 9,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Đi hết 6 chương, khám phá kỹ (20–30 giờ).",
+      "trophies": [
+        "home_is_behind",
+        "a_spark_of_thought",
+        "brew_of_bravery",
+        "creative_concoction",
+        "pound_and_perfect",
+        "blazing_black_wind",
+        "a_great_gust",
+        "nifty_nonsense",
+        "behold_the_betrayal",
+        "flaming_fury",
+        "a_duel_of_destiny",
+        "guardian_of_gear"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Dọn 100%",
+      "note_vi": "Boss ẩn, trang bị, nhiệm vụ phụ, sưu tầm trước khi vào NG+ (10–20 giờ).",
+      "trophies": [
+        "happy_harvest",
+        "temple_of_taint",
+        "shifting_sands",
+        "the_cockerel_crowed",
+        "frost_and_flame",
+        "meet_the_match",
+        "the_clamor_of_frogs",
+        "the_sire_and_sons",
+        "always_accompanied",
+        "urge_unfulfilled",
+        "portraits_perfected",
+        "treasure_trove",
+        "a_curious_collection",
+        "medicine_meal",
+        "mantled_with_might",
+        "fickle_forms",
+        "brewer_s_bounty",
+        "seeds_to_sow",
+        "scenic_seeker"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "New Game+",
+      "note_vi": "Vét các mục bỏ lỡ và nguyên liệu chế tạo chỉ có trong NG+ (khoảng 10 giờ).",
+      "trophies": [
+        "final_fulfillment",
+        "six_senses_secured",
+        "master_of_magic",
+        "staffs_and_spears",
+        "page_preserver"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "final_fulfillment",
+      "name": "Final Fulfillment",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "home_is_behind",
+      "name": "Home is Behind",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Erlang ở đoạn mở đầu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_spark_of_thought",
+      "name": "A Spark of Thought",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua kỹ năng đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "brew_of_bravery",
+      "name": "Brew of Bravery",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thêm Soak vào rượu ở thực đơn của Shen Monkey.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Gall Gem được tặng sẵn."
+    },
+    {
+      "id": "creative_concoction",
+      "name": "Creative Concoction",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo một loại thuốc.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Hạ Lang-Li-Guhh-Baw (Ch2), đưa công thức cho NPC Sói."
+    },
+    {
+      "id": "happy_harvest",
+      "name": "Happy Harvest",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu hoạch hạt giống đã trồng ở giỏ của Chen Loong.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần nhiệm vụ Chen Loong ở Chương 3."
+    },
+    {
+      "id": "pound_and_perfect",
+      "name": "Pound and Perfect",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng một món giáp ở Yin Tiger.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ở Zodiac Village."
+    },
+    {
+      "id": "blazing_black_wind",
+      "name": "Blazing Black Wind",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Black Bear Guai.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "temple_of_taint",
+      "name": "Temple of Taint",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss ẩn Elder Jinchi.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Rung đủ 3 quả chuông trước."
+    },
+    {
+      "id": "a_great_gust",
+      "name": "A Great Gust",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Yellow Wind Sage.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shifting_sands",
+      "name": "Shifting Sands",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ boss ẩn Fuban.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chuỗi nhiệm vụ dài với Drunken Boar."
+    },
+    {
+      "id": "nifty_nonsense",
+      "name": "Nifty Nonsense",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Yellowbrow (lần 2).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "behold_the_betrayal",
+      "name": "Behold the Betrayal",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Hundred-Eyed Daoist Master.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_cockerel_crowed",
+      "name": "The Cockerel Crowed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Duskveil ở khu bí mật Chương 4.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần đánh Venom Daoist hai lần."
+    },
+    {
+      "id": "flaming_fury",
+      "name": "Flaming Fury",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Yaksha King.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "frost_and_flame",
+      "name": "Frost and Flame",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Bishui Golden-Eyed Beast.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Khu bí mật Chương 5 qua nhiệm vụ Five Element Carts."
+    },
+    {
+      "id": "meet_the_match",
+      "name": "Meet the Match",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc bí mật.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "a_duel_of_destiny",
+      "name": "A Duel of Destiny",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hạ trùm cuối Chương 6.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_clamor_of_frogs",
+      "name": "The Clamor of Frogs",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ đủ 6 boss Ếch (mỗi chương một con).",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "the_sire_and_sons",
+      "name": "The Sire and Sons",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 4 boss Loong ẩn.",
+      "tags": [],
+      "step": 2,
+      "counter": 4,
+      "tip_vi": "Cần lấy Loong Scales trước."
+    },
+    {
+      "id": "always_accompanied",
+      "name": "Always Accompanied",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nói chuyện với Ông Lão ở mọi địa điểm và nâng bầu lên Supreme.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Từng chương.",
+        "how_to_avoid_vi": "Gặp ông lão ở mỗi chương trước khi qua chương."
+      }
+    },
+    {
+      "id": "urge_unfulfilled",
+      "name": "Urge Unfulfilled",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nói hết thoại với NPC Ngựa ở Ch1–5, giải thoát ở Ch5 sau khi xong Ch6.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Từng chương.",
+        "how_to_avoid_vi": "Nói đủ thoại ở mỗi chương."
+      }
+    },
+    {
+      "id": "six_senses_secured",
+      "name": "Six Senses Secured",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Bắt đầu New Game+.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "portraits_perfected",
+      "name": "Portraits Perfected",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Journal 100%: hạ mỗi loại yêu quái và mọi boss.",
+      "tags": [
+        "grind",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Một số mục Journal mất theo chương.",
+        "how_to_avoid_vi": "Theo checklist từng chương."
+      }
+    },
+    {
+      "id": "treasure_trove",
+      "name": "Treasure Trove",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Gom đủ 4 Vessel.",
+      "tags": [],
+      "step": 2,
+      "counter": 4
+    },
+    {
+      "id": "master_of_magic",
+      "name": "Master of Magic",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ mọi phép.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Mở khi bắt đầu NG+."
+    },
+    {
+      "id": "guardian_of_gear",
+      "name": "Guardian of Gear",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Nhận Jingubang ở Chương 6.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Cần lấy lại bộ giáp cốt truyện ở Chương 4."
+    },
+    {
+      "id": "a_curious_collection",
+      "name": "A Curious Collection",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Gom mọi Curio.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Curio Chương 3.",
+        "how_to_avoid_vi": "Hạ 9 Lantern Warden trước khi đánh Captain Wise-Voice."
+      }
+    },
+    {
+      "id": "medicine_meal",
+      "name": "Medicine Meal",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt 5 viên mỗi loại trong 3 loại Celestial Pill.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Thuốc tự chế không tính."
+    },
+    {
+      "id": "staffs_and_spears",
+      "name": "Staffs and Spears",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi vũ khí.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần nguyên liệu NG+."
+    },
+    {
+      "id": "mantled_with_might",
+      "name": "Mantled with Might",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi bộ giáp.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Venomous Armguard.",
+        "how_to_avoid_vi": "Đánh gãy 4 cánh tay của Venom Daoist trước khi hạ."
+      }
+    },
+    {
+      "id": "fickle_forms",
+      "name": "Fickle Forms",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi tinh linh và biến hình.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Wandering Wight, Daoist Mi, Second Rat Prince.",
+        "how_to_avoid_vi": "Hạ/thu thập trước khi qua chương."
+      }
+    },
+    {
+      "id": "brewer_s_bounty",
+      "name": "Brewer's Bounty",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở mọi bầu, rượu và Soak.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "tip_vi": "Một Soak chỉ bán trong NG+.",
+      "missable": {
+        "deadline_vi": "Bầu Chương 4.",
+        "how_to_avoid_vi": "Theo checklist."
+      }
+    },
+    {
+      "id": "page_preserver",
+      "name": "Page Preserver",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gom mọi công thức.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Một công thức chỉ bán trong NG+."
+    },
+    {
+      "id": "seeds_to_sow",
+      "name": "Seeds to Sow",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gom mọi loại hạt giống.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "scenic_seeker",
+      "name": "Scenic Seeker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi điểm thiền định.",
+      "tags": [],
+      "step": 2
+    }
+  ]
+}

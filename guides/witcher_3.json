@@ -1,0 +1,741 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "witcher_3",
+    "title": "The Witcher 3: Wild Hunt",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2015-05-19",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.gamepressure.com/thewitcher3/trophies-list/zb7875",
+      "https://www.powerpyx.com/?p=1627"
+    ],
+    "aliases": [
+      "Witcher 3",
+      "The Witcher 3 Wild Hunt Complete Edition"
+    ]
+  },
+  "platinum": {
+    "difficulty": 5,
+    "hours_estimate": 100,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Một lần chơi trên Death March là đủ nếu giữ các trophy bỏ lỡ. Danh sách gồm 53 trophy bản gốc (DLC tính riêng).",
+    "warnings_vi": [
+      "Chọn Death March từ đầu và không hạ độ khó.",
+      "Nhiều trophy theo cốt truyện và hợp đồng có thể bỏ lỡ; đua ngựa, đấu tay đôi và thẻ Gwent cần làm trước khi người chơi biến mất."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 8,
+      "bronze": 42,
+      "total": 53
+    },
+    "hidden_count": 12,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Death March",
+      "note_vi": "Cốt truyện chính trên Death March, làm luôn các quyết định cần thiết.",
+      "trophies": [
+        "lilac_and_gooseberries",
+        "a_friend_in_need",
+        "necromancer",
+        "family_counselor",
+        "something_more",
+        "xenonaut",
+        "the_king_is_dead",
+        "passed_the_trial",
+        "ran_the_gauntlet",
+        "walked_the_path",
+        "kingmaker",
+        "assassin_of_kings",
+        "friends_with_benefits",
+        "full_crew"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Nội dung phụ",
+      "note_vi": "Hợp đồng Witcher, Gwent, đấu tay đôi, đua ngựa, tổ quái, Places of Power.",
+      "trophies": [
+        "geralt_the_professional",
+        "brawler",
+        "even_odds",
+        "globetrotter",
+        "pest_control",
+        "card_collector",
+        "gwent_master",
+        "power_overhelming",
+        "brawl_master",
+        "fast_and_furious",
+        "fire_in_the_hole",
+        "fist_of_the_south_star",
+        "geralt_and_friends",
+        "all_in",
+        "shrieker",
+        "fearless_vampire_slayer",
+        "woodland_spirit",
+        "fiend_or_foe",
+        "ashes_to_ashes",
+        "the_doppler_effect"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Chiến đấu lẻ, công thức, sách, bộ trang bị Witcher, cấp 35.",
+      "trophies": [
+        "the_limits_of_the_possible",
+        "dendrologist",
+        "the_enemy_of_my_enemy",
+        "humpty_dumpty",
+        "environmentally_unfriendly",
+        "kaer_morhen_trained",
+        "can_t_touch_this",
+        "this_is_the_evilest_thing",
+        "mutant",
+        "butcher_of_blaviken",
+        "triple_threat",
+        "overkill",
+        "master_marksman",
+        "what_was_that",
+        "let_s_cook",
+        "bombardier",
+        "bookworm",
+        "armed_and_dangerous",
+        "munchkin"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_limits_of_the_possible",
+      "name": "The Limits of the Possible",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "lilac_and_gooseberries",
+      "name": "Lilac and Gooseberries",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tìm Yennefer.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_friend_in_need",
+      "name": "A Friend in Need",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tìm và giải cứu Dandelion.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "necromancer",
+      "name": "Necromancer",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giúp Yennefer lấy thông tin từ xác Skjall.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "family_counselor",
+      "name": "Family Counselor",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tìm vợ và con gái của Bloody Baron.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "something_more",
+      "name": "Something More",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tìm Ciri.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "xenonaut",
+      "name": "Xenonaut",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tới Tir ná Lia và thuyết phục Ge'els phản Eredin.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_king_is_dead",
+      "name": "The King is Dead",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Eredin.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "passed_the_trial",
+      "name": "Passed the Trial",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá đảo ở bất kỳ độ khó.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "ran_the_gauntlet",
+      "name": "Ran the Gauntlet",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở Blood and Broken Bones hoặc Death March.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 1
+    },
+    {
+      "id": "walked_the_path",
+      "name": "Walked the Path",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Phá đảo ở Death March.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 1
+    },
+    {
+      "id": "geralt_the_professional",
+      "name": "Geralt: The Professional",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi hợp đồng Witcher.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Một số hợp đồng biến mất theo cốt truyện.",
+        "how_to_avoid_vi": "Làm hợp đồng ngay khi nhận."
+      }
+    },
+    {
+      "id": "kingmaker",
+      "name": "Kingmaker",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành mạch truyện chọn vua Skellige.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "assassin_of_kings",
+      "name": "Assassin of Kings",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tham gia ám sát Radovid.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Theo lựa chọn ở mạch Roche/Dijkstra.",
+        "how_to_avoid_vi": "Làm chuỗi nhiệm vụ Reason of State."
+      }
+    },
+    {
+      "id": "friends_with_benefits",
+      "name": "Friends with Benefits",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành mạch truyện Keira Metz.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "full_crew",
+      "name": "Full Crew",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Mời đủ đồng minh tới Kaer Morhen.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước trận Kaer Morhen.",
+        "how_to_avoid_vi": "Làm đủ nhiệm vụ phụ của từng đồng minh trước."
+      }
+    },
+    {
+      "id": "dendrologist",
+      "name": "Dendrologist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở hết kỹ năng trong một nhánh.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_enemy_of_my_enemy",
+      "name": "The Enemy of My Enemy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Axii khiến địch giết nhau, 20 lần.",
+      "tags": [],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "humpty_dumpty",
+      "name": "Humpty Dumpty",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hất 10 địch xuống vực bằng Aard.",
+      "tags": [],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "environmentally_unfriendly",
+      "name": "Environmentally Unfriendly",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch bằng môi trường.",
+      "tags": [],
+      "step": 3,
+      "counter": 50
+    },
+    {
+      "id": "kaer_morhen_trained",
+      "name": "Kaer Morhen Trained",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "10 đòn phản công hiệu quả liên tiếp.",
+      "tags": [],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "can_t_touch_this",
+      "name": "Can't Touch This",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 5 địch trong một trận không mất máu và không dùng Quen.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "this_is_the_evilest_thing",
+      "name": "This is the Evilest Thing...",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đốt khí Dragon's Dream bằng địch đang cháy, 10 lần.",
+      "tags": [],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "mutant",
+      "name": "Mutant",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấp đầy mọi ô mutagen.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "butcher_of_blaviken",
+      "name": "Butcher of Blaviken",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 5 địch trong dưới 10 giây.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "triple_threat",
+      "name": "Triple Threat",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 3 địch trong một trận bằng 3 cách khác nhau.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "brawler",
+      "name": "Brawler",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Olaf.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "overkill",
+      "name": "Overkill",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Gây chảy máu, độc và cháy lên cùng một địch, 10 lần.",
+      "tags": [],
+      "step": 3,
+      "counter": 10
+    },
+    {
+      "id": "master_marksman",
+      "name": "Master Marksman",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch bằng headshot nỏ.",
+      "tags": [],
+      "step": 3,
+      "counter": 50
+    },
+    {
+      "id": "what_was_that",
+      "name": "What Was That?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh, phản đòn, dùng Sign và ném bom trong 4 giây.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "even_odds",
+      "name": "Even Odds",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 2 quái hợp đồng không dùng Sign, thuốc, mutagen, dầu hay bom.",
+      "tags": [],
+      "step": 2,
+      "counter": 2
+    },
+    {
+      "id": "globetrotter",
+      "name": "Globetrotter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khám phá 100 điểm dịch chuyển.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "pest_control",
+      "name": "Pest Control",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá mọi tổ quái ở Velen/Novigrad hoặc Skellige.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "card_collector",
+      "name": "Card Collector",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có đủ thẻ Gwent bản gốc.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Một số người chơi Gwent biến mất theo cốt truyện.",
+        "how_to_avoid_vi": "Thắng và mua thẻ từ mọi người chơi sớm."
+      }
+    },
+    {
+      "id": "gwent_master",
+      "name": "Gwent Master",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Tybalt và thắng giải Passiflora.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Giải Passiflora trong cốt truyện Novigrad.",
+        "how_to_avoid_vi": "Tham gia khi được mời."
+      }
+    },
+    {
+      "id": "let_s_cook",
+      "name": "Let's Cook",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học 12 công thức thuốc.",
+      "tags": [],
+      "step": 3,
+      "counter": 12
+    },
+    {
+      "id": "bombardier",
+      "name": "Bombardier",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có công thức 6 loại bom.",
+      "tags": [],
+      "step": 3,
+      "counter": 6
+    },
+    {
+      "id": "bookworm",
+      "name": "Bookworm",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đọc 30 sách, nhật ký hoặc tài liệu.",
+      "tags": [],
+      "step": 3,
+      "counter": 30
+    },
+    {
+      "id": "armed_and_dangerous",
+      "name": "Armed and Dangerous",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mặc đủ một bộ trang bị Witcher.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "power_overhelming",
+      "name": "Power Overhelming",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kích hoạt cùng lúc mọi Place of Power.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "brawl_master",
+      "name": "Brawl Master",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi nhiệm vụ đấu tay đôi.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Một số đối thủ biến mất.",
+        "how_to_avoid_vi": "Làm sớm."
+      }
+    },
+    {
+      "id": "fast_and_furious",
+      "name": "Fast and Furious",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng mọi cuộc đua ngựa.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Một số cuộc đua biến mất.",
+        "how_to_avoid_vi": "Làm sớm."
+      }
+    },
+    {
+      "id": "munchkin",
+      "name": "Munchkin",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt cấp phát triển nhân vật 35.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "fire_in_the_hole",
+      "name": "Fire in the Hole",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá 10 tổ quái bằng bom.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "fist_of_the_south_star",
+      "name": "Fist of the South Star",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng một trận đấu tay đôi không mất máu.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Làm sớm ở White Orchard/Velen."
+    },
+    {
+      "id": "geralt_and_friends",
+      "name": "Geralt and Friends",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng một ván Gwent chỉ dùng thẻ trung lập.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "all_in",
+      "name": "All In",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh 3 thẻ anh hùng trong một ván và thắng trận.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "shrieker",
+      "name": "Shrieker",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành hợp đồng Shrieker.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "fearless_vampire_slayer",
+      "name": "Fearless Vampire Slayer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành hợp đồng Sarasti.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "woodland_spirit",
+      "name": "Woodland Spirit",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành hợp đồng Woodland Spirit.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Nếu không chọn đánh Leshen.",
+        "how_to_avoid_vi": "Chọn săn Leshen."
+      }
+    },
+    {
+      "id": "fiend_or_foe",
+      "name": "Fiend or foe?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành hợp đồng Morvudd.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "ashes_to_ashes",
+      "name": "Ashes to Ashes",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành hợp đồng Therazane.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "the_doppler_effect",
+      "name": "The Doppler Effect",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải quyết vụ Doppler ở Novigrad.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Nếu để mất dấu khi đuổi.",
+        "how_to_avoid_vi": "Lưu save trước đoạn rượt."
+      }
+    }
+  ]
+}

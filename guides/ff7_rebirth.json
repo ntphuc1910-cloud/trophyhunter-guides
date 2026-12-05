@@ -1,0 +1,780 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "ff7_rebirth",
+    "title": "Final Fantasy VII Rebirth",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2024-02-29",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/final-fantasy-7-vii-rebirth-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "FF7 Rebirth",
+      "FFVII Rebirth",
+      "Final Fantasy 7 Rebirth"
+    ]
+  },
+  "platinum": {
+    "difficulty": 7.5,
+    "hours_estimate": 175,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": true,
+    "summary_vi": "Rất dài (150–200 giờ) nhưng không có gì bỏ lỡ vì có Chapter Select. Cần một lần phá đảo Hard và các VR mission khó.",
+    "warnings_vi": [
+      "Bản vá tháng 6/2026 (1.005) thêm tùy chọn hỗ trợ giúp dễ hơn."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 1,
+      "silver": 5,
+      "bronze": 54,
+      "total": 61
+    },
+    "hidden_count": 14,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần 1: 100%",
+      "note_vi": "Easy/Normal, theo thế giới mở và sưu tầm (100+ giờ).",
+      "trophies": [
+        "never_meet_your_heroes",
+        "swampy_situation",
+        "make_mine_black",
+        "the_president_s_commendation",
+        "cryptic_cameo",
+        "fun_in_the_sun",
+        "the_price_of_progress",
+        "worth_the_weight",
+        "crying_out",
+        "stars_fell_from_my_eyes",
+        "you_re_not_murasaki",
+        "hearts_out_dukes_up",
+        "i_m_here_for_you",
+        "confluence_of_worlds",
+        "i_got_this",
+        "exploitative_practices",
+        "unfettered_friendship",
+        "staggered_learning",
+        "break_it_down",
+        "fledgling_summoner",
+        "team_player",
+        "no_i_in_synergy",
+        "entering_new_markets",
+        "weapons_101",
+        "a_materia_world",
+        "new_blood",
+        "caching_in",
+        "i_brake_for_chocobos",
+        "expert_ex_kweh_vator",
+        "you_work_for_me_now",
+        "intelligence_aide",
+        "intelligence_specialist",
+        "director_of_regional_intelligence",
+        "founder_s_bonus",
+        "fort_condor_commander",
+        "cactuar_crusher",
+        "honorary_turk",
+        "the_gambit_paid_off",
+        "professional_handler",
+        "7th_assemble",
+        "stealing_the_show",
+        "staggering_success"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Chapter Select: Johnny's Treasure Trove, mini game, nhiệm vụ phụ (20–30 giờ).",
+      "trophies": [
+        "moogle_lover",
+        "card_royalty",
+        "critically_acclaimed",
+        "1_star_startup",
+        "3_star_hotel",
+        "5_star_hotel",
+        "7_star_hotel",
+        "polygonal_prizefighter",
+        "piano_virtuoso",
+        "are_you_not_entertained",
+        "hall_of_famer",
+        "my_job_here_is_done",
+        "grind_it_out",
+        "well_rounded"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "VR khó",
+      "note_vi": "Brutal/Legendary VR Mission của Chadley (10–20+ giờ).",
+      "trophies": [
+        "bladesman_of_legend",
+        "materia_completionist",
+        "virtually_renowned"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Hard",
+      "note_vi": "Đi lại mọi chương ở Hard (khoảng 20 giờ).",
+      "trophies": [
+        "the_planet_s_hope",
+        "of_hardy_stock"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_planet_s_hope",
+      "name": "The Planet's Hope",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "never_meet_your_heroes",
+      "name": "Never Meet Your Heroes",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "swampy_situation",
+      "name": "Swampy Situation",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "make_mine_black",
+      "name": "Make Mine Black",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_president_s_commendation",
+      "name": "The President's Commendation",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 4.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "cryptic_cameo",
+      "name": "Cryptic Cameo",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 5.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "fun_in_the_sun",
+      "name": "Fun in the Sun",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 6.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_price_of_progress",
+      "name": "The Price of Progress",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 7.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "worth_the_weight",
+      "name": "Worth the Weight?",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 8.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "crying_out",
+      "name": "Crying Out",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 9.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "stars_fell_from_my_eyes",
+      "name": "Stars Fell from My Eyes",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 10.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "you_re_not_murasaki",
+      "name": "You're Not Murasaki",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 11.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "hearts_out_dukes_up",
+      "name": "Hearts Out, Dukes Up",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 12.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_m_here_for_you",
+      "name": "I'm Here for You",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 13.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "confluence_of_worlds",
+      "name": "Confluence of Worlds",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Chương 14.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_got_this",
+      "name": "I Got This",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng một trận.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "exploitative_practices",
+      "name": "Exploitative Practices",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh vào điểm yếu của địch.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "unfettered_friendship",
+      "name": "Unfettered Friendship",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải thoát đồng đội bị trói.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "staggered_learning",
+      "name": "Staggered Learning",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm choáng (stagger) một địch.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "break_it_down",
+      "name": "Break It Down",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Limit Break.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fledgling_summoner",
+      "name": "Fledgling Summoner",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Triệu hồi summon.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "team_player",
+      "name": "Team Player",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Synergy Skill.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "no_i_in_synergy",
+      "name": "No \"I\" in \"Synergy\"",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Synergy Ability.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "entering_new_markets",
+      "name": "Entering New Markets",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một nhiệm vụ phụ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "weapons_101",
+      "name": "Weapons 101",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thành thạo tối đa một kỹ năng vũ khí.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_materia_world",
+      "name": "A Materia World",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lên cấp một viên materia.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "new_blood",
+      "name": "New Blood",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lên hạng Queen's Blood.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "caching_in",
+      "name": "Caching In",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một điểm cache.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "i_brake_for_chocobos",
+      "name": "I Brake for Chocobos",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sửa 3 trạm chocobo.",
+      "tags": [],
+      "step": 1,
+      "counter": 3
+    },
+    {
+      "id": "expert_ex_kweh_vator",
+      "name": "Expert Ex-kweh-vator",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm 2 kho báu chocobo chôn.",
+      "tags": [],
+      "step": 1,
+      "counter": 2
+    },
+    {
+      "id": "you_work_for_me_now",
+      "name": "You Work for Me Now",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một summon trong Combat Sim.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "intelligence_aide",
+      "name": "Intelligence Aide",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu World Intel ở 5 địa điểm.",
+      "tags": [],
+      "step": 1,
+      "counter": 5
+    },
+    {
+      "id": "intelligence_specialist",
+      "name": "Intelligence Specialist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu World Intel ở 50 địa điểm.",
+      "tags": [],
+      "step": 1,
+      "counter": 50
+    },
+    {
+      "id": "director_of_regional_intelligence",
+      "name": "Director of Regional Intelligence",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu hết World Intel trong một vùng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "founder_s_bonus",
+      "name": "Founder's Bonus",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy protorelic ở Grasslands.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fort_condor_commander",
+      "name": "Fort Condor Commander",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy protorelic ở Junon.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "cactuar_crusher",
+      "name": "Cactuar Crusher",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy protorelic ở Corel.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "honorary_turk",
+      "name": "Honorary Turk",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy protorelic ở Gongaga.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_gambit_paid_off",
+      "name": "The Gambit Paid Off",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy protorelic ở Cosmo Canyon.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "professional_handler",
+      "name": "Professional Handler",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy protorelic ở Nibel.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "bladesman_of_legend",
+      "name": "Bladesman of Legend",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ Gilgamesh.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "VR Mission khó của Chadley."
+    },
+    {
+      "id": "moogle_lover",
+      "name": "Moogle Lover",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tối đa hạng Moogle Emporium.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần 7 Moogle Intel."
+    },
+    {
+      "id": "materia_completionist",
+      "name": "Materia Completionist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phát triển mọi materia với Chadley.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "7th_assemble",
+      "name": "7th, Assemble!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chiêu mộ đủ 10 đơn vị 7th Infantry.",
+      "tags": [],
+      "step": 1,
+      "counter": 10
+    },
+    {
+      "id": "stealing_the_show",
+      "name": "Stealing the Show",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt 100.000+ điểm ở diễu hành Junon.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "card_royalty",
+      "name": "Card Royalty",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vô địch giải Queen's Blood.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "critically_acclaimed",
+      "name": "Critically Acclaimed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạng S ở vở kịch Loveless.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "1_star_startup",
+      "name": "1-Star Startup",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tặng 10 món cho Johnny.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "3_star_hotel",
+      "name": "3-Star Hotel",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tặng 30 món cho Johnny.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "5_star_hotel",
+      "name": "5-Star Hotel",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tặng 60 món cho Johnny.",
+      "tags": [],
+      "step": 2,
+      "counter": 60
+    },
+    {
+      "id": "7_star_hotel",
+      "name": "7-Star Hotel",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Báo Johnny đã tặng đủ 88 món.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 88
+    },
+    {
+      "id": "polygonal_prizefighter",
+      "name": "Polygonal Prizefighter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Sephiroth trong 3D Brawler.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "piano_virtuoso",
+      "name": "Piano Virtuoso",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạng A ở 6 bản piano đầu.",
+      "tags": [],
+      "step": 2,
+      "counter": 6
+    },
+    {
+      "id": "are_you_not_entertained",
+      "name": "Are You Not Entertained?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi trận ở Musclehead Colosseum.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "hall_of_famer",
+      "name": "Hall of Famer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng đủ 20 cuộc đua chocobo.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "my_job_here_is_done",
+      "name": "My Job Here Is Done",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả 36 nhiệm vụ phụ.",
+      "tags": [],
+      "step": 2,
+      "counter": 36
+    },
+    {
+      "id": "grind_it_out",
+      "name": "Grind It Out",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Một nhân vật đạt cấp 70.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "staggering_success",
+      "name": "Staggering Success",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gây 300%+ sát thương lên địch đang choáng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "well_rounded",
+      "name": "Well-Rounded",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thành thạo mọi kỹ năng vũ khí và Limit Break.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "of_hardy_stock",
+      "name": "Of Hardy Stock",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi chương ở Hard.",
+      "tags": [
+        "difficulty"
+      ],
+      "step": 4
+    },
+    {
+      "id": "virtually_renowned",
+      "name": "Virtually Renowned",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi combat sim của Chadley.",
+      "tags": [
+        "grind"
+      ],
+      "step": 3
+    }
+  ]
+}

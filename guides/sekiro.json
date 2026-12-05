@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "sekiro",
+    "title": "Sekiro: Shadows Die Twice",
+    "platforms": [
+      "PS4"
+    ],
+    "np_communication_id": null,
+    "release_date": "2019-03-22",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/sekiro-shadows-die-twice-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Sekiro Shadows Die Twice"
+    ]
+  },
+  "platinum": {
+    "difficulty": 7,
+    "hours_estimate": 50,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Khó vì boss, nhưng không có trophy độ khó. Có 4 kết thúc; dùng save dự phòng thì 2 lần chơi là đủ, không thì 4.",
+    "warnings_vi": [
+      "Ở cuộc gặp Owl tại lâu đài, chọn trung thành với Kuro để mở Purification/Return/Immortal Severance; chọn phản bội là đi Shura.",
+      "Kết thúc Return cần làm chuỗi nhiệm vụ Divine Child; Purification cần Aromatic Branch từ Emma sau khi hạ Owl ở Hirata Estate."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 4,
+      "silver": 11,
+      "bronze": 18,
+      "total": 34
+    },
+    "hidden_count": 15,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lần chơi đầu",
+      "note_vi": "Trung thành với Kuro, hạ mọi boss chính và phụ, thăm hết khu vực.",
+      "trophies": [
+        "ashina_traveler",
+        "all_prosthetic_tools",
+        "all_ninjutsu_techniques",
+        "ultimate_healing_gourd",
+        "lazuline_upgrade",
+        "revered_blade",
+        "shinobi_prosthetic",
+        "memorial_mob",
+        "resurrection",
+        "gyoubu_masataka_oniwa",
+        "the_phantom_lady_butterfly",
+        "genichiro_ashina",
+        "guardian_ape",
+        "guardian_ape_immortality_severed",
+        "folding_screen_monkeys",
+        "great_shinobi_owl",
+        "father_surpassed",
+        "corrupted_monk",
+        "gracious_gift_of_tears",
+        "demon_of_hatred",
+        "great_serpent",
+        "great_colored_carp"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Các kết thúc",
+      "note_vi": "Backup save trước trận cuối để lấy lần lượt các kết thúc; Shura lấy bằng save dự phòng hoặc ở NG+.",
+      "trophies": [
+        "immortal_severance",
+        "purification",
+        "dragon_s_homecoming",
+        "shura",
+        "sword_saint_isshin_ashina",
+        "isshin_ashina"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "NG+ & dọn dẹp",
+      "note_vi": "Cày kỹ năng, nâng hết công cụ prosthetic bằng Lapis Lazuli, tối đa sinh lực và bầu rượu.",
+      "trophies": [
+        "sekiro",
+        "man_without_equal",
+        "master_of_the_prosthetic",
+        "height_of_technique",
+        "peak_physical_strength",
+        "master_of_the_arts"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "sekiro",
+      "name": "Sekiro",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "man_without_equal",
+      "name": "Man Without Equal",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hạ toàn bộ boss.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Isshin Ashina chỉ có ở Shura, các boss cuối khác chỉ có ở nhánh Kuro.",
+        "how_to_avoid_vi": "Cần ít nhất 2 nhánh, dùng save dự phòng."
+      }
+    },
+    {
+      "id": "ashina_traveler",
+      "name": "Ashina Traveler",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Thăm mọi khu vực.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Đi Shura sẽ khóa các khu cuối.",
+        "how_to_avoid_vi": "Đi nhánh trung thành với Kuro trước."
+      }
+    },
+    {
+      "id": "master_of_the_prosthetic",
+      "name": "Master of the Prosthetic",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Nâng mọi công cụ prosthetic lên tối đa.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần nhiều Lapis Lazuli; NG+ có thêm."
+    },
+    {
+      "id": "height_of_technique",
+      "name": "Height of Technique",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Học mọi kỹ năng.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cày điểm kinh nghiệm; NG+ nhanh hơn."
+    },
+    {
+      "id": "all_prosthetic_tools",
+      "name": "All Prosthetic Tools",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ mọi công cụ prosthetic.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "all_ninjutsu_techniques",
+      "name": "All Ninjutsu Techniques",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có đủ mọi Ninjutsu.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ninjutsu lấy từ Genichiro, Lady Butterfly và Owl (cha)."
+    },
+    {
+      "id": "peak_physical_strength",
+      "name": "Peak Physical Strength",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tối đa sinh lực và posture.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Cần kỉ vật từ boss của nhánh Kuro.",
+        "how_to_avoid_vi": "Đừng đi Shura trước khi gom đủ."
+      }
+    },
+    {
+      "id": "ultimate_healing_gourd",
+      "name": "Ultimate Healing Gourd",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng bầu Healing Gourd tối đa.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Gom Gourd Seed; mua thêm ở thương nhân."
+    },
+    {
+      "id": "immortal_severance",
+      "name": "Immortal Severance",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Immortal Severance.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "purification",
+      "name": "Purification",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Purification.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "dragon_s_homecoming",
+      "name": "Dragon's Homecoming",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Return.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Làm đủ chuỗi Divine Child (Frozen Tears, Fresh Serpent Viscera...)."
+    },
+    {
+      "id": "shura",
+      "name": "Shura",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Shura.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Phản bội Kuro khi Owl hỏi ở lâu đài."
+    },
+    {
+      "id": "sword_saint_isshin_ashina",
+      "name": "Sword Saint, Isshin Ashina",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Sword Saint Isshin.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Chỉ có ở nhánh Kuro.",
+        "how_to_avoid_vi": "Không đi Shura trước."
+      }
+    },
+    {
+      "id": "master_of_the_arts",
+      "name": "Master of the Arts",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua kỹ năng cuối của một nhánh.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Nhánh Ashina Arts dễ nhất."
+    },
+    {
+      "id": "lazuline_upgrade",
+      "name": "Lazuline Upgrade",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng một công cụ bằng Lapis Lazuli.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "revered_blade",
+      "name": "Revered Blade",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Nhận Kusabimaru từ Kuro.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shinobi_prosthetic",
+      "name": "Shinobi Prosthetic",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Nhận cánh tay prosthetic.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "memorial_mob",
+      "name": "Memorial Mob",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp Memorial Mob.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lều thương nhân ẩn trên núi ở Ashina Outskirts."
+    },
+    {
+      "id": "resurrection",
+      "name": "Resurrection",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hồi sinh một lần.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "gyoubu_masataka_oniwa",
+      "name": "Gyoubu Masataka Oniwa",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Gyoubu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_phantom_lady_butterfly",
+      "name": "The Phantom Lady Butterfly",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Lady Butterfly.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "genichiro_ashina",
+      "name": "Genichiro Ashina",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Genichiro.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "guardian_ape",
+      "name": "Guardian Ape",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Guardian Ape.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "guardian_ape_immortality_severed",
+      "name": "Guardian Ape Immortality Severed",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chém bất tử Guardian Ape bằng Mortal Blade.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "folding_screen_monkeys",
+      "name": "Folding Screen Monkeys",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt đủ bầy khỉ bình phong.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "great_shinobi_owl",
+      "name": "Great Shinobi – Owl",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Owl ở lâu đài.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Đi Shura sẽ khóa.",
+        "how_to_avoid_vi": "Chọn trung thành với Kuro."
+      }
+    },
+    {
+      "id": "father_surpassed",
+      "name": "Father Surpassed",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Owl ở Hirata Estate (ký ức).",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Mất nếu đi Shura.",
+        "how_to_avoid_vi": "Làm ở nhánh Kuro."
+      }
+    },
+    {
+      "id": "corrupted_monk",
+      "name": "Corrupted Monk",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ True Corrupted Monk ở Fountainhead Palace.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "tip_vi": "Boss Corrupted Monk ở Ashina Depths không tính.",
+      "missable": {
+        "deadline_vi": "Mất nếu đi Shura.",
+        "how_to_avoid_vi": "Làm ở nhánh Kuro."
+      }
+    },
+    {
+      "id": "gracious_gift_of_tears",
+      "name": "Gracious Gift of Tears",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Divine Dragon.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Mất nếu đi Shura.",
+        "how_to_avoid_vi": "Làm ở nhánh Kuro."
+      }
+    },
+    {
+      "id": "isshin_ashina",
+      "name": "Isshin Ashina",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Isshin Ashina.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Chỉ có ở kết thúc Shura."
+    },
+    {
+      "id": "demon_of_hatred",
+      "name": "Demon of Hatred",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Demon of Hatred.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Mất nếu đi Shura.",
+        "how_to_avoid_vi": "Hạ trước khi đi Shura."
+      }
+    },
+    {
+      "id": "great_serpent",
+      "name": "Great Serpent",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Great Serpent.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "great_colored_carp",
+      "name": "Great Colored Carp",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Great Colored Carp.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Mất nếu đi Shura.",
+        "how_to_avoid_vi": "Làm ở nhánh Kuro."
+      }
+    }
+  ]
+}

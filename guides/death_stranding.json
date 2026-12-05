@@ -1,0 +1,802 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "death_stranding",
+    "title": "Death Stranding",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2019-11-08",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://powerpyx.com/death-stranding-trophy-guide-roadmap"
+    ],
+    "aliases": [
+      "Death Stranding Director's Cut"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 100,
+    "min_playthroughs": 1,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ nhưng dài (70–130 giờ), không có gì bỏ lỡ. 6 trophy cần kết nối mạng (Social Strand).",
+    "warnings_vi": [
+      "Bật kết nối mạng khi chơi để có cấu trúc và lượt like từ người khác."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 1,
+      "silver": 2,
+      "bronze": 59,
+      "total": 63
+    },
+    "hidden_count": 15,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "14 episode; độ khó đổi tự do, Hard giúp đánh giá cao hơn.",
+      "trophies": [
+        "delivering_is_what_i_do",
+        "rebuilding_america",
+        "we_need_you",
+        "i_won_t_break",
+        "bb_episode4",
+        "we_re_whole_again",
+        "bbs_a_bridge_between_this_world_and_the_one_beyond",
+        "bb_episode7",
+        "sixty_deaths_and_sixty_births_in_a_day",
+        "the_particle_of_god",
+        "i_m_your_die_hardman",
+        "bring_back_my_baby",
+        "she_s_waiting_for_you_on_the_beach",
+        "thank_you_sam",
+        "thanks_for_everything",
+        "everyday_delivery",
+        "a_helping_hand",
+        "apprentice_builder",
+        "a_new_day_for_the_uca",
+        "like_and_be_liked",
+        "good_samaritan",
+        "giver_of_gifts",
+        "chiral_crafter",
+        "a_thirst_for_knowledge",
+        "the_custom_kid",
+        "soak_and_sigh",
+        "a_baby_blessing",
+        "catcher_crusher",
+        "snooze_n_soothe",
+        "boots_are_a_porter_s_best_friend",
+        "god_particle_go_getter",
+        "rest_in_pieces",
+        "any_porter_in_a_storm",
+        "sleep_tight_little_bb",
+        "a_shout_in_the_dark",
+        "i_couldn_t_hold_it_in",
+        "soothing_sounds"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Mạng lưới & giao hàng",
+      "note_vi": "Kết nối 39 điểm, nâng tất cả lên 5 sao, giao hàng premium hạng cao.",
+      "trophies": [
+        "deliveries_done",
+        "birth_of_a_legend",
+        "growth_of_a_legend",
+        "the_automation_revolution",
+        "in_sam_we_trust",
+        "well_connected",
+        "best_beloved",
+        "the_people_s_porter",
+        "the_world_s_most_popular_porter",
+        "the_post_guides_the_present",
+        "the_past_guides_the_present",
+        "pathfinder",
+        "childminder",
+        "prominent_porter",
+        "great_deliverer",
+        "hooked_on_delivering",
+        "pumped_porter",
+        "well_traveled",
+        "all_roads_lead_to_the_uca",
+        "building_bridges"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Sưu tầm & dọn dẹp",
+      "note_vi": "56 memory chip, chế tạo đủ thiết bị, nâng cấp công trình.",
+      "trophies": [
+        "greatest_of_the_great_deliverers",
+        "master_builder",
+        "fount_of_knowledge",
+        "public_service_porter",
+        "trail_blazer",
+        "homo_faber"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "greatest_of_the_great_deliverers",
+      "name": "Greatest of the Great Deliverers",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "delivering_is_what_i_do",
+      "name": "Delivering Is What I Do",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành phần mở đầu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "rebuilding_america",
+      "name": "Rebuilding America",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "we_need_you",
+      "name": "We Need You",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_won_t_break",
+      "name": "I Won't Break",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "bb_episode4",
+      "name": "BB...",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 4.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "we_re_whole_again",
+      "name": "We're Whole Again",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 5.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "bbs_a_bridge_between_this_world_and_the_one_beyond",
+      "name": "BBs: A Bridge Between This World and the One Beyond",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 6.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "bb_episode7",
+      "name": "\"BB\"",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 7.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "sixty_deaths_and_sixty_births_in_a_day",
+      "name": "Sixty Deaths and Sixty Births in a Day",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 8.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_particle_of_god",
+      "name": "The Particle of God",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 9.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_m_your_die_hardman",
+      "name": "I'm Your Die-Hardman",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 10.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "bring_back_my_baby",
+      "name": "Bring Back My Baby",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 11.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "she_s_waiting_for_you_on_the_beach",
+      "name": "She's waiting for you on the Beach.",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 12.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "thank_you_sam",
+      "name": "Thank You, Sam",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 13.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "thanks_for_everything",
+      "name": "Thanks for Everything",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Episode 14.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "everyday_delivery",
+      "name": "Everyday Delivery",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một đơn hàng thường.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "deliveries_done",
+      "name": "Deliveries Done",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 36 đơn hàng thường khác nhau.",
+      "tags": [],
+      "step": 2,
+      "counter": 36
+    },
+    {
+      "id": "birth_of_a_legend",
+      "name": "Birth of a Legend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "10 đơn premium đạt Legend trở lên ở mọi mục.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "growth_of_a_legend",
+      "name": "Growth of a Legend",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "20 đơn premium đạt Legend of Legends ở mọi mục.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2,
+      "counter": 20,
+      "tip_vi": "Hạng S ở độ khó Hard."
+    },
+    {
+      "id": "a_helping_hand",
+      "name": "A Helping Hand",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gửi một yêu cầu tiếp tế.",
+      "tags": [
+        "online"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_automation_revolution",
+      "name": "The Automation Revolution",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một đơn hàng bằng robot giao hàng.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "apprentice_builder",
+      "name": "Apprentice Builder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xây công trình đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "master_builder",
+      "name": "Master Builder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xây mỗi loại công trình một lần.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "a_new_day_for_the_uca",
+      "name": "A New Day for the UCA",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kết nối điểm liên kết mới đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "in_sam_we_trust",
+      "name": "In Sam We Trust",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kết nối mọi cơ sở vào UCA.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "well_connected",
+      "name": "Well Connected",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt kết nối cấp 3 với một cơ sở.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "best_beloved",
+      "name": "Best Beloved",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tối đa kết nối với mọi cơ sở.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "like_and_be_liked",
+      "name": "Like and Be Liked",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tặng like đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_people_s_porter",
+      "name": "The People's Porter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt tổng 2.400 like.",
+      "tags": [],
+      "step": 2,
+      "counter": 2400
+    },
+    {
+      "id": "the_world_s_most_popular_porter",
+      "name": "The World's Most Popular Porter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt tổng 50.000 like.",
+      "tags": [],
+      "step": 2,
+      "counter": 50000
+    },
+    {
+      "id": "good_samaritan",
+      "name": "Good Samaritan",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao một kiện hàng thất lạc.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "giver_of_gifts",
+      "name": "Giver of Gifts",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tặng món đầu tiên vào tủ chung.",
+      "tags": [
+        "online"
+      ],
+      "step": 1
+    },
+    {
+      "id": "chiral_crafter",
+      "name": "Chiral Crafter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tái chế tinh thể chiral lần đầu.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_thirst_for_knowledge",
+      "name": "A Thirst for Knowledge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phục hồi memory chip đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fount_of_knowledge",
+      "name": "Fount of Knowledge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phục hồi mọi memory chip.",
+      "tags": [],
+      "step": 3,
+      "counter": 56
+    },
+    {
+      "id": "the_custom_kid",
+      "name": "The Custom Kid",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận dữ liệu tùy chỉnh đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "soak_and_sigh",
+      "name": "Soak and Sigh",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tắm suối nước nóng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_post_guides_the_present",
+      "name": "The Post Guides the Present",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đọc 100 thư.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "the_past_guides_the_present",
+      "name": "The Past Guides the Present",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đọc 100 bài phỏng vấn.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm choáng mọi địch trong một trại MULE.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "childminder",
+      "name": "Childminder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tối đa kết nối với BB.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_baby_blessing",
+      "name": "A Baby Blessing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận một like từ BB.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "prominent_porter",
+      "name": "Prominent Porter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 10 ở một mục đánh giá.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "great_deliverer",
+      "name": "Great Deliverer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt cấp 60 ở mọi mục đánh giá.",
+      "tags": [
+        "online",
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "catcher_crusher",
+      "name": "Catcher Crusher",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một Catcher.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "snooze_n_soothe",
+      "name": "Snooze 'n' Soothe",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hồi phục bằng cách ngủ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "boots_are_a_porter_s_best_friend",
+      "name": "Boots Are a Porter's Best Friend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thay giày.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "hooked_on_delivering",
+      "name": "Hooked on Delivering!?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao 700 kiện hàng.",
+      "tags": [],
+      "step": 2,
+      "counter": 700
+    },
+    {
+      "id": "pumped_porter",
+      "name": "Pumped Porter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao tổng 3.000 kg.",
+      "tags": [],
+      "step": 2,
+      "counter": 3000
+    },
+    {
+      "id": "well_traveled",
+      "name": "Well-Traveled",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đi tổng 80 km rồi hoàn thành một đơn hàng.",
+      "tags": [],
+      "step": 2,
+      "counter": 80
+    },
+    {
+      "id": "god_particle_go_getter",
+      "name": "God Particle Go-Getter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm nhà của Higgs.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "rest_in_pieces",
+      "name": "Rest In Pieces",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cắt dây rốn trong vùng BT mà không bị phát hiện.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "any_porter_in_a_storm",
+      "name": "Any Porter in a Storm",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giao dịch với một porter NPC.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "sleep_tight_little_bb",
+      "name": "Sleep Tight, Little BB",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dỗ BB tới khi ngừng khóc.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_shout_in_the_dark",
+      "name": "A Shout in the Dark",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Được người chơi khác hét đáp lại.",
+      "tags": [
+        "online"
+      ],
+      "step": 1
+    },
+    {
+      "id": "public_service_porter",
+      "name": "Public Service Porter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thả hàng nhiễm độc xuống hồ miệng núi lửa.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "trail_blazer",
+      "name": "Trail-Blazer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng mọi loại công trình lên tối đa.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Nâng công trình của người khác cũng tính."
+    },
+    {
+      "id": "i_couldn_t_hold_it_in",
+      "name": "I Couldn't Hold it In!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đi tiểu ngoài trời.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "all_roads_lead_to_the_uca",
+      "name": "All Roads Lead to the UCA",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành con đường đầu tiên.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "soothing_sounds",
+      "name": "Soothing Sounds",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng máy nghe nhạc.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "building_bridges",
+      "name": "Building Bridges",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Bridge Link Grade 1.",
+      "tags": [
+        "online"
+      ],
+      "step": 2
+    },
+    {
+      "id": "homo_faber",
+      "name": "Homo Faber",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo mọi vũ khí và thiết bị.",
+      "tags": [],
+      "step": 3
+    }
+  ]
+}

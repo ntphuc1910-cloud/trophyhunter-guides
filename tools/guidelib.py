@@ -48,6 +48,8 @@ def parse(lines):
                 dl, _, how = f[2:].partition(";;")
                 t["missable"] = {"deadline_vi": dl, "how_to_avoid_vi": how}
                 t["tags"].append("missable")
+            elif f.startswith("id="):
+                t["id"] = f[3:]
             elif f.startswith("tag="):
                 for x in f[4:].split(","):
                     if x and x not in t["tags"]:

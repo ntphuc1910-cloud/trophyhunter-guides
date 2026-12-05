@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "cyberpunk_2077",
+    "title": "Cyberpunk 2077",
+    "platforms": [
+      "PS4",
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2020-12-10",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/cyberpunk-2077-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Cyberpunk"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 85,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ nhưng dài (70–100 giờ), 14 trophy có thể bỏ lỡ. Sau trận cuối có thể quay lại nhiệm vụ cuối để lấy các kết thúc.",
+    "warnings_vi": [
+      "Lưu save tay trước nhiệm vụ \"Search and Destroy\" (cứu Takemura).",
+      "Johnny's pants ở nhiệm vụ Psychofan có thể bỏ lỡ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 1,
+      "silver": 17,
+      "bronze": 26,
+      "total": 45
+    },
+    "hidden_count": 10,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Phá đảo, giữ save trước Search and Destroy.",
+      "trophies": [
+        "the_fool",
+        "the_lovers",
+        "the_hermit",
+        "the_wheel_of_fortune",
+        "the_high_priestess",
+        "the_devil"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Các kết thúc",
+      "note_vi": "Chơi lại nhiệm vụ cuối sau credits để lấy 4 kết thúc.",
+      "trophies": [
+        "the_world",
+        "the_star",
+        "the_sun",
+        "temperance"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Sưu tầm & nhiệm vụ phụ",
+      "note_vi": "Đồ của Johnny, Dataterm, Tarot, Cyberpsycho, các questline, Gig và NCPD Hustle.",
+      "trophies": [
+        "to_protect_and_serve",
+        "to_bad_decisions",
+        "judy_vs_night_city",
+        "life_of_the_road",
+        "bushido_and_chill",
+        "breathtaking",
+        "it_s_elementary",
+        "i_am_the_law",
+        "greetings_from_pacifica",
+        "the_wasteland",
+        "little_tokyo",
+        "mean_streets",
+        "the_jungle",
+        "city_lights",
+        "stanislavski_s_method",
+        "frequent_flyer",
+        "the_wandering_fool"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Trophy chiến đấu, Street Cred 50, mua đủ xe.",
+      "trophies": [
+        "never_fade_away",
+        "full_body_conversion",
+        "gun_fu",
+        "christmas_tree_attack",
+        "ten_out_of_ten",
+        "gunslinger",
+        "two_heads_one_bullet",
+        "rough_landing",
+        "autojock",
+        "master_crafter",
+        "daemon_in_the_shell",
+        "the_quick_and_the_dead",
+        "must_be_rats",
+        "v_for_vendetta",
+        "true_soldier",
+        "true_warrior",
+        "right_back_at_ya",
+        "legend_of_the_afterlife"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "never_fade_away",
+      "name": "Never Fade Away",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "the_fool",
+      "name": "The Fool",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành phần mở đầu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_lovers",
+      "name": "The Lovers",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành sau The Heist.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_hermit",
+      "name": "The Hermit",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành sau Transmission.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_wheel_of_fortune",
+      "name": "The Wheel of Fortune",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Life During Wartime.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_high_priestess",
+      "name": "The High Priestess",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Search and Destroy.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_world",
+      "name": "The World",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành cốt truyện chính.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "the_devil",
+      "name": "The Devil",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc The Devil.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Search and Destroy.",
+        "how_to_avoid_vi": "Cứu Takemura trong nhiệm vụ này."
+      }
+    },
+    {
+      "id": "the_star",
+      "name": "The Star",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc The Star (Panam).",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Questline của Panam.",
+        "how_to_avoid_vi": "Xong Life of the Road trước."
+      }
+    },
+    {
+      "id": "the_sun",
+      "name": "The Sun",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc The Sun.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Questline Rogue/Johnny.",
+        "how_to_avoid_vi": "Làm bạn với Rogue và Johnny."
+      }
+    },
+    {
+      "id": "temperance",
+      "name": "Temperance",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Temperance.",
+      "tags": [
+        "story",
+        "missable"
+      ],
+      "step": 2,
+      "missable": {
+        "deadline_vi": "Questline Panam/Rogue.",
+        "how_to_avoid_vi": "Theo hướng dẫn lựa chọn."
+      }
+    },
+    {
+      "id": "to_protect_and_serve",
+      "name": "To Protect and Serve",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành questline của River Ward.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ có lựa chọn sai là hỏng.",
+        "how_to_avoid_vi": "Lưu save trước các lựa chọn quan trọng."
+      }
+    },
+    {
+      "id": "to_bad_decisions",
+      "name": "To Bad Decisions!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành questline của Kerry Eurodyne.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ có lựa chọn sai là hỏng.",
+        "how_to_avoid_vi": "Lưu save trước các lựa chọn quan trọng."
+      }
+    },
+    {
+      "id": "judy_vs_night_city",
+      "name": "Judy vs Night City",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành questline của Judy Alvarez.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ có lựa chọn sai là hỏng.",
+        "how_to_avoid_vi": "Lưu save trước các lựa chọn quan trọng."
+      }
+    },
+    {
+      "id": "life_of_the_road",
+      "name": "Life of the Road",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành questline của Panam Palmer.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ có lựa chọn sai là hỏng.",
+        "how_to_avoid_vi": "Lưu save trước các lựa chọn quan trọng."
+      }
+    },
+    {
+      "id": "bushido_and_chill",
+      "name": "Bushido and Chill",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành questline của Rogue.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Chuỗi nhiệm vụ có lựa chọn sai là hỏng.",
+        "how_to_avoid_vi": "Lưu save trước các lựa chọn quan trọng."
+      }
+    },
+    {
+      "id": "breathtaking",
+      "name": "Breathtaking",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Gom đủ đồ của Johnny.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Quần ở nhiệm vụ Psychofan.",
+        "how_to_avoid_vi": "Nhặt trước khi xong nhiệm vụ."
+      }
+    },
+    {
+      "id": "it_s_elementary",
+      "name": "It's Elementary",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xong mọi Gig và NCPD Hustle ở Watson.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "i_am_the_law",
+      "name": "I Am The Law",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xong mọi Cyberpsycho Sighting.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "greetings_from_pacifica",
+      "name": "Greetings from Pacifica!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xong mọi Gig và Hustle ở Pacifica.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_wasteland",
+      "name": "The Wasteland",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xong mọi Gig và Hustle ở Badlands.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "little_tokyo",
+      "name": "Little Tokyo",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xong mọi Gig và Hustle ở Westbrook.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "mean_streets",
+      "name": "Mean Streets",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xong mọi Gig và Hustle ở Heywood.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_jungle",
+      "name": "The Jungle",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xong mọi Gig và Hustle ở Santo Domingo.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "city_lights",
+      "name": "City Lights",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Xong mọi Gig và Hustle ở City Center.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "full_body_conversion",
+      "name": "Full Body Conversion",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lắp mỗi hệ cơ thể ít nhất một implant.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "gun_fu",
+      "name": "Gun Fu",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 3 địch liên tiếp bằng súng lục/revolver.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "christmas_tree_attack",
+      "name": "Christmas Tree Attack",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Breach Protocol kích hoạt 3 daemon.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "ten_out_of_ten",
+      "name": "Ten out of Ten",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng một kỹ năng lên cấp 20.",
+      "tags": [
+        "missable"
+      ],
+      "step": 4,
+      "missable": {
+        "deadline_vi": "Phân bổ điểm.",
+        "how_to_avoid_vi": "Dồn vào một kỹ năng."
+      }
+    },
+    {
+      "id": "gunslinger",
+      "name": "Gunslinger",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn trúng lựu đạn đang bay bằng revolver.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "two_heads_one_bullet",
+      "name": "Two Heads, One Bullet",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Một phát súng bắn tỉa hạ 2 địch.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "rough_landing",
+      "name": "Rough Landing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ cánh kiểu siêu anh hùng bằng Berserk, hạ 2 địch.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "stanislavski_s_method",
+      "name": "Stanislavski's Method",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng 10 lựa chọn thoại của lifepath.",
+      "tags": [
+        "missable"
+      ],
+      "step": 3,
+      "counter": 10,
+      "missable": {
+        "deadline_vi": "Lựa chọn thoại.",
+        "how_to_avoid_vi": "Chọn thoại lifepath mỗi khi xuất hiện."
+      }
+    },
+    {
+      "id": "autojock",
+      "name": "Autojock",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi xe có thể mua.",
+      "tags": [],
+      "step": 4,
+      "tip_vi": "Cần Street Cred 50."
+    },
+    {
+      "id": "master_crafter",
+      "name": "Master Crafter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo 3 món Legendary.",
+      "tags": [
+        "missable"
+      ],
+      "step": 4,
+      "counter": 3,
+      "missable": {
+        "deadline_vi": "Cần perk chế tạo.",
+        "how_to_avoid_vi": "Đầu tư nhánh Crafting."
+      }
+    },
+    {
+      "id": "daemon_in_the_shell",
+      "name": "Daemon In The Shell",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 3 địch bằng quickhack Detonate Grenade.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "the_quick_and_the_dead",
+      "name": "The Quick and the Dead",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch khi thời gian chậm lại.",
+      "tags": [],
+      "step": 4,
+      "counter": 50
+    },
+    {
+      "id": "must_be_rats",
+      "name": "Must Be Rats",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Distract Enemies 30 lần không bị phát hiện.",
+      "tags": [],
+      "step": 4,
+      "counter": 30
+    },
+    {
+      "id": "v_for_vendetta",
+      "name": "V for Vendetta",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giết kẻ vừa hạ bạn sau khi hồi sinh bằng Second Heart.",
+      "tags": [
+        "missable"
+      ],
+      "step": 4,
+      "missable": {
+        "deadline_vi": "Cần cyberware Second Heart.",
+        "how_to_avoid_vi": "Mua và lắp Second Heart."
+      }
+    },
+    {
+      "id": "frequent_flyer",
+      "name": "Frequent Flyer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm mọi Fast Travel Dataterm.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "the_wandering_fool",
+      "name": "The Wandering Fool",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm đủ 20 lá Tarot graffiti.",
+      "tags": [],
+      "step": 3,
+      "counter": 20
+    },
+    {
+      "id": "true_soldier",
+      "name": "True Soldier",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ hoặc vô hiệu hóa 300 địch bằng súng.",
+      "tags": [],
+      "step": 4,
+      "counter": 300,
+      "tip_vi": "Cảnh sát cũng tính."
+    },
+    {
+      "id": "true_warrior",
+      "name": "True Warrior",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ hoặc vô hiệu hóa 100 địch bằng cận chiến.",
+      "tags": [],
+      "step": 4,
+      "counter": 100,
+      "tip_vi": "Cảnh sát cũng tính."
+    },
+    {
+      "id": "right_back_at_ya",
+      "name": "Right Back At Ya",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một địch vừa ném lựu đạn vào bạn.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "legend_of_the_afterlife",
+      "name": "Legend of The Afterlife",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt Street Cred tối đa (50).",
+      "tags": [],
+      "step": 4,
+      "counter": 50
+    }
+  ]
+}

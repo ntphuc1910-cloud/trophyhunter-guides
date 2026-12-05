@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "stellar_blade",
+    "title": "Stellar Blade",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2024-04-26",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/?p=239838"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 45,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ, 40–50 giờ, tối thiểu 2 lần chơi vì 3 kết thúc. Game chỉ autosave nên cần save dự phòng (PS+ cloud/USB).",
+    "warnings_vi": [
+      "2 điểm không thể quay lại: sau Abyss Levoire và sau Spire 4 (không báo trước)."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 3,
+      "silver": 12,
+      "bronze": 27,
+      "total": 43
+    },
+    "hidden_count": 15,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Trước điểm khóa 1",
+      "note_vi": "Làm nhiệm vụ phụ và sưu tầm ở Xion trước khi hạ Abyss Levoire.",
+      "trophies": [
+        "camp_preparation",
+        "abaddon",
+        "corrupter",
+        "gigas",
+        "brute",
+        "altess_levoire",
+        "stalker",
+        "juggernaut",
+        "tachy",
+        "behemoth",
+        "abyss_levoire",
+        "raven",
+        "beyond_fate",
+        "sisterly_love",
+        "beep"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Trước điểm khóa 2",
+      "note_vi": "Xong yêu cầu, sưu tầm, trophy chiến đấu; tạo save dự phòng rồi lấy một kết thúc.",
+      "trophies": [
+        "belial",
+        "karakuri",
+        "demogorgon",
+        "return_to_the_colony",
+        "making_new_memories",
+        "can_collector",
+        "nano_suit_collector",
+        "records_collector",
+        "lonely_fisherman",
+        "box_hunter",
+        "naytiba_researcher",
+        "meticulous_explorer",
+        "perfect_exospine",
+        "perfect_blood_edge",
+        "perfect_rechargeable_tumbler",
+        "perfect_physical_enhancement",
+        "perfect_beta_energy_enhancement",
+        "thorough_technician",
+        "battlefield_martial_artist",
+        "agile_gladiator",
+        "silent_executioner",
+        "naytiba_hunter",
+        "relentless_destroyer",
+        "revenging_agent",
+        "cold_blooded_sniper",
+        "cruel_liberator"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "NG+",
+      "note_vi": "Bỏ qua sưu tầm, lấy kết thúc còn lại (Cost of Lost Memories / Return to the Colony).",
+      "trophies": [
+        "eve_protocol",
+        "cost_of_lost_memories"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "eve_protocol",
+      "name": "EVE Protocol",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "camp_preparation",
+      "name": "Camp Preparation",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kích hoạt trại đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "abaddon",
+      "name": "Abaddon",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Abaddon.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "corrupter",
+      "name": "Corrupter",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Corrupter.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "gigas",
+      "name": "Gigas",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Gigas.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "brute",
+      "name": "Brute",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Brute.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ phụ ở Wasteland."
+    },
+    {
+      "id": "altess_levoire",
+      "name": "Altess Levoire",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy Hyper Cell ở Altess Levoire.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "stalker",
+      "name": "Stalker",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Stalker.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "juggernaut",
+      "name": "Juggernaut",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Juggernaut.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "tachy",
+      "name": "Tachy",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Tachy.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "behemoth",
+      "name": "Behemoth",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Behemoth.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ phụ Encounter."
+    },
+    {
+      "id": "abyss_levoire",
+      "name": "Abyss Levoire",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lấy Hyper Cell ở Abyss Levoire.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "belial",
+      "name": "Belial",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Belial.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "karakuri",
+      "name": "Karakuri",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Karakuri.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "demogorgon",
+      "name": "Demogorgon",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Demogorgon.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "raven",
+      "name": "Raven",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Raven.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "return_to_the_colony",
+      "name": "Return to the Colony",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Return to the Colony.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Từ chối bàn tay của Adam ở Nest."
+    },
+    {
+      "id": "cost_of_lost_memories",
+      "name": "Cost of Lost Memories",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Cost of Lost Memories.",
+      "tags": [
+        "story"
+      ],
+      "step": 3,
+      "tip_vi": "Giữ thanh của Lily dưới 100%."
+    },
+    {
+      "id": "making_new_memories",
+      "name": "Making New Memories",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Đạt kết thúc Making New Memories.",
+      "tags": [
+        "story"
+      ],
+      "step": 2,
+      "tip_vi": "Thanh của Lily 100% và tới Eidos 9 trước Spire 4."
+    },
+    {
+      "id": "can_collector",
+      "name": "Can Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Gom mọi lon nước.",
+      "tags": [
+        "missable"
+      ],
+      "step": 2,
+      "tip_vi": "Lon cuối câu được ở Oasis.",
+      "missable": {
+        "deadline_vi": "Theo điểm khóa.",
+        "how_to_avoid_vi": "Xong trước Spire 4."
+      }
+    },
+    {
+      "id": "nano_suit_collector",
+      "name": "Nano Suit Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có 30 bộ Nano Suit.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "records_collector",
+      "name": "Records Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có 200 mục Data Bank.",
+      "tags": [],
+      "step": 2,
+      "counter": 200
+    },
+    {
+      "id": "lonely_fisherman",
+      "name": "Lonely Fisherman",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Câu 20 loại cá khác nhau.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "box_hunter",
+      "name": "Box Hunter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở 200 hộp.",
+      "tags": [],
+      "step": 2,
+      "counter": 200
+    },
+    {
+      "id": "naytiba_researcher",
+      "name": "Naytiba Researcher",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có thông tin mọi Naytiba.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Vài con cuối gắn với kết thúc Colony."
+    },
+    {
+      "id": "meticulous_explorer",
+      "name": "Meticulous Explorer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Kích hoạt mọi trại.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Vài trại chỉ có ở khu cuối."
+    },
+    {
+      "id": "perfect_exospine",
+      "name": "Perfect Exospine",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa 10 Exospine.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "perfect_blood_edge",
+      "name": "Perfect Blood Edge",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa Blood Edge.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "perfect_rechargeable_tumbler",
+      "name": "Perfect Rechargeable Tumbler",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa Tumbler.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Expansion Module từ robot nhỏ."
+    },
+    {
+      "id": "perfect_physical_enhancement",
+      "name": "Perfect Physical Enhancement",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa HP.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dùng Body Core."
+    },
+    {
+      "id": "perfect_beta_energy_enhancement",
+      "name": "Perfect Beta Energy Enhancement",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa Beta Energy.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "thorough_technician",
+      "name": "Thorough Technician",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học đủ 96 kỹ năng.",
+      "tags": [],
+      "step": 2,
+      "counter": 96,
+      "tip_vi": "Cày SP ở trại Spire 4."
+    },
+    {
+      "id": "beyond_fate",
+      "name": "Beyond Fate",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành câu chuyện của Enya và Su.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "tip_vi": "3 nhiệm vụ phụ.",
+      "missable": {
+        "deadline_vi": "Điểm khóa 1.",
+        "how_to_avoid_vi": "Làm trước Abyss Levoire."
+      }
+    },
+    {
+      "id": "sisterly_love",
+      "name": "Sisterly Love",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành câu chuyện của Kaya.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "2 nhiệm vụ phụ; có thể cần thân thiết cấp 2."
+    },
+    {
+      "id": "beep",
+      "name": "Beep!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành câu chuyện của D1G-g2r.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "2 nhiệm vụ phụ."
+    },
+    {
+      "id": "battlefield_martial_artist",
+      "name": "Battlefield Martial Artist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "200 lần né hoàn hảo.",
+      "tags": [],
+      "step": 2,
+      "counter": 200,
+      "tip_vi": "Blink/Repulse không tính."
+    },
+    {
+      "id": "agile_gladiator",
+      "name": "Agile Gladiator",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "300 lần đỡ hoàn hảo.",
+      "tags": [],
+      "step": 2,
+      "counter": 300
+    },
+    {
+      "id": "silent_executioner",
+      "name": "Silent Executioner",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "50 lần hạ bằng đòn kết liễu.",
+      "tags": [],
+      "step": 2,
+      "counter": 50,
+      "tip_vi": "Học kỹ năng Ambush."
+    },
+    {
+      "id": "naytiba_hunter",
+      "name": "Naytiba Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 100 địch bằng kỹ năng Beta.",
+      "tags": [],
+      "step": 2,
+      "counter": 100
+    },
+    {
+      "id": "relentless_destroyer",
+      "name": "Relentless Destroyer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch bằng kỹ năng Burst.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "revenging_agent",
+      "name": "Revenging Agent",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 50 địch ở Tachy Mode.",
+      "tags": [],
+      "step": 2,
+      "counter": 50
+    },
+    {
+      "id": "cold_blooded_sniper",
+      "name": "Cold-blooded Sniper",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 150 địch bằng tấn công tầm xa.",
+      "tags": [],
+      "step": 2,
+      "counter": 150
+    },
+    {
+      "id": "cruel_liberator",
+      "name": "Cruel Liberator",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 1.500 địch.",
+      "tags": [],
+      "step": 2,
+      "counter": 1500
+    }
+  ]
+}
