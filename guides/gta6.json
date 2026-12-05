@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "gta6",
+    "title": "Grand Theft Auto VI",
+    "title_vi": "GTA VI",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-11-19",
+    "guide_version": "0.1-draft",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.ofzenandcomputing.com/gta-6-trophy-list-trophies-achievements/",
+      "https://beatcopgame.com/gta-6-trophy-list-trophies-achievements/"
+    ],
+    "aliases": [
+      "GTA 6",
+      "GTA VI",
+      "Grand Theft Auto 6"
+    ]
+  },
+  "platinum": {
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 6,
+      "bronze": 46,
+      "total": 55
+    },
+    "hidden_count": 28,
+    "difficulty": 4,
+    "difficulty_source": "tam_cham",
+    "hours_estimate": 200,
+    "story_hours": "50-60",
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "has_missable": true,
+    "has_glitch": false,
+    "summary_vi": "Platinum toàn bộ chơi đơn, không cần online. Không khó về kỹ năng nhưng rất dài: bắt buộc đạt 100% hoàn thành (A Long Road). Phần lớn thời gian là cày các bộ đếm như stunt, xe, địa điểm WAiNK.",
+    "warnings_vi": [
+      "Dùng cheat code sẽ khóa trophy trên file save đó. Luôn giữ một bản save sạch, không cheat.",
+      "Thói quen tốt: save tay trước các nhiệm vụ chỉ chơi một lần (cuối cốt truyện, nhiệm vụ cuối của từng nhân vật phụ)."
+    ]
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Chơi cốt truyện (Chương 1–5)",
+      "note_vi": "Chơi tự nhiên, không lo cày. Chương 1 có cảnh thiền ở ban công cùng Lucia: làm ngay khi có gợi ý rồi save tay. Save tay trước các nhiệm vụ kết thúc.",
+      "trophies": [
+        "positive_mental_attitude"
+      ],
+      "include_hidden_story": true
+    },
+    {
+      "id": 2,
+      "title_vi": "Nhiệm vụ nhân vật phụ & Strangers",
+      "note_vi": "Hoàn thành chuỗi nhiệm vụ của các nhân vật phụ và 8 chuỗi Strangers & Freaks.",
+      "trophies": [
+        "strangers_freaks"
+      ],
+      "include_hidden_story": true
+    },
+    {
+      "id": 3,
+      "title_vi": "Khám phá bản đồ",
+      "note_vi": "Mở toàn bản đồ, thiền ở mọi điểm, dùng WAiNK ở 100 địa điểm, gặp đủ 100 loại xe.",
+      "trophies": [
+        "goodtime_state",
+        "positive_mental_attitude",
+        "you_wainker",
+        "whip_it_good"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Đua xe, stunt & hoạt động",
+      "note_vi": "Gom các hoạt động lại làm theo cụm để đỡ tốn thời gian di chuyển.",
+      "trophies": [
+        "master_of_none",
+        "top_fun",
+        "earn_cash_not_kudos",
+        "cunning_stunts",
+        "the_shootist",
+        "stick_fiddler",
+        "baited_my_tackle"
+      ]
+    },
+    {
+      "id": 5,
+      "title_vi": "Cướp bóc & truy nã",
+      "note_vi": "Các trophy cướp, nhiều cái cần làm cùng bạn đồng hành.",
+      "trophies": [
+        "maximum_withdrawal",
+        "a_classic_blitz_play",
+        "sneakthief",
+        "pest_control",
+        "retail_therapy",
+        "hot_together",
+        "gunslinger"
+      ]
+    },
+    {
+      "id": 6,
+      "title_vi": "Tiền bạc, sưu tầm & dọn dẹp",
+      "note_vi": "Rửa tiền, mua sắm, gara, bộ thẻ bài, thử thách. Cuối cùng kiểm tra % hoàn thành.",
+      "trophies": [
+        "dime_on_the_dollar",
+        "treat_yo_self",
+        "little_boxes",
+        "on_the_spot",
+        "dont_touch_my_deck",
+        "one_last_thing",
+        "a_long_road",
+        "vice_got_a_price"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "vice_got_a_price",
+      "name": "Vice Got a Price!",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 6
+    },
+    {
+      "id": "a_long_road",
+      "name": "A Long Road",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt 100% hoàn thành.",
+      "tags": [
+        "grind"
+      ],
+      "step": 6,
+      "tip_vi": "Bao gồm cốt truyện, mọi hoạt động, sưu tầm và thử thách. Để cuối cùng."
+    },
+    {
+      "id": "cunning_stunts",
+      "name": "Cunning Stunts",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thực hiện 250 cú stunt.",
+      "tags": [
+        "grind"
+      ],
+      "step": 4,
+      "counter": 250
+    },
+    {
+      "id": "the_shootist",
+      "name": "The Shootist",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt huy chương vàng mọi thử thách trường bắn.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "strangers_freaks",
+      "name": "Strangers & Freaks",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 8 chuỗi nhiệm vụ Strangers.",
+      "tags": [],
+      "step": 2,
+      "counter": 8
+    },
+    {
+      "id": "dont_touch_my_deck",
+      "name": "Don't Touch My Deck",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 3 bộ thẻ bài sưu tầm.",
+      "tags": [
+        "grind"
+      ],
+      "step": 6,
+      "counter": 3
+    },
+    {
+      "id": "you_wainker",
+      "name": "You WAiNKer!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dùng WAiNK ở 100 địa điểm.",
+      "tags": [
+        "grind"
+      ],
+      "step": 3,
+      "counter": 100
+    },
+    {
+      "id": "maximum_withdrawal",
+      "name": "Maximum Withdrawal",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Cướp 5 kho tiền ngân hàng và thoát thành công mỗi lần.",
+      "tags": [
+        "grind"
+      ],
+      "step": 5,
+      "counter": 5
+    },
+    {
+      "id": "master_of_none",
+      "name": "Master of None",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chơi thử mỗi loại hoạt động một lần.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "top_fun",
+      "name": "Top Fun",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng một cuộc đua drone ở mọi địa điểm Top Fun.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "earn_cash_not_kudos",
+      "name": "Earn Cash, Not Kudos",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng 20 cuộc đua khác nhau.",
+      "tags": [],
+      "step": 4,
+      "counter": 20
+    },
+    {
+      "id": "baited_my_tackle",
+      "name": "Baited My Tackle",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Câu cá giỏi hơn Cal.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "stick_fiddler",
+      "name": "Stick Fiddler",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá đảo một game arcade.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "positive_mental_attitude",
+      "name": "Positive Mental Attitude",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thiền ở tất cả các điểm thiền.",
+      "tags": [
+        "missable",
+        "unconfirmed"
+      ],
+      "step": 3,
+      "missable": {
+        "deadline_vi": "Chương 1 – cảnh ban công cùng Lucia",
+        "how_to_avoid_vi": "Làm ngay khi có gợi ý, rồi save tay. Có người báo load lại autosave không lấy lại được."
+      }
+    },
+    {
+      "id": "one_last_thing",
+      "name": "One Last Thing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 50 thử thách.",
+      "tags": [
+        "grind"
+      ],
+      "step": 6,
+      "counter": 50
+    },
+    {
+      "id": "hot_together",
+      "name": "Hot Together",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lên 4 sao truy nã cùng bạn đồng hành rồi cắt đuôi cảnh sát.",
+      "tags": [
+        "partner"
+      ],
+      "step": 5
+    },
+    {
+      "id": "retail_therapy",
+      "name": "Retail Therapy",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cùng bạn đồng hành cướp 3 cửa hàng liên tiếp mà không để mức truy nã tụt.",
+      "tags": [
+        "partner"
+      ],
+      "step": 5
+    },
+    {
+      "id": "whip_it_good",
+      "name": "Whip It Good",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phát hiện 100 loại xe.",
+      "tags": [
+        "grind"
+      ],
+      "step": 3,
+      "counter": 100
+    },
+    {
+      "id": "gunslinger",
+      "name": "Gunslinger",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 5 kẻ địch trong một lần dùng Combat Focus.",
+      "tags": [],
+      "step": 5
+    },
+    {
+      "id": "sneakthief",
+      "name": "Sneakthief",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cướp tiệm trang sức mà không bị phát hiện.",
+      "tags": [],
+      "step": 5
+    },
+    {
+      "id": "a_classic_blitz_play",
+      "name": "A Classic Blitz Play",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cướp xe chở tiền và thoát được.",
+      "tags": [],
+      "step": 5
+    },
+    {
+      "id": "goodtime_state",
+      "name": "The Goodtime State",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở toàn bộ bản đồ.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "pest_control",
+      "name": "Pest Control",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cướp một cơ sở phi pháp của mỗi băng đảng.",
+      "tags": [],
+      "step": 5
+    },
+    {
+      "id": "dime_on_the_dollar",
+      "name": "Dime on the Dollar",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Rửa 250.000$ tiền đánh dấu (Marked Bills).",
+      "tags": [
+        "grind"
+      ],
+      "step": 6,
+      "counter": 250000
+    },
+    {
+      "id": "treat_yo_self",
+      "name": "Treat Yo Self",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tiêu tổng cộng 100.000$ ở các cửa hàng.",
+      "tags": [],
+      "step": 6,
+      "counter": 100000
+    },
+    {
+      "id": "little_boxes",
+      "name": "Little Boxes",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua tất cả gara.",
+      "tags": [],
+      "step": 6
+    },
+    {
+      "id": "on_the_spot",
+      "name": "On the Spot",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đăng ký 10 xe ở Scooter Bros.",
+      "tags": [],
+      "step": 6,
+      "counter": 10
+    }
+  ],
+  "hidden_trophies_note_vi": "28 trophy ẩn (chủ yếu theo chương truyện và nhiệm vụ cuối của nhân vật phụ) sẽ lấy tên/mô tả từ PSN khi người dùng đồng bộ, app chỉ hiện sau khi người dùng bấm 'Xem spoiler'."
+}

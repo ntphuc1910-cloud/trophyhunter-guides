@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "ghost_of_yotei",
+    "title": "Ghost of Yōtei",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-10-02",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/ghost-of-yotei-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Ghost of Yotei"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 60,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum thư thả, một lần chơi, không có gì bỏ lỡ và độ khó không ảnh hưởng. Cần khoảng 85% hoàn thành: đủ nhiệm vụ phụ, 31 bounty, 22 trại và phần lớn đồ sưu tầm (không cần Ainu Items, Pillars of the Fallen, chỉ 30/61 Altar).",
+    "warnings_vi": [
+      "Không cần DLC (Legends, Echoes of Sekigahara) cho Platinum."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 7,
+      "bronze": 44,
+      "total": 54
+    },
+    "hidden_count": 9,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện + nhiệm vụ phụ",
+      "note_vi": "Đi cốt truyện, làm nhiệm vụ phụ (tale) trên đường. Không có gì bỏ lỡ – mọi thứ làm được sau khi phá đảo.",
+      "trophies": [
+        "the_onryo_rests",
+        "the_snake",
+        "the_oni",
+        "the_kitsune",
+        "the_dragon",
+        "the_spider",
+        "the_woman_behind_the_mask",
+        "twin_wolves",
+        "wrath_of_the_onryo"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Nhiệm vụ phụ & sensei",
+      "note_vi": "Hoàn thành các chuỗi sensei (Yari, Kusarigama, Odachi…) và nhiệm vụ phụ còn lại.",
+      "trophies": [
+        "way_of_the_yari",
+        "way_of_the_kusarigama",
+        "way_of_the_odachi",
+        "kunai_defender",
+        "sitturaynu",
+        "unrivaled",
+        "naming_a_friend",
+        "gift_for_destruction",
+        "from_one_ghost_to_another"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Săn tiền thưởng",
+      "note_vi": "Hoàn thành đủ 31 bounty – trophy khó nhất của game.",
+      "trophies": [
+        "master_bounty_hunter"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Sưu tầm & trại Yōtei Six",
+      "note_vi": "Giải phóng 22 trại, nhặt đồ sưu tầm, giải câu đố. Không cần Ainu Items, Pillars of the Fallen và chỉ cần 30/61 Altar.",
+      "trophies": [
+        "body_mind_and_spirit",
+        "for_all_occasions",
+        "for_the_living",
+        "moments_of_reflection",
+        "inheritance",
+        "gifts_for_a_ghost",
+        "trickster_fox",
+        "an_artist_s_eye",
+        "guardian_of_inari",
+        "like_mother_like_daughter",
+        "wolves_of_ezo",
+        "child_of_the_mountain",
+        "speaking_with_the_land",
+        "tools_of_a_warrior",
+        "take_aim",
+        "quick_draw",
+        "like_father_like_daughter",
+        "purely_decorative",
+        "charming"
+      ]
+    },
+    {
+      "id": 5,
+      "title_vi": "Kỹ năng chiến đấu & dọn dẹp",
+      "note_vi": "Các trophy hành động lẻ – mua kỹ năng ở Altar rồi làm, khoảng 1 giờ.",
+      "trophies": [
+        "the_legendary_onryo",
+        "a_moment_to_breathe",
+        "the_owl_s_talon",
+        "from_the_hip",
+        "the_horror",
+        "wolf_bait",
+        "two_as_one",
+        "brush_fire",
+        "sake_flight",
+        "very_persuasive",
+        "sayonara",
+        "you_dropped_this",
+        "spear_fishing",
+        "good_with_coins",
+        "fireside_performance",
+        "memento"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_legendary_onryo",
+      "name": "The Legendary Onryō",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 5
+    },
+    {
+      "id": "the_onryo_rests",
+      "name": "The Onryō Rests",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo cốt truyện chính.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_snake",
+      "name": "The Snake",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Gạch tên đầu tiên trên thắt lưng (phần mở đầu).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_oni",
+      "name": "The Oni",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ lãnh chúa Oni trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_kitsune",
+      "name": "The Kitsune",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ tay chân do thám của Saito.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_dragon",
+      "name": "The Dragon",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ người con cả trong 'The Saito Brothers'.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_spider",
+      "name": "The Spider",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ con trai của bạo chúa (trận Spider thứ hai).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_woman_behind_the_mask",
+      "name": "The Woman Behind the Mask",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tha mạng cho con gái chủ quán trọ.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "twin_wolves",
+      "name": "Twin Wolves",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Gặp lại một bóng ma từ quá khứ.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "wrath_of_the_onryo",
+      "name": "Wrath of the Onryō",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hồi tưởng Đêm Cây Cháy (sau trận Spider đầu).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "master_bounty_hunter",
+      "name": "Master Bounty Hunter",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi bounty.",
+      "tags": [
+        "grind"
+      ],
+      "step": 3,
+      "counter": 31,
+      "tip_vi": "Trophy khó nhất. Bounty nhận ở các bảng thông báo và quán trọ."
+    },
+    {
+      "id": "way_of_the_yari",
+      "name": "Way of the Yari",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giúp sensei Takahashi bảo vệ võ đường.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Xong 3 nhiệm vụ sensei Yari ở Ishikari Plain."
+    },
+    {
+      "id": "way_of_the_kusarigama",
+      "name": "Way of the Kusarigama",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giúp sư phụ Enomoto đối mặt với cháu trai.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Xong 3 nhiệm vụ sensei Kusarigama ở Teshio Ridge."
+    },
+    {
+      "id": "way_of_the_odachi",
+      "name": "Way of the Odachi",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bảo vệ võ đường của sư phụ Yoshida trong trận cuối.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Xong 2 nhiệm vụ sensei Odachi ở Tokachi Range."
+    },
+    {
+      "id": "kunai_defender",
+      "name": "Kunai Defender",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giúp Hana bảo vệ trang trại.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ sensei 'The Winter Farms'."
+    },
+    {
+      "id": "sitturaynu",
+      "name": "Sitturaynu",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chia sẻ bữa ăn với huci.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Xong 'The Heart of an Ainu' và 'The Load We Bear'."
+    },
+    {
+      "id": "unrivaled",
+      "name": "Unrivaled",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ Takezo the Unrivaled trên núi Yōtei.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Xong 2 Mythic Tale bắt đầu từ Takezo."
+    },
+    {
+      "id": "naming_a_friend",
+      "name": "Naming a Friend",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đặt tên cho ngựa.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ phụ 'Old Trails'."
+    },
+    {
+      "id": "gift_for_destruction",
+      "name": "Gift for Destruction",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giúp Ina chống lại toán Oni Raiders.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Xong 'The Bomb Maker' và 'Fight Fire With Fire'."
+    },
+    {
+      "id": "from_one_ghost_to_another",
+      "name": "From One Ghost to Another",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy thanh kiếm của một anh hùng huyền thoại.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ phụ 'The Storm Blade'."
+    },
+    {
+      "id": "body_mind_and_spirit",
+      "name": "Body, Mind, and Spirit",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Bamboo Strike, Shrine Climb và Hot Spring.",
+      "tags": [],
+      "step": 4,
+      "tip_vi": "Gồm 15 Bamboo Strike, 13 Shrine Climb, 16 Hot Spring."
+    },
+    {
+      "id": "for_all_occasions",
+      "name": "For All Occasions",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Sở hữu toàn bộ giáp.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 4,
+      "counter": 12,
+      "glitch_vi": "Có người báo bị kẹt ở 90% – chưa xác nhận. Kiểm tra lại đủ 12 bộ giáp."
+    },
+    {
+      "id": "for_the_living",
+      "name": "For the Living",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải phóng mọi trại Yōtei Six.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 4,
+      "counter": 22,
+      "glitch_vi": "Có báo cáo một cửa trại bị lỗi không mở – thử load lại save."
+    },
+    {
+      "id": "moments_of_reflection",
+      "name": "Moments of Reflection",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm 30 Altar of Reflection.",
+      "tags": [],
+      "step": 4,
+      "counter": 30,
+      "tip_vi": "Chỉ cần 30 trên tổng 61."
+    },
+    {
+      "id": "inheritance",
+      "name": "Inheritance",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lấy bùa của cha mẹ trên đỉnh núi Yōtei.",
+      "tags": [],
+      "step": 4,
+      "tip_vi": "Leo Shrine núi Yōtei và cầu nguyện ở đỉnh."
+    },
+    {
+      "id": "gifts_for_a_ghost",
+      "name": "Gifts for a Ghost",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt 8 món quà dâng cho onryō.",
+      "tags": [],
+      "step": 4,
+      "counter": 8,
+      "tip_vi": "Sau cốt truyện, lấy ở bàn thờ quà của một quán trọ."
+    },
+    {
+      "id": "trickster_fox",
+      "name": "Trickster Fox",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải mọi hộp câu đố Nine Tails.",
+      "tags": [],
+      "step": 4,
+      "counter": 12
+    },
+    {
+      "id": "an_artist_s_eye",
+      "name": "An Artist's Eye",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi tranh sumi-e.",
+      "tags": [],
+      "step": 4,
+      "counter": 15,
+      "tip_vi": "Cần 15/18 – 3 bức trong nhiệm vụ phụ không bắt buộc."
+    },
+    {
+      "id": "guardian_of_inari",
+      "name": "Guardian of Inari",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận Mặt nạ Cáo sau khi xong mọi Fox Den.",
+      "tags": [],
+      "step": 4,
+      "counter": 11
+    },
+    {
+      "id": "like_mother_like_daughter",
+      "name": "Like Mother, Like Daughter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Học mọi bài shamisen.",
+      "tags": [],
+      "step": 4,
+      "counter": 8
+    },
+    {
+      "id": "wolves_of_ezo",
+      "name": "Wolves of Ezo",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Wolf Den.",
+      "tags": [],
+      "step": 4,
+      "counter": 10
+    },
+    {
+      "id": "child_of_the_mountain",
+      "name": "Child of the Mountain",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giải mọi câu đố Mountain Reliquary.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "speaking_with_the_land",
+      "name": "Speaking with the Land",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cúi chào hoặc chơi shamisen ở 10 địa điểm đặc biệt.",
+      "tags": [],
+      "step": 4,
+      "counter": 10
+    },
+    {
+      "id": "tools_of_a_warrior",
+      "name": "Tools of a Warrior",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sở hữu mọi vũ khí cận chiến.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "take_aim",
+      "name": "Take Aim",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sở hữu mọi vũ khí tầm xa.",
+      "tags": [],
+      "step": 4,
+      "counter": 4
+    },
+    {
+      "id": "quick_draw",
+      "name": "Quick Draw",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sở hữu mọi vũ khí ném nhanh.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "like_father_like_daughter",
+      "name": "Like Father, Like Daughter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp tối đa Wolf Blade.",
+      "tags": [],
+      "step": 4,
+      "tip_vi": "4 lần nâng cấp, cần kim loại, mặt nạ Oni, Shinobi Steel và kim loại hiếm."
+    },
+    {
+      "id": "purely_decorative",
+      "name": "Purely Decorative",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sở hữu 30 món đồ trang trí.",
+      "tags": [],
+      "step": 4,
+      "counter": 30
+    },
+    {
+      "id": "charming",
+      "name": "Charming",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng cấp 10 bùa khác nhau ít nhất một lần.",
+      "tags": [],
+      "step": 4,
+      "counter": 10
+    },
+    {
+      "id": "a_moment_to_breathe",
+      "name": "A Moment to Breathe",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt điểm tuyệt đối trò ku-e-shinok.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Bắn trúng cả 6 vòng trong một lượt bắn cung ở Ainu Hunting Grounds."
+    },
+    {
+      "id": "the_owl_s_talon",
+      "name": "The Owl's Talon",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ám sát từ xa bằng Kusarigama.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Mua 2 kỹ năng ở Altar rồi ám sát từ khoảng cách."
+    },
+    {
+      "id": "from_the_hip",
+      "name": "From the Hip",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đỡ đòn bằng súng lục trong Standoff.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Xong 'Guns and Consequences', mua 2 kỹ năng Altar, rồi dùng súng trong Standoff."
+    },
+    {
+      "id": "the_horror",
+      "name": "The Horror",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khiến 20 địch ngã quỵ vì sợ bằng Onryō's Howl.",
+      "tags": [],
+      "step": 5,
+      "counter": 20,
+      "tip_vi": "Cộng dồn cả game."
+    },
+    {
+      "id": "wolf_bait",
+      "name": "Wolf Bait",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ném bình sake rỗng để sói hạ địch.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Sau khi xong 2 Wolf Den, ném bình sake vào địch."
+    },
+    {
+      "id": "two_as_one",
+      "name": "Two as One",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Standoff hoặc ám sát cùng đồng đội.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Thường tự có trong nhiệm vụ; Wolf Den là phương án dự phòng."
+    },
+    {
+      "id": "brush_fire",
+      "name": "Brush Fire",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ địch bằng cách đốt cỏ cao.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Mua cung Hankyu, chế tên lửa rồi bắn vào bãi cỏ cao."
+    },
+    {
+      "id": "sake_flight",
+      "name": "Sake Flight",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thu thập 10 bình sake đầy.",
+      "tags": [],
+      "step": 5,
+      "counter": 10,
+      "tip_vi": "Uống bớt sake để trống chỗ; trại địch thường có bình."
+    },
+    {
+      "id": "very_persuasive",
+      "name": "Very Persuasive",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tra hỏi 10 địch.",
+      "tags": [],
+      "step": 5,
+      "counter": 10
+    },
+    {
+      "id": "sayonara",
+      "name": "Sayonara",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hất địch rơi xuống vực bằng huých vai hoặc đá xoáy.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Mở kỹ năng ở nhiệm vụ Yari hoặc Altar; vách đá Teshio Ridge là chỗ dễ."
+    },
+    {
+      "id": "you_dropped_this",
+      "name": "You Dropped This",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tước vũ khí địch rồi hạ hắn bằng chính vũ khí đó.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Mua kỹ năng tước vũ khí ở Altar; cú ném vũ khí phải là đòn kết liễu."
+    },
+    {
+      "id": "spear_fishing",
+      "name": "Spear Fishing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng giáo xiên 5 con cá.",
+      "tags": [],
+      "step": 5,
+      "counter": 5,
+      "tip_vi": "4 con tự có trong nhiệm vụ Yari; xiên thêm một con cá đang nhảy."
+    },
+    {
+      "id": "good_with_coins",
+      "name": "Good with Coins",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng bùa trong trò zeni hajiki.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Chơi ở bất kỳ sòng bạc nào."
+    },
+    {
+      "id": "fireside_performance",
+      "name": "Fireside Performance",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chơi shamisen khi cắm trại.",
+      "tags": [],
+      "step": 5
+    },
+    {
+      "id": "memento",
+      "name": "Memento",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tùy chỉnh một cảnh trong Photo Mode.",
+      "tags": [],
+      "step": 5,
+      "tip_vi": "Mở Photo Mode, đổi một thiết lập bất kỳ rồi thoát."
+    }
+  ]
+}

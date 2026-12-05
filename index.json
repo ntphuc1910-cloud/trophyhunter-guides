@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05T09:51:26Z",
+  "games": [
+    {
+      "id": "007_first_light",
+      "title": "007 First Light",
+      "file": "guides/007_first_light.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2026-05-27",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 3,
+        "silver": 14,
+        "bronze": 20,
+        "total": 38
+      },
+      "difficulty": 2,
+      "hours_estimate": 20,
+      "has_missable": false,
+      "online_required": true,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "James Bond 007 First Light"
+      ]
+    },
+    {
+      "id": "crimson_desert",
+      "title": "Crimson Desert",
+      "file": "guides/crimson_desert.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2026-03-19",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 10,
+        "bronze": 20,
+        "total": 35
+      },
+      "difficulty": 7,
+      "hours_estimate": 250,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": []
+    },
+    {
+      "id": "ghost_of_yotei",
+      "title": "Ghost of Yōtei",
+      "file": "guides/ghost_of_yotei.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-10-02",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 7,
+        "bronze": 44,
+        "total": 54
+      },
+      "difficulty": 3,
+      "hours_estimate": 60,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Ghost of Yotei"
+      ]
+    },
+    {
+      "id": "gta6",
+      "title": "Grand Theft Auto VI",
+      "file": "guides/gta6.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2026-11-19",
+      "guide_version": "0.1-draft",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 1,
+        "silver": 6,
+        "bronze": 19,
+        "total": 27
+      },
+      "difficulty": 4,
+      "hours_estimate": 200,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "GTA 6",
+        "GTA VI",
+        "Grand Theft Auto 6"
+      ]
+    },
+    {
+      "id": "marvels_wolverine",
+      "title": "Marvel's Wolverine",
+      "file": "guides/marvels_wolverine.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2026-09-15",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 4,
+        "silver": 9,
+        "bronze": 28,
+        "total": 42
+      },
+      "difficulty": 2,
+      "hours_estimate": 18,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Wolverine"
+      ]
+    },
+    {
+      "id": "re_requiem",
+      "title": "Resident Evil Requiem",
+      "file": "guides/re_requiem.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2026-02-27",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 3,
+        "silver": 6,
+        "bronze": 40,
+        "total": 50
+      },
+      "difficulty": 4,
+      "hours_estimate": 20,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Resident Evil 9",
+        "RE9",
+        "RE Requiem"
+      ]
+    }
+  ]
+}

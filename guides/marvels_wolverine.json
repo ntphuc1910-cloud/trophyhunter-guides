@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "marvels_wolverine",
+    "title": "Marvel's Wolverine",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-09-15",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/marvels-wolverine-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Wolverine"
+    ]
+  },
+  "platinum": {
+    "difficulty": 2,
+    "hours_estimate": 18,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dễ, chỉ cần một lần chơi, không có trophy độ khó và không có gì bỏ lỡ được – mọi nhiệm vụ chơi lại được ở Nightmare Cabin. Phần chính là nhặt đủ đồ sưu tầm.",
+    "warnings_vi": [
+      "Bộ đồ DLC (bản Deluxe) không tính vào trophy chế tạo 20 bộ đồ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 4,
+      "silver": 9,
+      "bronze": 28,
+      "total": 42
+    },
+    "hidden_count": 18,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện + nhặt đồ sưu tầm",
+      "note_vi": "Chơi cốt truyện, nhặt hết 102 món: 68 thùng vật liệu, 20 chai whisky, 14 Nightmare Door. Làm luôn các trophy gắn với nhiệm vụ khi đi qua.",
+      "trophies": [
+        "hot_head",
+        "omega_dead",
+        "road_rage",
+        "hell_raisers",
+        "berserker_unleashed",
+        "kicked_the_bucket",
+        "a_firm_handshake",
+        "crash_course",
+        "careful_what_you_wish_for",
+        "struck_dead",
+        "the_monster_in_me",
+        "undercover",
+        "a_previous_life",
+        "had_to_put_him_down",
+        "small_mercies",
+        "a_sinister_end",
+        "one_more_story",
+        "suit_up",
+        "waking_nightmare",
+        "ground_control",
+        "that_s_cheating",
+        "poseidon_s_kiss",
+        "saturn_slam",
+        "harmer_s_market",
+        "shish_kebab",
+        "greased",
+        "recycled",
+        "crate_collector",
+        "but_a_dram",
+        "full_barrel",
+        "pathways_of_the_mind",
+        "adamantium_armory",
+        "secondary_mutations"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Nightmare Trials",
+      "note_vi": "Đạt ít nhất hạng Đồng ở mọi thử thách để mở thử thách ẩn thứ 15, sau đó lần theo mùi hương bên ngoài để mở ký ức ẩn.",
+      "trophies": [
+        "adamantium_dreams",
+        "repressed_memories"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Chơi lại các nhiệm vụ đông địch để cày XP lên cấp 36 và các bộ đếm hạ địch.",
+      "trophies": [
+        "i_m_the_best_there_is",
+        "ultimate_predator",
+        "cut_just_as_deep",
+        "cache_crusher",
+        "parry_perfected",
+        "spiral_cut",
+        "blindsided"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "i_m_the_best_there_is",
+      "name": "I'm The Best There Is",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "hot_head",
+      "name": "Hot Head",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lên Rage cấp 3 – tự có trong nhiệm vụ A Debt Repaid.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "omega_dead",
+      "name": "Omega Dead",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Omega Red trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "road_rage",
+      "name": "Road Rage",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành màn rượt đuổi trên cao tốc Canada.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "hell_raisers",
+      "name": "Hell Raisers",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Phá hủy nhà máy lọc dầu trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "berserker_unleashed",
+      "name": "Berserker Unleashed",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Lần đầu vào trạng thái Berserker Rage.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "kicked_the_bucket",
+      "name": "Kicked the Bucket",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ nguyên mẫu Sentinel trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_firm_handshake",
+      "name": "A Firm Handshake",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Chạm trán nhóm The Hand lần đầu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "crash_course",
+      "name": "Crash Course",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Sống sót sau vụ rơi máy bay.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "careful_what_you_wish_for",
+      "name": "Careful What You Wish For",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giải cứu Walter trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "struck_dead",
+      "name": "Struck Dead",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Deathstrike trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_monster_in_me",
+      "name": "The Monster In Me",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Vượt qua cỗ máy Helix trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "undercover",
+      "name": "Undercover",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cải trang thành Patch – đầu nhiệm vụ Roll The Dice.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_previous_life",
+      "name": "A Previous Life",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Biết được sự thật về quá khứ của Logan.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "had_to_put_him_down",
+      "name": "Had To Put Him Down",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Sabretooth trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "small_mercies",
+      "name": "Small Mercies",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trả tự do cho Walter trong cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_sinister_end",
+      "name": "A Sinister End",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Essex – trận cuối.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "one_more_story",
+      "name": "One More Story",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Phá đảo cốt truyện chính.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "suit_up",
+      "name": "Suit Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chế tạo bộ đồ đầu tiên – có hướng dẫn ở Canada.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "waking_nightmare",
+      "name": "Waking Nightmare",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm thấy một Nightmare Door ngoài thế giới – tự có ở cửa thứ hai.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "ground_control",
+      "name": "Ground Control",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đẩy 3 địch ra khỏi máy bay.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ Jetlag (Nhật Bản): đánh địch đứng gần lỗ thủng thân máy bay để gió hút ra. Lỡ thì chơi lại nhiệm vụ bằng Mission Select (giường trong Nightmare Cabin)."
+    },
+    {
+      "id": "that_s_cheating",
+      "name": "That's Cheating",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá hết máy gắp thú để giải cứu thú bông.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ In the Shadows: sau trận đánh trong khu trò chơi, đánh vỡ tất cả máy gắp thú. Lỡ thì chơi lại nhiệm vụ bằng Mission Select (giường trong Nightmare Cabin)."
+    },
+    {
+      "id": "poseidon_s_kiss",
+      "name": "Poseidon's Kiss",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bấm vào bồn cầu 'hôn' trong nhà vệ sinh quán bar Tokyo.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ Get Angry: vào nhà vệ sinh quán Sleepy Kiss, tương tác với khuôn mặt trên tường. Lỡ thì chơi lại nhiệm vụ bằng Mission Select (giường trong Nightmare Cabin)."
+    },
+    {
+      "id": "saturn_slam",
+      "name": "Saturn Slam",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thả mô hình sao Thổ đè lên The Hand.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ We Were Wrong (Nhật Bản): chém đứt dây treo mô hình hành tinh khi có địch bên dưới. Lỡ thì chơi lại nhiệm vụ bằng Mission Select (giường trong Nightmare Cabin)."
+    },
+    {
+      "id": "harmer_s_market",
+      "name": "Harmer's Market",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá hết sạp hàng trong trận đánh Sabretooth.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ Red Right Hand: vừa vào trận là chém hết các sạp ở chợ. Lỡ thì chơi lại nhiệm vụ bằng Mission Select (giường trong Nightmare Cabin)."
+    },
+    {
+      "id": "shish_kebab",
+      "name": "Shish Kebab",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đẩy địch đâm vào vật nhọn trong môi trường.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Dễ nhất: đá địch vào càng xe nâng trong nhiệm vụ The One That Got Away (Canada)."
+    },
+    {
+      "id": "greased",
+      "name": "Greased",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đọc nhật ký của Callisto trong gara ở Vancouver.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ The One That Got Away: phá các tấm biển 'Do not enter' trong khu công nghiệp rồi đọc nhật ký. Lỡ thì chơi lại nhiệm vụ bằng Mission Select (giường trong Nightmare Cabin)."
+    },
+    {
+      "id": "recycled",
+      "name": "Recycled",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một Reaver bằng kim loại nóng chảy.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ Raise Some Hell: đá Reaver vào thùng kim loại nóng chảy. Có người báo phải đẩy loại Reaver hai lưỡi vào hố dung nham tròn mới nhận."
+    },
+    {
+      "id": "crate_collector",
+      "name": "Crate Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ thùng vật liệu.",
+      "tags": [
+        "grind"
+      ],
+      "step": 1,
+      "counter": 68
+    },
+    {
+      "id": "but_a_dram",
+      "name": "But a Dram",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhặt chai whisky đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "full_barrel",
+      "name": "Full Barrel",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ chai whisky.",
+      "tags": [],
+      "step": 1,
+      "counter": 20
+    },
+    {
+      "id": "pathways_of_the_mind",
+      "name": "Pathways of the Mind",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm tất cả Nightmare Door.",
+      "tags": [],
+      "step": 1,
+      "counter": 14
+    },
+    {
+      "id": "adamantium_armory",
+      "name": "Adamantium Armory",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Chế tạo đủ bộ đồ để nâng tối đa máu.",
+      "tags": [
+        "grind"
+      ],
+      "step": 1,
+      "counter": 20,
+      "tip_vi": "Cần 20 bộ đồ thường, vật liệu lấy từ 68 thùng. Bộ đồ DLC của bản Deluxe không được tính."
+    },
+    {
+      "id": "secondary_mutations",
+      "name": "Secondary Mutations",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt Adaptation cấp 10.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lên cấp nhờ Nightmare Door và chai whisky; khoảng 15/20 chai và 10/14 cửa là đủ."
+    },
+    {
+      "id": "adamantium_dreams",
+      "name": "Adamantium Dreams",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt hạng Adamantium ở một Nightmare Trial bất kỳ.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "repressed_memories",
+      "name": "Repressed Memories",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Mở ký ức ẩn trong Nightmare Trials.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Tìm đủ 14 cửa và đạt hạng Đồng mọi thử thách, rồi đạt Đồng ở thử thách ẩn 'Best There Is'."
+    },
+    {
+      "id": "ultimate_predator",
+      "name": "Ultimate Predator",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt cấp nhân vật 36.",
+      "tags": [
+        "grind"
+      ],
+      "step": 3,
+      "counter": 36,
+      "tip_vi": "Phá đảo thường được cấp 34–36; thiếu thì chơi lại nhiệm vụ đông địch."
+    },
+    {
+      "id": "cut_just_as_deep",
+      "name": "Cut Just As Deep",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 100 địch bằng Helix Claws.",
+      "tags": [
+        "grind"
+      ],
+      "step": 3,
+      "counter": 100,
+      "tip_vi": "Helix Claws mở cuối nhiệm vụ Death Comes to Death – dùng thường xuyên."
+    },
+    {
+      "id": "cache_crusher",
+      "name": "Cache Crusher",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Phá 100 rương XP.",
+      "tags": [],
+      "step": 3,
+      "counter": 100
+    },
+    {
+      "id": "parry_perfected",
+      "name": "Parry Perfected",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đỡ đòn (parry) 500 lần.",
+      "tags": [
+        "grind"
+      ],
+      "step": 3,
+      "counter": 500,
+      "tip_vi": "Bấm L1 khi đòn đánh phát sáng xanh; thường tự có khi chơi xong cốt truyện."
+    },
+    {
+      "id": "spiral_cut",
+      "name": "Spiral Cut",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ 75 địch bằng Tornado Spin.",
+      "tags": [],
+      "step": 3,
+      "counter": 75,
+      "tip_vi": "Đòn kết liễu phải là Tornado Spin."
+    },
+    {
+      "id": "blindsided",
+      "name": "Blindsided",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ám sát 10 địch đang bị Jean làm mù.",
+      "tags": [],
+      "step": 3,
+      "counter": 10,
+      "tip_vi": "Kỹ năng của Jean mở cuối nhiệm vụ We Were Wrong; cày ở nhiệm vụ Hell Followed With Him."
+    }
+  ]
+}

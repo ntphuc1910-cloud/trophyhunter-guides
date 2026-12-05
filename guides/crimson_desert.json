@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "crimson_desert",
+    "title": "Crimson Desert",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-03-19",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/crimson-desert-trophy-guide-roadmap/"
+    ]
+  },
+  "platinum": {
+    "difficulty": 7,
+    "hours_estimate": 250,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum rất dài (200–300+ giờ) và khó: boss khó, nhiều câu đố và mini game. Mọi trophy gắn với hệ thống Challenges trong Journal. Độ khó không ảnh hưởng – chơi Easy (khoảng 6/10) được. Có 5 trophy có thể bỏ lỡ.",
+    "warnings_vi": [
+      "Sau cốt truyện vẫn tự do khám phá nhưng KHÔNG chơi lại được nhiệm vụ.",
+      "Không bán hay làm hỏng vũ khí đặc biệt.",
+      "Game cập nhật thường xuyên – yêu cầu thử thách có thể thay đổi theo bản vá."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 4,
+      "silver": 10,
+      "bronze": 20,
+      "total": 35
+    },
+    "hidden_count": 0,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Chuẩn bị & mở bản đồ",
+      "note_vi": "Gõ 8 chuông để xóa sương mù, kích hoạt điểm dịch chuyển, nâng cấp trang bị và nhặt 141 Sealed Abyss Artifact – đây là thứ mở khóa các thử thách (Challenges).",
+      "trophies": []
+    },
+    {
+      "id": 2,
+      "title_vi": "Cốt truyện + thử thách (ưu tiên missable)",
+      "note_vi": "Đi cốt truyện, làm thử thách trong Journal > Challenges ngay khi mở được, đặc biệt 5 nhóm có thể bỏ lỡ.",
+      "trophies": [
+        "novice_adventurer",
+        "master_camper",
+        "protector_of_pailune",
+        "relentless_warrior",
+        "battlefield_conqueror",
+        "brilliant_tactician",
+        "shadowlord",
+        "grand_collector_of_arms"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Chuyển trại Greymane về Pailune",
+      "note_vi": "Sau chương 7: làm 6 chuyến tái thiết Pailune và hoàn thành nhiệm vụ Greymane.",
+      "trophies": [
+        "proud_returnee",
+        "lord_of_honor"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Dọn thử thách & nhiệm vụ còn lại",
+      "note_vi": "Phần dài nhất (hàng trăm giờ): khám phá, câu đố, mini game, thành thạo vũ khí, và các nhiệm vụ chính còn lại.",
+      "trophies": [
+        "pywel_legend",
+        "expert_storyteller",
+        "unvanquished_strategist",
+        "maze_pathfinder",
+        "conqueror_of_spires",
+        "navigator_of_the_stars",
+        "master_of_swords",
+        "master_of_shields",
+        "master_of_bows",
+        "master_of_spears",
+        "master_of_two_handed_weapons",
+        "master_of_artillery",
+        "master_of_rapiers",
+        "master_of_firearms",
+        "the_golden_merchant",
+        "beast_slayer",
+        "pilgrim_of_wonders",
+        "puzzle_solver",
+        "lightbringer",
+        "tamer_of_legends",
+        "true_gamer",
+        "ultimate_hunter",
+        "natural_collector",
+        "conqueror_of_the_abysses",
+        "expert_explorer"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "pywel_legend",
+      "name": "Pywel Legend",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "novice_adventurer",
+      "name": "Novice Adventurer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chương 1 cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "master_camper",
+      "name": "Master Camper",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Kích hoạt trại Howling Hill (chương 3).",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "protector_of_pailune",
+      "name": "Protector of Pailune",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành chương 7 cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 2
+    },
+    {
+      "id": "expert_storyteller",
+      "name": "Expert Storyteller",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi nhiệm vụ chính.",
+      "tags": [
+        "story",
+        "grind"
+      ],
+      "step": 4,
+      "tip_vi": "Nổ sau nhiệm vụ Epilogue đầu tiên; một trong những trophy khó nhất."
+    },
+    {
+      "id": "relentless_warrior",
+      "name": "Relentless Warrior",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách huấn luyện.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "battlefield_conqueror",
+      "name": "Battlefield Conqueror",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách chiến trường.",
+      "tags": [
+        "unconfirmed",
+        "missable"
+      ],
+      "step": 2,
+      "counter": 10,
+      "missable": {
+        "deadline_vi": "Chưa rõ mốc chính xác – làm ngay khi thử thách mở khóa.",
+        "how_to_avoid_vi": "Thử thách Battle 6 có thể bỏ lỡ – làm ngay khi có."
+      }
+    },
+    {
+      "id": "brilliant_tactician",
+      "name": "Brilliant Tactician",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách chiến dịch (Operation).",
+      "tags": [
+        "unconfirmed",
+        "missable"
+      ],
+      "step": 2,
+      "counter": 10,
+      "missable": {
+        "deadline_vi": "Chưa rõ mốc chính xác – làm ngay khi thử thách mở khóa.",
+        "how_to_avoid_vi": "Operation 7 cần nhóm Jackals ở Pailune – để ý khi tiến tới phần Pailune."
+      }
+    },
+    {
+      "id": "shadowlord",
+      "name": "Shadowlord",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách 'Above the Law'.",
+      "tags": [
+        "unconfirmed",
+        "missable"
+      ],
+      "step": 2,
+      "counter": 10,
+      "missable": {
+        "deadline_vi": "Chưa rõ mốc chính xác – làm ngay khi thử thách mở khóa.",
+        "how_to_avoid_vi": "Thử thách Back Alley Cleanup có thể bỏ lỡ – làm sớm."
+      }
+    },
+    {
+      "id": "grand_collector_of_arms",
+      "name": "Grand Collector of Arms",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách vũ khí đặc biệt.",
+      "tags": [
+        "unconfirmed",
+        "missable"
+      ],
+      "step": 2,
+      "counter": 10,
+      "missable": {
+        "deadline_vi": "Bất cứ lúc nào",
+        "how_to_avoid_vi": "Không bán hoặc làm hỏng 10 vũ khí đặc biệt."
+      }
+    },
+    {
+      "id": "unvanquished_strategist",
+      "name": "Unvanquished Strategist",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách thành thạo (Mastery).",
+      "tags": [
+        "grind",
+        "unconfirmed",
+        "missable"
+      ],
+      "step": 4,
+      "missable": {
+        "deadline_vi": "Liên quan vũ khí đặc biệt",
+        "how_to_avoid_vi": "Gồm thành thạo mọi loại vũ khí, vũ khí đặc biệt và ngựa – giữ lại vũ khí đặc biệt."
+      }
+    },
+    {
+      "id": "proud_returnee",
+      "name": "Proud Returnee",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chuyển trại Greymane về Pailune.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần xong chương 7, 6 chuyến tái thiết và chuỗi nhiệm vụ Greymane."
+    },
+    {
+      "id": "lord_of_honor",
+      "name": "Lord of Honor",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách 'Challenges and Changes'.",
+      "tags": [],
+      "step": 3,
+      "counter": 9
+    },
+    {
+      "id": "maze_pathfinder",
+      "name": "Maze Pathfinder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách mê cung.",
+      "tags": [],
+      "step": 4,
+      "counter": 4
+    },
+    {
+      "id": "conqueror_of_spires",
+      "name": "Conqueror of Spires",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách tháp.",
+      "tags": [],
+      "step": 4,
+      "counter": 8
+    },
+    {
+      "id": "navigator_of_the_stars",
+      "name": "Navigator of the Stars",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách chòm sao.",
+      "tags": [],
+      "step": 4,
+      "counter": 13
+    },
+    {
+      "id": "master_of_swords",
+      "name": "Master of Swords",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách kiếm.",
+      "tags": [],
+      "step": 4,
+      "counter": 6
+    },
+    {
+      "id": "master_of_shields",
+      "name": "Master of Shields",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách khiên.",
+      "tags": [],
+      "step": 4,
+      "counter": 6
+    },
+    {
+      "id": "master_of_bows",
+      "name": "Master of Bows",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách cung.",
+      "tags": [],
+      "step": 4,
+      "counter": 6
+    },
+    {
+      "id": "master_of_spears",
+      "name": "Master of Spears",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách giáo.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "master_of_two_handed_weapons",
+      "name": "Master of Two-Handed Weapons",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách vũ khí hai tay.",
+      "tags": [],
+      "step": 4,
+      "counter": 6
+    },
+    {
+      "id": "master_of_artillery",
+      "name": "Master of Artillery",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách đại bác.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "master_of_rapiers",
+      "name": "Master of Rapiers",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách kiếm liễu + khiên.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "master_of_firearms",
+      "name": "Master of Firearms",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách súng.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "the_golden_merchant",
+      "name": "The Golden Merchant",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách buôn bán.",
+      "tags": [],
+      "step": 4,
+      "counter": 5
+    },
+    {
+      "id": "beast_slayer",
+      "name": "Beast Slayer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ toàn bộ boss 'New Power'.",
+      "tags": [],
+      "step": 4,
+      "counter": 7
+    },
+    {
+      "id": "pilgrim_of_wonders",
+      "name": "Pilgrim of Wonders",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm mọi địa điểm bí mật.",
+      "tags": [
+        "grind"
+      ],
+      "step": 4,
+      "counter": 60
+    },
+    {
+      "id": "puzzle_solver",
+      "name": "Puzzle Solver",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giải mọi câu đố Ancient Ruins.",
+      "tags": [
+        "grind"
+      ],
+      "step": 4,
+      "counter": 37
+    },
+    {
+      "id": "lightbringer",
+      "name": "Lightbringer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thánh điện (Sanctum).",
+      "tags": [],
+      "step": 4,
+      "counter": 16
+    },
+    {
+      "id": "tamer_of_legends",
+      "name": "Tamer of Legends",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách ngựa.",
+      "tags": [],
+      "step": 4,
+      "counter": 10
+    },
+    {
+      "id": "true_gamer",
+      "name": "True Gamer",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách mini game.",
+      "tags": [],
+      "step": 4,
+      "tip_vi": "Gồm 5 nhóm: bắn súng, thử sức mạnh, đấu tay đôi, đua, trò chơi trí tuệ."
+    },
+    {
+      "id": "ultimate_hunter",
+      "name": "Ultimate Hunter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách săn bắn.",
+      "tags": [],
+      "step": 4,
+      "counter": 11
+    },
+    {
+      "id": "natural_collector",
+      "name": "Natural Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách đời sống.",
+      "tags": [
+        "grind"
+      ],
+      "step": 4,
+      "counter": 12,
+      "tip_vi": "Có các thử thách thu thập cộng dồn – làm dần trong lúc chơi."
+    },
+    {
+      "id": "conqueror_of_the_abysses",
+      "name": "Conqueror of the Abysses",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách Abyss.",
+      "tags": [
+        "grind"
+      ],
+      "step": 4,
+      "counter": 40
+    },
+    {
+      "id": "expert_explorer",
+      "name": "Expert Explorer",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi thử thách khám phá.",
+      "tags": [
+        "grind"
+      ],
+      "step": 4,
+      "tip_vi": "Gồm 9 nhóm khám phá; một trong những trophy khó nhất."
+    }
+  ]
+}

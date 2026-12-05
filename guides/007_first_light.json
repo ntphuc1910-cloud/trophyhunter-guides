@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "007_first_light",
+    "title": "007 First Light",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2026-05-27",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/007-first-light-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "James Bond 007 First Light"
+    ]
+  },
+  "platinum": {
+    "difficulty": 2,
+    "hours_estimate": 20,
+    "min_playthroughs": 1,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Platinum dễ, một lần chơi, không có trophy bỏ lỡ được (có chọn chương). Độ khó không ảnh hưởng – chơi Novice cũng được. Phần lớn là 92 món sưu tầm và vài trophy chiến đấu; 5 trophy TacSim cần mạng nhưng chỉ mất khoảng 30 phút.",
+    "warnings_vi": [
+      "Không có save tay, chỉ một autosave – dùng hồ sơ (profile) khác nếu muốn chơi lại từ đầu.",
+      "Backup save lên PS Plus trước món sưu tầm cuối mỗi loại phòng trophy không nổ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 3,
+      "silver": 14,
+      "bronze": 20,
+      "total": 38
+    },
+    "hidden_count": 18,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện + sưu tầm + trophy chiến đấu",
+      "note_vi": "Khoảng 20 giờ. Nhặt đủ 92 món sưu tầm và làm các trophy chiến đấu khi gặp tình huống phù hợp. Có chọn chương sau khi phá đảo.",
+      "trophies": [
+        "icebreaker",
+        "from_malta_with_love",
+        "shaken_not_stirred",
+        "i_expect_you_to_die",
+        "skyfall",
+        "win_lose_or_die",
+        "nobody_lives_forever",
+        "trigger_mortis",
+        "a_hard_man_to_kill",
+        "you_only_live_twice",
+        "agent_under_fire",
+        "all_time_high",
+        "no_time_to_die",
+        "double_or_die",
+        "you_know_my_name",
+        "solo",
+        "the_writing_is_on_the_wall",
+        "for_king_and_country",
+        "the_world_is_not_enough",
+        "for_your_eyes_only",
+        "recovered_assets",
+        "casino_royale",
+        "a_legacy_of_spycraft",
+        "a_collector_s_habit",
+        "soft_landing",
+        "sleight_of_hand",
+        "positively_shocking",
+        "short_fuse",
+        "he_ll_live",
+        "firestarter",
+        "damp_squib",
+        "disarming_personality",
+        "always_have_an_exit_plan"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "TacSim (cần online)",
+      "note_vi": "Khoảng 30 phút: hoàn thành một Operation, một Escalation (cả 3 tầng) và lên cấp độ 3.",
+      "trophies": [
+        "the_name_s_bond_james_bond",
+        "what_if",
+        "a_change_of_pace",
+        "keep_moving_forward",
+        "the_readiness_is_all"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_name_s_bond_james_bond",
+      "name": "The name's Bond. James Bond",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "icebreaker",
+      "name": "Icebreaker",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Sống sót sau vụ rơi trực thăng (chương 1).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "from_malta_with_love",
+      "name": "From Malta with love",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành huấn luyện tân binh ở Malta.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shaken_not_stirred",
+      "name": "Shaken not stirred",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành nhiệm vụ đầu tiên ở hộp đêm.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "i_expect_you_to_die",
+      "name": "I expect you to die",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Sống sót qua vụ nổ khách sạn ở Slovakia.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "skyfall",
+      "name": "Skyfall",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Nhảy khỏi máy bay ở Slovakia.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "win_lose_or_die",
+      "name": "Win, lose or die",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thắng buổi đấu giá (luôn thắng).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "nobody_lives_forever",
+      "name": "Nobody lives forever",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tìm thấy thi thể của 009.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "trigger_mortis",
+      "name": "Trigger Mortis",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Thoát khỏi cuộc phục kích.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_hard_man_to_kill",
+      "name": "A hard man to kill",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Sống sót qua vụ ám sát.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "you_only_live_twice",
+      "name": "You only live twice",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ gã sát thủ.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "agent_under_fire",
+      "name": "Agent under fire",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trốn thoát bằng xe rác.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "all_time_high",
+      "name": "All time high",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đột nhập căn penthouse của Nicholas Webb.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "no_time_to_die",
+      "name": "No time to die",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Trốn thoát bằng trực thăng.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "double_or_die",
+      "name": "Double or die",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cứu Theresa Lorca.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "you_know_my_name",
+      "name": "You know my name",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ Damien Webb.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "solo",
+      "name": "Solo",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Rời MI6, trở thành điệp viên tự do.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_writing_is_on_the_wall",
+      "name": "The writing is on the wall",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Bắt được Isola.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "for_king_and_country",
+      "name": "For king and country",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Bảo vệ MI6 – phá đảo cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_world_is_not_enough",
+      "name": "The world is not enough",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ bưu thiếp.",
+      "tags": [],
+      "step": 1,
+      "counter": 10
+    },
+    {
+      "id": "for_your_eyes_only",
+      "name": "For your eyes only",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mở khóa mọi hồ sơ MI6 (Intel).",
+      "tags": [],
+      "step": 1,
+      "counter": 23
+    },
+    {
+      "id": "recovered_assets",
+      "name": "Recovered assets",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ kỷ vật (Memento).",
+      "tags": [],
+      "step": 1,
+      "counter": 14
+    },
+    {
+      "id": "casino_royale",
+      "name": "Casino Royale",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nhặt đủ lá bài.",
+      "tags": [],
+      "step": 1,
+      "counter": 36
+    },
+    {
+      "id": "a_legacy_of_spycraft",
+      "name": "A legacy of spycraft",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm tất cả vật phẩm di sản.",
+      "tags": [],
+      "step": 1,
+      "counter": 9
+    },
+    {
+      "id": "a_collector_s_habit",
+      "name": "A collector's habit",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm tất cả đồ sưu tầm.",
+      "tags": [
+        "grind"
+      ],
+      "step": 1,
+      "counter": 92,
+      "tip_vi": "Nên backup save lên PS Plus trước khi nhặt món cuối mỗi loại – trophy có thể nổ trễ."
+    },
+    {
+      "id": "soft_landing",
+      "name": "Soft landing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vật địch cùng rơi qua mép vực.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Giữ R2 vào địch đứng sát mép đến khi cả hai cùng rơi. Có chỗ dễ ở chương 5."
+    },
+    {
+      "id": "sleight_of_hand",
+      "name": "Sleight of hand",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn rơi vũ khí trên tay địch.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Bắn vào tay cầm súng khi địch đang ngắm (học ở huấn luyện chương 3)."
+    },
+    {
+      "id": "positively_shocking",
+      "name": "Positively shocking",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khiến địch bắn súng điện trúng đồng đội.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Giữ R2 kéo một tên vào đường bắn của tên cầm súng điện – phòng giặt chương 8."
+    },
+    {
+      "id": "short_fuse",
+      "name": "Short fuse",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn địch ngay lúc hắn đang ném lựu đạn.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chỗ dễ: phục kích chương 10, triển lãm Webb chương 11."
+    },
+    {
+      "id": "he_ll_live",
+      "name": "He'll live",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ gục địch bằng cách bắn vào chân.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Phát cuối cùng phải trúng chân."
+    },
+    {
+      "id": "firestarter",
+      "name": "Firestarter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đẩy địch vào bình chữa cháy.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Giữ R2 đẩy địch vào bình trên tường – phòng giặt chương 8."
+    },
+    {
+      "id": "damp_squib",
+      "name": "Damp squib",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hack lựu đạn trước khi nổ.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Giữ L1 mở Q-Watch nhắm vào lựu đạn vừa ném. Chỗ dễ: chương 10, 11."
+    },
+    {
+      "id": "disarming_personality",
+      "name": "Disarming personality",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tước vũ khí địch bằng tia laser.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Trang bị Laser Strap (từ chương 9), cần pin xanh, bắn địch đang ngắm."
+    },
+    {
+      "id": "always_have_an_exit_plan",
+      "name": "Always have an exit plan",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng gadget để thoát một cuộc đối đầu.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Khi bị chất vấn, giữ L1 và dùng gadget gây xao nhãng (mở ở chương 4)."
+    },
+    {
+      "id": "what_if",
+      "name": "What if…?",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một Operation trong TacSim.",
+      "tags": [
+        "online"
+      ],
+      "step": 2,
+      "tip_vi": "Mở sau cốt truyện, Operation đầu mất khoảng 3 phút."
+    },
+    {
+      "id": "a_change_of_pace",
+      "name": "A change of pace",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một Escalation trong TacSim.",
+      "tags": [
+        "online"
+      ],
+      "step": 2,
+      "tip_vi": "Escalation mở sau chương 6, khoảng 1 phút."
+    },
+    {
+      "id": "keep_moving_forward",
+      "name": "Keep moving forward",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đạt cấp độ thông hành 3.",
+      "tags": [
+        "online"
+      ],
+      "step": 2,
+      "counter": 3,
+      "tip_vi": "Kiếm XP trong TacSim; trophy có thể nổ trễ ở lần lên cấp sau."
+    },
+    {
+      "id": "the_readiness_is_all",
+      "name": "The readiness is all",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Vượt tầng 3 của một Escalation trong TacSim.",
+      "tags": [
+        "online"
+      ],
+      "step": 2,
+      "tip_vi": "Chơi tiếp cả 3 tầng của Escalation đầu tiên, mỗi tầng khoảng 1 phút."
+    }
+  ]
+}
