@@ -1,0 +1,705 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "mafia_old_country",
+    "title": "Mafia: The Old Country",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-08-08",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/mafia-the-old-country-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Mafia Old Country"
+    ]
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 18,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ vừa, 15–20 giờ. Chơi Hard ngay từ đầu để 1 lần là đủ. Có Chapter Replay và checkpoint để farm.",
+    "warnings_vi": [
+      "True Soldato: phải chơi cả game ở Hard từ đầu; không đổi độ khó ở chương cuối được.",
+      "Salvatore's Apprentice: không mở lại bằng Chapter Replay nếu trước đó đã nhặt giấy ghi mã két.",
+      "Chỉ có một autosave, không save tay, không NG+.",
+      "Cáo ở cửa hàng Pasquale có thể lỗi nếu mua khi có dưới 5000 tiền."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 10,
+      "bronze": 38,
+      "total": 51
+    },
+    "hidden_count": 16,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện ở Hard",
+      "note_vi": "Lấy trophy theo chương và sưu tầm trên đường.",
+      "trophies": [
+        "carusu",
+        "guest_of_honor",
+        "forza_san_celeste",
+        "the_family_business",
+        "a_trip_to_the_coast",
+        "this_thing_of_ours",
+        "lira_for_lira",
+        "everything_s_golden",
+        "the_rat",
+        "total_shutdown",
+        "no_more_running",
+        "neutral_ground",
+        "most_dutiful_soldier",
+        "everything_you_deserve",
+        "only_one_way_out",
+        "the_old_country",
+        "true_soldato",
+        "garden_rendezvous",
+        "salvatore_s_apprentice",
+        "fantasma",
+        "man_of_honor",
+        "fastest_man_in_sicily",
+        "full_steam_ahead",
+        "the_old_ways",
+        "trail_of_destruction",
+        "not_so_fast",
+        "silent_hunter",
+        "worthy_opponent",
+        "riding_in_style",
+        "protected"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Farm vũ khí",
+      "note_vi": "Chapter 11 + khởi động lại checkpoint để farm kill bằng vũ khí hiếm, lựu đạn, headshot.",
+      "trophies": [
+        "rare_weapons_expert_praecisione",
+        "rare_weapons_expert_lupara",
+        "rare_weapons_expert_pump_action",
+        "rare_weapons_expert_vendetti",
+        "rare_weapons_expert_modello",
+        "rare_weapons_expert_repeater",
+        "live_by_the_blade",
+        "bombas_away",
+        "secret_assassin",
+        "cold_blooded"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Free-Roam",
+      "note_vi": "Mở ở Ch.3: cáo, ảnh, Saints' Cards, báo cho The Collector.",
+      "trophies": [
+        "driving_in_style",
+        "bona_furtuna",
+        "read_all_about_it",
+        "vulpi_misteriusa",
+        "mystery_fox_domination",
+        "the_collector",
+        "good_as_new",
+        "the_finer_things",
+        "daredevil",
+        "getaway_driver"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Farm tiền ở Ch.7, mua đủ xe, nhảy xe 40 m, chạy 120 km/h.",
+      "trophies": [
+        "the_don"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "the_don",
+      "name": "The Don",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "carusu",
+      "name": "Carusu",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thoát khỏi hầm mỏ (Prologue).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "guest_of_honor",
+      "name": "Guest of Honor",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Đến ngôi nhà mới (Ch.1).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "forza_san_celeste",
+      "name": "Forza San Celeste",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thắng cuộc đua Palio (Ch.2).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_family_business",
+      "name": "The Family Business",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Học việc (Ch.3).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_trip_to_the_coast",
+      "name": "A Trip to the Coast",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Cứu Isabella (Ch.4).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "this_thing_of_ours",
+      "name": "This Thing of Ours",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Được kết nạp (Ch.5).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "lira_for_lira",
+      "name": "Lira for Lira",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giải thoát kẻ làm tiền giả (Ch.6).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "everything_s_golden",
+      "name": "Everything’s Golden",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Thắng cuộc đua (Ch.7).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_rat",
+      "name": "The Rat",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giết L'Ombra (Ch.8).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "total_shutdown",
+      "name": "Total Shutdown",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Tìm quản đốc (Ch.9).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "no_more_running",
+      "name": "No More Running",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giết kẻ thù truyền kiếp (Ch.10).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "neutral_ground",
+      "name": "Neutral Ground",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Mất người thầy (Ch.11).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "most_dutiful_soldier",
+      "name": "Most Dutiful Soldier",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Trả thù (Ch.12).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "everything_you_deserve",
+      "name": "Everything you Deserve",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Giết tàn quân Spadaro (Ch.13).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "only_one_way_out",
+      "name": "Only One Way Out",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Kết thúc cốt truyện (Ch.14).",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_old_country",
+      "name": "The Old Country",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành cốt truyện ở độ khó bất kỳ.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "true_soldato",
+      "name": "True Soldato",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả game ở Hard.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Chọn Hard từ đầu",
+        "how_to_avoid_vi": "Không thể chỉ chơi chương cuối ở Hard."
+      }
+    },
+    {
+      "id": "garden_rendezvous",
+      "name": "Garden Rendezvous",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp riêng Isabella (Ch.3).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "salvatore_s_apprentice",
+      "name": "Salvatore's Apprentice",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mở két mà không dùng giấy ghi mã (Ch.3).",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Ch.3",
+        "how_to_avoid_vi": "Đừng nhặt giấy ghi mã trước; Chapter Replay không cứu được nếu đã nhặt."
+      }
+    },
+    {
+      "id": "fantasma",
+      "name": "Fantasma",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vào biệt thự Ludovici mà không bị phát hiện (Ch.5).",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Có checkpoint."
+    },
+    {
+      "id": "man_of_honor",
+      "name": "Man of Honor",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bắn trượt khi Tino ra lệnh bắn (Ch.5 hoặc Ch.13).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "fastest_man_in_sicily",
+      "name": "Fastest Man in Sicily",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thắng cuộc đua dưới 8 phút (Ch.7).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "full_steam_ahead",
+      "name": "Full Steam Ahead",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Vượt đoàn tàu (Ch.7).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_old_ways",
+      "name": "The Old Ways",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đến văn phòng quản đốc không bị phát hiện (Ch.9).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "trail_of_destruction",
+      "name": "Trail of Destruction",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ 10 xe ở Tonnara (Ch.11).",
+      "tags": [],
+      "step": 1,
+      "counter": 10,
+      "tip_vi": "Ở Hard không tự mở, phải chủ động bắn xe."
+    },
+    {
+      "id": "not_so_fast",
+      "name": "Not So Fast",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giết Caccini trước khi tới Salt Flats (Ch.13).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "silent_hunter",
+      "name": "Silent Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giết Mazzone mà không bị phát hiện (Ch.13).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "worthy_opponent",
+      "name": "Worthy Opponent",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thắng Torrisi trong trận đấu dao không mất máu (Ch.14).",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Có checkpoint để thử lại."
+    },
+    {
+      "id": "rare_weapons_expert_praecisione",
+      "name": "Rare Weapons Expert: Praecisione",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 kill bằng Praecisione.",
+      "tags": [],
+      "step": 2,
+      "counter": 20,
+      "tip_vi": "Farm bằng khởi động lại checkpoint."
+    },
+    {
+      "id": "rare_weapons_expert_lupara",
+      "name": "Rare Weapons Expert: Lupara",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 kill bằng Lupara.",
+      "tags": [],
+      "step": 2,
+      "counter": 20,
+      "tip_vi": "Farm ở Ch.11."
+    },
+    {
+      "id": "rare_weapons_expert_pump_action",
+      "name": "Rare Weapons Expert: Pump-Action",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 kill bằng Pump-Action.",
+      "tags": [],
+      "step": 2,
+      "counter": 20,
+      "tip_vi": "Farm ở Ch.11."
+    },
+    {
+      "id": "rare_weapons_expert_vendetti",
+      "name": "Rare Weapons Expert: Vendetti",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 kill bằng Vendetti.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "rare_weapons_expert_modello",
+      "name": "Rare Weapons Expert: Modello",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 kill bằng Modello C96.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "rare_weapons_expert_repeater",
+      "name": "Rare Weapons Expert: Repeater",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 kill bằng Repeater.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "live_by_the_blade",
+      "name": "Live by the Blade",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mỗi loại dao dùng 5 đòn đặc biệt.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Farm ở Ch.5; không cần dao Stiletto."
+    },
+    {
+      "id": "bombas_away",
+      "name": "Bombas Away!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "10 kill bằng lựu đạn.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "secret_assassin",
+      "name": "Secret Assassin",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "20 lần hạ gục lén bằng dao.",
+      "tags": [],
+      "step": 2,
+      "counter": 20
+    },
+    {
+      "id": "cold_blooded",
+      "name": "Cold-Blooded",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "30 headshot.",
+      "tags": [],
+      "step": 2,
+      "counter": 30
+    },
+    {
+      "id": "driving_in_style",
+      "name": "Driving in Style",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua và trang bị một kiểu xe.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Free-Roam, 1000 tiền."
+    },
+    {
+      "id": "riding_in_style",
+      "name": "Riding in Style",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tùy chỉnh ngựa (từ Ch.4).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "protected",
+      "name": "Protected",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trang bị một bùa (charm).",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "bona_furtuna",
+      "name": "Bona Furtuna",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một đồng xu Trinacria.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Free-Roam."
+    },
+    {
+      "id": "read_all_about_it",
+      "name": "Read All About It",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một tờ báo.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "vulpi_misteriusa",
+      "name": "Vulpi Misteriusa",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tìm một Mystery Fox.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "mystery_fox_domination",
+      "name": "Mystery Fox Domination",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tìm tất cả Mystery Fox.",
+      "tags": [],
+      "step": 3,
+      "counter": 50,
+      "tip_vi": "Kẹt 49/50 thì kiểm tra lại cửa hàng Pasquale."
+    },
+    {
+      "id": "the_collector",
+      "name": "The Collector",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đủ 23 ảnh, 20 Saints' Cards, 50 báo, 50 cáo.",
+      "tags": [
+        "collectible"
+      ],
+      "step": 3
+    },
+    {
+      "id": "good_as_new",
+      "name": "Good as New",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Sửa xe hỏng bằng tay quay.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Free-Roam."
+    },
+    {
+      "id": "the_finer_things",
+      "name": "The Finer Things",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua đủ 7 xe bán được.",
+      "tags": [],
+      "step": 3,
+      "counter": 7,
+      "tip_vi": "Tốn 11.000 tiền; farm tiền ở Ch.7."
+    },
+    {
+      "id": "daredevil",
+      "name": "Daredevil",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bay xe xa hơn 40 m.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Free-Roam."
+    },
+    {
+      "id": "getaway_driver",
+      "name": "Getaway Driver",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Chạy 120 km/h trong 15 giây.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Free-Roam."
+    }
+  ]
+}

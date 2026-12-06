@@ -1,0 +1,790 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "mgs_delta",
+    "title": "Metal Gear Solid Delta: Snake Eater",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-08-28",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/metal-gear-solid-3-delta-snake-eater-ps5-remake-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "MGS Delta",
+      "MGS3 Remake",
+      "Snake Eater"
+    ]
+  },
+  "platinum": {
+    "difficulty": 5,
+    "hours_estimate": 22,
+    "min_playthroughs": 2,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Trung bình, 20–25 giờ, 2 lượt chơi. Lượt 1 Very Easy gom hết sưu tầm, lượt 2 Extreme lấy hạng FOXHOUND.",
+    "warnings_vi": [
+      "Rất nhiều trophy bỏ lỡ (khoảng 32) và không có free-roam sau cốt truyện: save tay thường xuyên.",
+      "FOXHOUND chỉ ở Extreme/European Extreme: 0 báo động, 0 giết, 0 continue, dưới 5 giờ.",
+      "Hai trophy chọn kiểu điều khiển (New Style / Legacy Style) lấy lúc bắt đầu game mới."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 5,
+      "silver": 4,
+      "bronze": 36,
+      "total": 46
+    },
+    "hidden_count": 10,
+    "difficulty_source": "tham_khao",
+    "has_missable": true,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Lượt 1 – Very Easy",
+      "note_vi": "Gom 64 Kerotan, 64 Ga-Ko, thức ăn, camo; hạ boss không giết; làm các trophy hành động nhỏ.",
+      "trophies": [
+        "young_gun",
+        "pain_relief",
+        "if_it_bleeds_we_can_kill_it",
+        "the_end",
+        "houston_we_had_a_problem",
+        "river_of_pain",
+        "grounded",
+        "shagadelic",
+        "the_patriot",
+        "like_a_boss",
+        "war_has_changed",
+        "paparazzo_snake",
+        "mama_said",
+        "tell_me_where_the_bomb_is",
+        "like_he_just_doesn_t_care",
+        "don_t_touch_the_sides",
+        "ocelot_always_gets_his_man",
+        "prince_charming",
+        "ugly_duckling",
+        "it_ain_t_easy_being_green",
+        "it_s_duck_season",
+        "ralph_called",
+        "can_i_keep_it",
+        "snake_eater",
+        "foodie",
+        "gastronome",
+        "a_good_man_is_hard_to_find",
+        "i_can_totally_see_you",
+        "a_snake_has_many_skins",
+        "time_paradox",
+        "taste_the_poison",
+        "cinephile",
+        "friendly_fire",
+        "serenity_now",
+        "beekeeper",
+        "just_because",
+        "mostly_dead",
+        "you_snooze_you_lose",
+        "the_early_end",
+        "mud_scientist",
+        "wax_on_wax_off",
+        "believe_it_or_not",
+        "peace_walker"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Lượt 2 – Extreme NG+",
+      "note_vi": "Lấy FOXHOUND: không báo động, không giết, không continue, dưới 5 giờ.",
+      "trophies": [
+        "old_snake_new_tricks",
+        "foxhound"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Trophy còn sót (Wax On, tsuchinoko, Mud Scientist...) rồi nhận Platinum.",
+      "trophies": [
+        "endless_battle"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "endless_battle",
+      "name": "Endless Battle",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "young_gun",
+      "name": "Young Gun",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Làm choáng Ocelot.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "pain_relief",
+      "name": "Pain Relief",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ The Pain.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "if_it_bleeds_we_can_kill_it",
+      "name": "If It Bleeds, We Can Kill It",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ The Fear.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_end",
+      "name": "The End",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ The End.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "houston_we_had_a_problem",
+      "name": "Houston, We HAD a Problem",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ The Fury.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "river_of_pain",
+      "name": "River of Pain",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ The Sorrow.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "grounded",
+      "name": "Grounded",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Volgin.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shagadelic",
+      "name": "Shagadelic",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ Shagohod.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_patriot",
+      "name": "The Patriot",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hạ The Boss.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "like_a_boss",
+      "name": "Like a Boss",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành game.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "war_has_changed",
+      "name": "War Has Changed",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt đầu game ở kiểu New Style.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chọn khi tạo game mới."
+    },
+    {
+      "id": "old_snake_new_tricks",
+      "name": "Old Snake, New Tricks",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt đầu game ở kiểu Legacy Style.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chọn khi tạo game mới (lượt 2)."
+    },
+    {
+      "id": "paparazzo_snake",
+      "name": "Paparazzo Snake",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng Photo Mode.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "mama_said",
+      "name": "Mama Said",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Quật lính bất tỉnh bằng CQC.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Làm sớm ở khu đầu."
+      }
+    },
+    {
+      "id": "tell_me_where_the_bomb_is",
+      "name": "Tell Me Where the Bomb Is",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tra hỏi lính bằng CQC.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Khóa CQC rồi tra hỏi."
+      }
+    },
+    {
+      "id": "like_he_just_doesn_t_care",
+      "name": "Like He Just Doesn't Care",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chĩa súng bắt lính giơ tay (hold up).",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Áp sát từ sau lưng."
+      }
+    },
+    {
+      "id": "don_t_touch_the_sides",
+      "name": "Don't Touch the Sides",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gắp đạn ra bằng dao.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Trong Cure, dùng dao sau cùng."
+      }
+    },
+    {
+      "id": "ocelot_always_gets_his_man",
+      "name": "Ocelot Always Gets His Man",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhìn thấy Ocelot ở cửa sổ sau trận The Boss.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Sau trận The Boss",
+        "how_to_avoid_vi": "Save tay trước trận The Boss."
+      }
+    },
+    {
+      "id": "prince_charming",
+      "name": "Prince Charming",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tấn công một Kerotan.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Bắn ếch xanh đầu tiên ở Dremuchij."
+      }
+    },
+    {
+      "id": "ugly_duckling",
+      "name": "Ugly Duckling",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tấn công một Ga-Ko.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Ở cùng khu với Kerotan."
+      }
+    },
+    {
+      "id": "it_ain_t_easy_being_green",
+      "name": "It Ain't Easy Being Green",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tấn công cả 64 Kerotan.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 64,
+      "missable": {
+        "deadline_vi": "Theo từng khu",
+        "how_to_avoid_vi": "Không quay lại được khu cũ sau khi đi tiếp."
+      }
+    },
+    {
+      "id": "it_s_duck_season",
+      "name": "It's Duck Season",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Tấn công cả 64 Ga-Ko.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 64,
+      "missable": {
+        "deadline_vi": "Theo từng khu",
+        "how_to_avoid_vi": "Vài con nằm trong đoạn lái xe ở Groznyj Grad."
+      }
+    },
+    {
+      "id": "ralph_called",
+      "name": "Ralph Called",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm Snake nôn.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Làm được ngay khi điều khiển Snake."
+      }
+    },
+    {
+      "id": "can_i_keep_it",
+      "name": "Can I Keep It?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt sống một con vật nhỏ.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Dùng súng gây mê."
+      }
+    },
+    {
+      "id": "snake_eater",
+      "name": "Snake Eater",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ăn một con rắn.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": ""
+      }
+    },
+    {
+      "id": "foodie",
+      "name": "Foodie",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ghi một món vào Food Collection.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Kiểm tra menu."
+      }
+    },
+    {
+      "id": "gastronome",
+      "name": "Gastronome",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đủ 100% Food Collection.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 48,
+      "missable": {
+        "deadline_vi": "Theo từng khu",
+        "how_to_avoid_vi": "Bắt/ăn đủ 48 loại; cũng mở EZ Gun."
+      }
+    },
+    {
+      "id": "a_good_man_is_hard_to_find",
+      "name": "A Good Man Is Hard to Find",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt camo index 100%.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Camo Moss từ The End."
+      }
+    },
+    {
+      "id": "i_can_totally_see_you",
+      "name": "I Can Totally See You",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt camo index 90%.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Camo Leaf nằm trong cỏ."
+      }
+    },
+    {
+      "id": "a_snake_has_many_skins",
+      "name": "A Snake Has Many Skins",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Có mọi camo và sơn mặt.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "counter": 84,
+      "missable": {
+        "deadline_vi": "Theo từng khu",
+        "how_to_avoid_vi": "59 camo + 25 sơn mặt; nhiều cái từ boss non-lethal."
+      }
+    },
+    {
+      "id": "time_paradox",
+      "name": "Time Paradox",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giết Ocelot sau cảnh với Sokolov.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Ngay sau cảnh",
+        "how_to_avoid_vi": "Save rồi tải lại sau khi lấy trophy."
+      }
+    },
+    {
+      "id": "taste_the_poison",
+      "name": "Taste the poison!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ném sinh vật độc vào địch.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Tải lại save sau đó."
+      }
+    },
+    {
+      "id": "cinephile",
+      "name": "Cinephile",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nghe Para-Medic nói chuyện phim sau khi save.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Gọi radio save nhiều lần."
+      }
+    },
+    {
+      "id": "friendly_fire",
+      "name": "Friendly Fire",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gọi hỏa lực yểm trợ.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Cần tần số tra hỏi được từ lính."
+      }
+    },
+    {
+      "id": "serenity_now",
+      "name": "Serenity Now",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gọi một tần số hồi máu.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": ""
+      }
+    },
+    {
+      "id": "beekeeper",
+      "name": "Beekeeper",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng ong tấn công địch.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Dolinovodno lần 2",
+        "how_to_avoid_vi": "Lấy tổ ong ở đó."
+      }
+    },
+    {
+      "id": "just_because",
+      "name": "Just Because",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cho nổ kho bằng TNT.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Bolshaya Past Base",
+        "how_to_avoid_vi": "TNT ở căn cứ."
+      }
+    },
+    {
+      "id": "mostly_dead",
+      "name": "Mostly Dead",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng viên Fake Death.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Rồi tự hồi sinh."
+      }
+    },
+    {
+      "id": "you_snooze_you_lose",
+      "name": "You Snooze, You Lose",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hold up The End để rơi vật phẩm.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận The End",
+        "how_to_avoid_vi": ""
+      }
+    },
+    {
+      "id": "the_early_end",
+      "name": "The Early End",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giết The End trước trận boss.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước trận The End",
+        "how_to_avoid_vi": "Cần súng SVD trước."
+      }
+    },
+    {
+      "id": "mud_scientist",
+      "name": "Mud Scientist",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Làm bẩn bộ đồ nhà khoa học.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Chyornyj Prud",
+        "how_to_avoid_vi": "Lăn trong bùn."
+      }
+    },
+    {
+      "id": "wax_on_wax_off",
+      "name": "Wax On, Wax Off",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đỡ cả hai kiểu CQC của The Boss.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trận The Boss",
+        "how_to_avoid_vi": ""
+      }
+    },
+    {
+      "id": "believe_it_or_not",
+      "name": "Believe It or Not",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bắt một con tsuchinoko.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Trước khi hết game",
+        "how_to_avoid_vi": "Đặt Mousetrap ở Graniny Gorki."
+      }
+    },
+    {
+      "id": "peace_walker",
+      "name": "PEACE WALKER",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành game không giết ai.",
+      "tags": [
+        "missable"
+      ],
+      "step": 1,
+      "missable": {
+        "deadline_vi": "Cả lượt chơi",
+        "how_to_avoid_vi": "Dùng súng gây mê, hạ boss non-lethal."
+      }
+    },
+    {
+      "id": "foxhound",
+      "name": "FOXHOUND",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Đạt hạng Foxhound.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Khó nhất: Extreme, 0 báo động, 0 giết, 0 continue, dưới 5 giờ."
+    }
+  ]
+}

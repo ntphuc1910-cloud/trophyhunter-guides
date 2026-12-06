@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "split_fiction",
+    "title": "Split Fiction",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-03-06",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/split-fiction-trophy-guide-roadmap/"
+    ],
+    "aliases": []
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 12,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ, khoảng 10–12 giờ, bắt buộc chơi 2 người (chung màn hình hoặc online). Hầu hết trophy bán bỏ lỡ theo chương, nhưng có Chapter Select nên lấy lại được.",
+    "warnings_vi": [
+      "Chỉ có một autosave, không save tay.",
+      "Người chơi bằng Friend Pass không nhận trophy.",
+      "Cold Potato khó nhất: lỡ một bom nổ là phải chơi lại cả side story Gameshow."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 8,
+      "silver": 5,
+      "bronze": 7,
+      "total": 21
+    },
+    "hidden_count": 1,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện theo chương",
+      "note_vi": "Lấy trophy trên đường đi, làm hết 12 side story.",
+      "trophies": [
+        "are_we_the_baddies",
+        "rose_s_best_friend",
+        "goin_whole_hog",
+        "huffing_and_puffing",
+        "robot_revolution",
+        "you_are_not_a_robot",
+        "a_friendly_push",
+        "cold_potato",
+        "one_bird_three_stones",
+        "potion_chef",
+        "chair_the_load",
+        "the_cake_is_not_a_lie",
+        "feed_me",
+        "bookworms",
+        "we_re_gonna_need_a_bigger_boat",
+        "snaaaaaaaaake",
+        "tazed_and_confused",
+        "locked_up",
+        "sisters_a_tale_of_two_besties",
+        "bff_s"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Chapter Select",
+      "note_vi": "Quay lại checkpoint để lấy trophy còn sót (Cold Potato, ghế băng, bí mật Cake).",
+      "trophies": [
+        "it_took_two"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "it_took_two",
+      "name": "It Took Two",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "are_we_the_baddies",
+      "name": "Are We the Baddies?",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá cây cầu bằng quả bóng.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.2, người chơi 2 đứng dưới cầu."
+    },
+    {
+      "id": "rose_s_best_friend",
+      "name": "Rose's Best Friend",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Nắm chân và tai con voi.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.2, người chơi 2."
+    },
+    {
+      "id": "goin_whole_hog",
+      "name": "Goin' Whole Hog",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đánh rắm vào con lợn lớn.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Side story Farmlife."
+    },
+    {
+      "id": "huffing_and_puffing",
+      "name": "Huffing and Puffing",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Phá ngôi nhà đá từ phía sau.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Side story Farmlife."
+    },
+    {
+      "id": "robot_revolution",
+      "name": "Robot Revolution",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Đánh con robot trong khách sạn.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.2 \"Big City Life\"."
+    },
+    {
+      "id": "you_are_not_a_robot",
+      "name": "You Are Not a Robot",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Qua CAPTCHA trên điện thoại trong một phút.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.2 \"Gravity Bike\"."
+    },
+    {
+      "id": "a_friendly_push",
+      "name": "A Friendly Push",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ở dạng quái vật, đẩy người chơi 2 đang đu xích đu.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.3 \"The Underlabs\"."
+    },
+    {
+      "id": "cold_potato",
+      "name": "Cold Potato",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Gameshow không để bom nổ lần nào.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Trophy khó nhất; lỗi là phải chơi lại cả side story."
+    },
+    {
+      "id": "one_bird_three_stones",
+      "name": "One Bird, Three Stones",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ném cả 3 quả cầu tuyết.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.3 \"Halls of Ice\"."
+    },
+    {
+      "id": "potion_chef",
+      "name": "Potion Chef",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Pha và uống mọi loại thuốc.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Side story Moon Market."
+    },
+    {
+      "id": "chair_the_load",
+      "name": "Chair the Load",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Biến người chơi 2 thành ghế và ngồi lên.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Moon Market; có thể phải thử 2–3 lần."
+    },
+    {
+      "id": "the_cake_is_not_a_lie",
+      "name": "The Cake is Not a Lie",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Tìm khu vực bí mật.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.4 \"Run and Gun\", nhảy tường."
+    },
+    {
+      "id": "feed_me",
+      "name": "Feed Me",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ăn một quả trên cây.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chỉ ở Ch.5 \"Water Temple\"."
+    },
+    {
+      "id": "bookworms",
+      "name": "Bookworms",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả 12 side story.",
+      "tags": [],
+      "step": 1,
+      "counter": 12
+    },
+    {
+      "id": "we_re_gonna_need_a_bigger_boat",
+      "name": "We're Gonna Need a Bigger Boat",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bơi tới chỗ bong bóng để gọi cá mập.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.6 \"Hydration Facility\"."
+    },
+    {
+      "id": "snaaaaaaaaake",
+      "name": "Snaaaaaaaaake",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Người chơi 2 trốn trong hộp, người chơi 1 bắn vào hộp.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.6 \"Prison Courtyard\"."
+    },
+    {
+      "id": "tazed_and_confused",
+      "name": "Tazed and Confused",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ gục người chơi 2 bằng ống sắt.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.6 \"Cell Blocks\"."
+    },
+    {
+      "id": "locked_up",
+      "name": "Locked Up",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhốt người chơi 2 vào lồng.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ch.6 \"Maximum Security\"."
+    },
+    {
+      "id": "sisters_a_tale_of_two_besties",
+      "name": "Sisters: A Tale Of Two Besties",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Ngồi nghỉ trên cả 6 ghế băng.",
+      "tags": [],
+      "step": 1,
+      "counter": 6,
+      "tip_vi": "Ghế băng chơi lại được bằng Chapter Select."
+    },
+    {
+      "id": "bff_s",
+      "name": "BFF's",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành cốt truyện.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Mở ở credits Ch.8 sau trận Final Showdown."
+    }
+  ]
+}

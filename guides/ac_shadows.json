@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "ac_shadows",
+    "title": "Assassin's Creed Shadows",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-03-20",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/assassins-creed-shadows-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "AC Shadows"
+    ]
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 55,
+    "min_playthroughs": 1,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ (3,5/10), khoảng 50 giờ nếu chỉ tập trung trophy (50–75 giờ đầy đủ), không có trophy bỏ lỡ, độ khó Story/Forgiving cũng được.",
+    "warnings_vi": [
+      "Mọi trophy chỉ mở khi đang kết nối mạng (máy chủ Ubisoft kiểm tra). Không cần PS Plus.",
+      "Scouting Mission cần TẮT Guided Exploration.",
+      "Đừng bán đồ Legendary: cần cho Better than a Bucket và Limitless."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 1,
+      "silver": 11,
+      "bronze": 43,
+      "total": 56
+    },
+    "hidden_count": 8,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": false
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "Đi cốt truyện, giữ mọi đồ Legendary, gom 5 Legendary Sumi-e theo mùa (35–50 giờ).",
+      "trophies": [
+        "epilogue",
+        "prologue",
+        "a_new_league_rises",
+        "an_oath_fulfilled",
+        "fall_of_the_shinbakufu",
+        "death_blossom",
+        "make_it_personal",
+        "better_than_a_bucket",
+        "sometimes",
+        "reeding_is_fundamental",
+        "just_your_shadow",
+        "hook_line_and_swinger",
+        "acrobatics",
+        "leap_of_fail",
+        "adept_shinobi",
+        "master_shinobi",
+        "giant_slayer",
+        "adept_samurai",
+        "master_samurai",
+        "this_is_japan_actually",
+        "a_rare_occurrence",
+        "sole_sanctum",
+        "pathfinder"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Nhiệm vụ phụ",
+      "note_vi": "Các nhiệm vụ phụ mở trophy: đồng minh, giải đấu, Twisted Tree, Seta River Killers.",
+      "trophies": [
+        "the_thief",
+        "the_toxin_master",
+        "the_eager_assassin",
+        "the_ronin",
+        "the_warrior_monk",
+        "the_sharpshooter",
+        "build_your_league",
+        "front_of_the_pack",
+        "in_case_of_trouble",
+        "suture_self",
+        "unseen",
+        "unstoppable",
+        "overdesign_iii",
+        "final_hearing",
+        "adventurer",
+        "mortal_reminder",
+        "test_your_might",
+        "chase_the_morning",
+        "against_wood_and_stone",
+        "everybody_benefits",
+        "happy_place",
+        "scouting_mission",
+        "would_you_kindly",
+        "made_you_look"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Sưu tầm",
+      "note_vi": "Sumi-e, 22 Kuji-kiri, 1 Kata, 1 Kofun, Knowledge Rank 6.",
+      "trophies": [
+        "art_of_ninjutsu",
+        "art_of_kenjutsu",
+        "limitless",
+        "kofun_raider",
+        "good_form",
+        "zen_master",
+        "collector",
+        "critical_hit"
+      ]
+    },
+    {
+      "id": 4,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Trophy lẻ còn lại; trophy không mở thì khởi động lại và tải save.",
+      "trophies": [
+        "assassin_s_creed_shadows"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "assassin_s_creed_shadows",
+      "name": "Assassin's Creed Shadows",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 4
+    },
+    {
+      "id": "epilogue",
+      "name": "Epilogue",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành phần kết.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Nhiệm vụ \"Out of the Shadows\"."
+    },
+    {
+      "id": "prologue",
+      "name": "Prologue",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành phần mở đầu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_new_league_rises",
+      "name": "A New League Rises",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 1.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "an_oath_fulfilled",
+      "name": "An Oath Fulfilled",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 2.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Nhận \"Requiem for Rokkaku\"."
+    },
+    {
+      "id": "fall_of_the_shinbakufu",
+      "name": "Fall of the Shinbakufu",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Act 3.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Xong chuỗi nhiệm vụ của Junjiro."
+    },
+    {
+      "id": "death_blossom",
+      "name": "Death Blossom",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ cả 12 thành viên Shinbakufu.",
+      "tags": [],
+      "step": 1,
+      "counter": 12
+    },
+    {
+      "id": "the_thief",
+      "name": "The Thief",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp Gennojo.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Chuỗi \"Missing Missive\"."
+    },
+    {
+      "id": "the_toxin_master",
+      "name": "The Toxin Master",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp Oni-yuri.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ \"Sweet Lies\"."
+    },
+    {
+      "id": "the_eager_assassin",
+      "name": "The Eager Assassin",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp Yagoro.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ \"A Blade in the Dark\"."
+    },
+    {
+      "id": "the_ronin",
+      "name": "The Ronin",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp Ibuki.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ \"Ambush Interrupted\"."
+    },
+    {
+      "id": "the_warrior_monk",
+      "name": "The Warrior Monk",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp Yaya.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ \"The Fatherless Monk\"."
+    },
+    {
+      "id": "the_sharpshooter",
+      "name": "The Sharpshooter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Gặp Katsuhime.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ \"Against the Koga-ryu\"."
+    },
+    {
+      "id": "build_your_league",
+      "name": "Build Your League",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Chiêu mộ đồng minh đầu tiên.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ trên bảng The League."
+    },
+    {
+      "id": "front_of_the_pack",
+      "name": "Front of the Pack",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Huấn luyện tối đa một đồng minh.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Dojo cấp 3."
+    },
+    {
+      "id": "art_of_ninjutsu",
+      "name": "Art of Ninjutsu",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua mọi kỹ năng Shinobi của Naoe.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần Knowledge Rank 6."
+    },
+    {
+      "id": "art_of_kenjutsu",
+      "name": "Art of Kenjutsu",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua mọi kỹ năng Samurai của Yasuke.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Cần Knowledge Rank 6."
+    },
+    {
+      "id": "make_it_personal",
+      "name": "Make it Personal",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Khắc (engrave) một vũ khí.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lò rèn cấp 2."
+    },
+    {
+      "id": "better_than_a_bucket",
+      "name": "Better than a Bucket",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trang bị Legendary ở 5 ô trên một nhân vật.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đừng bán đồ Legendary."
+    },
+    {
+      "id": "limitless",
+      "name": "Limitless",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mỗi loại vũ khí có một món Legendary, cho cả hai nhân vật.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Đừng bán đồ Legendary."
+    },
+    {
+      "id": "in_case_of_trouble",
+      "name": "In Case of Trouble",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa Tools, Teppo và Bow.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Vài kỹ năng cần nhiệm vụ phụ."
+    },
+    {
+      "id": "suture_self",
+      "name": "Suture Self",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa khẩu phần (rations).",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Zashiki, Tea Room, 16 món ăn."
+    },
+    {
+      "id": "sometimes",
+      "name": "Sometimes",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Lộn người khi tiếp đất.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Naoe, kỹ năng Igan Roll."
+    },
+    {
+      "id": "reeding_is_fundamental",
+      "name": "Reeding is Fundamental",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Trốn dưới nước bằng ống sậy.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Naoe; không làm được vào mùa đông."
+    },
+    {
+      "id": "just_your_shadow",
+      "name": "Just Your Shadow",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng chuông đánh lạc hướng một địch 3 lần.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Naoe."
+    },
+    {
+      "id": "hook_line_and_swinger",
+      "name": "Hook, Line, and Swinger",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đu từ móc này sang móc khác khi đang trên không.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Old Kofun, Izumi Coast."
+    },
+    {
+      "id": "acrobatics",
+      "name": "Acrobatics",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Leap of faith từ cú đu móc.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đống rơm gần Amagasaki Castle."
+    },
+    {
+      "id": "leap_of_fail",
+      "name": "Leap of Fail",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Leap of faith bằng Yasuke.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Sau Act 1."
+    },
+    {
+      "id": "adept_shinobi",
+      "name": "Adept Shinobi",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Ám sát lần đầu.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "master_shinobi",
+      "name": "Master Shinobi",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Ám sát xuyên qua cửa giấy shoji.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Naoe; Katano Castle."
+    },
+    {
+      "id": "unseen",
+      "name": "Unseen",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "5 lần ám sát liên tiếp không bị phát hiện.",
+      "tags": [],
+      "step": 2,
+      "counter": 5,
+      "tip_vi": "Chế độ stealth Forgiving giúp dễ hơn."
+    },
+    {
+      "id": "giant_slayer",
+      "name": "Giant Slayer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hạ một lính khổng lồ (guardian) chỉ bằng một đòn.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Chuông báo động ở Katano Castle."
+    },
+    {
+      "id": "adept_samurai",
+      "name": "Adept Samurai",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Dùng Finisher lần đầu bằng Yasuke.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "master_samurai",
+      "name": "Master Samurai",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đỡ (parry) một mũi tên.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Yasuke; bấm L1 khi thấy ánh lóe."
+    },
+    {
+      "id": "unstoppable",
+      "name": "Unstoppable",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Dùng Finisher sau Samurai Stand.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ Nobutsuna's Students."
+    },
+    {
+      "id": "this_is_japan_actually",
+      "name": "This is Japan, Actually",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đá địch rơi từ chỗ cao.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Mount Koya."
+    },
+    {
+      "id": "overdesign_iii",
+      "name": "Overdesign III",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Finisher lên địch đang trúng độc và choáng.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Vũ khí gây choáng và độc."
+    },
+    {
+      "id": "final_hearing",
+      "name": "Final Hearing",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tra vũ khí vào vỏ ngay sau khi giết bằng chảy máu.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Vũ khí gây chảy máu của Yasuke."
+    },
+    {
+      "id": "adventurer",
+      "name": "Adventurer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắn vào đầu gối địch.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Yasuke, cung từ Act 2."
+    },
+    {
+      "id": "mortal_reminder",
+      "name": "Mortal Reminder",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành bảng mục tiêu Twisted Tree.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "test_your_might",
+      "name": "Test Your Might",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ đối thủ cuối của giải đấu.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nhiệm vụ The Tournament."
+    },
+    {
+      "id": "kofun_raider",
+      "name": "Kofun Raider",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một kofun.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Old Kofun."
+    },
+    {
+      "id": "good_form",
+      "name": "Good Form",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một kata.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "zen_master",
+      "name": "Zen Master",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Kuji-kiri.",
+      "tags": [],
+      "step": 3,
+      "counter": 22
+    },
+    {
+      "id": "a_rare_occurrence",
+      "name": "A Rare Occurrence",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Legendary Sumi-e.",
+      "tags": [],
+      "step": 1,
+      "counter": 5,
+      "tip_vi": "Mỗi bức cần đúng mùa."
+    },
+    {
+      "id": "collector",
+      "name": "Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành bộ Tea Bowls of Rikyu.",
+      "tags": [],
+      "step": 3,
+      "counter": 7
+    },
+    {
+      "id": "sole_sanctum",
+      "name": "Sole Sanctum",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Mở khóa Hideout.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "chase_the_morning",
+      "name": "Chase the Morning",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Treo một bức sumi-e trong Hideout.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Tòa nhà Study."
+    },
+    {
+      "id": "against_wood_and_stone",
+      "name": "Against Wood and Stone",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nâng tối đa một công trình Hideout.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Nâng cấp 3."
+    },
+    {
+      "id": "everybody_benefits",
+      "name": "Everybody Benefits!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nhận nuôi một con vật.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Menu xây dựng Hideout."
+    },
+    {
+      "id": "happy_place",
+      "name": "Happy Place",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đồng bộ điểm ngắm cao nhất.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Núi ở Yamato."
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đến cả 9 tỉnh chính.",
+      "tags": [],
+      "step": 1,
+      "counter": 9
+    },
+    {
+      "id": "scouting_mission",
+      "name": "Scouting Mission",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dùng trinh sát để tìm nhiệm vụ.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "TẮT Guided Exploration."
+    },
+    {
+      "id": "would_you_kindly",
+      "name": "Would You Kindly?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một hợp đồng ở mỗi tỉnh.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Mua một Kakurega ở mỗi tỉnh."
+    },
+    {
+      "id": "made_you_look",
+      "name": "Made You Look!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vào hang bí mật sau thác nước.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Khu Hideout, Lost Hills."
+    },
+    {
+      "id": "critical_hit",
+      "name": "Critical Hit!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Seta River Killers.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Thêm ở bản vá 1.008.068, miễn phí."
+    }
+  ]
+}

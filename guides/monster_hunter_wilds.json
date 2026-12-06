@@ -1,0 +1,693 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "monster_hunter_wilds",
+    "title": "Monster Hunter Wilds",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-02-28",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/monster-hunter-wilds-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "MH Wilds",
+      "Monster Hunter Wilds"
+    ]
+  },
+  "platinum": {
+    "difficulty": 4,
+    "hours_estimate": 90,
+    "min_playthroughs": 1,
+    "online_required": true,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ vừa, 75–100 giờ, không có trophy bỏ lỡ. Phần mất thời gian là săn vương miện (crown) và trophy online.",
+    "warnings_vi": [
+      "5 trophy cần online (chơi nhiều người, xem hồ sơ thợ săn, follow người chơi).",
+      "Sau cốt truyện vẫn đi tự do nhưng không chơi lại được nhiệm vụ."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 2,
+      "silver": 11,
+      "bronze": 36,
+      "total": 50
+    },
+    "hidden_count": 8,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện",
+      "note_vi": "6 chương tới HR 40, làm nhiệm vụ phụ trên đường.",
+      "trophies": [
+        "windward_lands",
+        "shadow_in_the_downpour",
+        "guardians_of_the_forge",
+        "bringer_of_harmony",
+        "new_ecosystems",
+        "a_bitter_environment",
+        "beyond_the_black_wings",
+        "one_corner_of_the_world",
+        "let_the_investigations_begin",
+        "the_hunt_is_on",
+        "a_step_toward_mutual_understanding",
+        "angling_for_a_bite",
+        "mmm_so_tasty",
+        "was_it_a_meal_to_remember",
+        "the_bigger_they_are",
+        "hunter_assassin",
+        "hit_em_where_it_hurts",
+        "campmaster",
+        "glamper",
+        "ride_or_die_companion"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Săn vương miện",
+      "note_vi": "Dùng ống nhòm xem kích cỡ, lưu và đổi investigation, tải lại save để gặp con đúng cỡ.",
+      "trophies": [
+        "a_prize_held_high",
+        "i_caught_a_shooting_star",
+        "monster_squid_hunter",
+        "miniature_crown",
+        "miniature_crown_collector",
+        "miniature_crown_master",
+        "giant_crown",
+        "giant_crown_collector",
+        "giant_crown_master"
+      ]
+    },
+    {
+      "id": 3,
+      "title_vi": "Dọn dẹp",
+      "note_vi": "Nhiệm vụ phụ, endemic, HR 100, multiplayer, Palico, bắt sống, săn apex.",
+      "trophies": [
+        "eastward_wings",
+        "a_true_hunter_is_never_satisfied",
+        "east_to_west_a_hunter_never_rests",
+        "a_fish_ionado",
+        "a_keen_eyed_observation",
+        "established_hunter",
+        "impregnable_defense",
+        "power_is_everything",
+        "someone_worth_following",
+        "a_legacy_restored",
+        "bourgeois_hunter",
+        "explorer_of_the_eastlands",
+        "monster_ph_d",
+        "seasoned_hunter",
+        "capture_pro",
+        "monster_slayer",
+        "top_of_the_food_chain",
+        "hunters_united",
+        "hunters_united_forever",
+        "gossip_hunter",
+        "newly_forged_bonds"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "eastward_wings",
+      "name": "Eastward Wings",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 3
+    },
+    {
+      "id": "windward_lands",
+      "name": "Windward Lands",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành The Desert Trotters.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "shadow_in_the_downpour",
+      "name": "Shadow in the Downpour",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Beyond the Deluge.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "guardians_of_the_forge",
+      "name": "Guardians of the Forge",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Long-forgotten Flame.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "bringer_of_harmony",
+      "name": "Bringer of Harmony",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành nhiệm vụ Monster Hunter.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "new_ecosystems",
+      "name": "New Ecosystems",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành New Ecosystems.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "a_bitter_environment",
+      "name": "A Bitter Environment",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Wyvern Sparks and Rose Thorns.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Cần HR 20."
+    },
+    {
+      "id": "beyond_the_black_wings",
+      "name": "Beyond the Black Wings",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành A World Turned Upside Down.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Cần HR 33."
+    },
+    {
+      "id": "one_corner_of_the_world",
+      "name": "One Corner of the World",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hoàn thành What Lies Ahead.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Cần HR 40."
+    },
+    {
+      "id": "a_true_hunter_is_never_satisfied",
+      "name": "A True Hunter Is Never Satisfied",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 50 nhiệm vụ.",
+      "tags": [],
+      "step": 3,
+      "counter": 50
+    },
+    {
+      "id": "let_the_investigations_begin",
+      "name": "Let the Investigations Begin!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một investigation.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lưu một con quái từ bản đồ."
+    },
+    {
+      "id": "the_hunt_is_on",
+      "name": "The Hunt Is On!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một Field Survey.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "a_step_toward_mutual_understanding",
+      "name": "A Step Toward Mutual Understanding",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một nhiệm vụ phụ.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "east_to_west_a_hunter_never_rests",
+      "name": "East to West, A Hunter Never Rests",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 30 nhiệm vụ phụ khác nhau.",
+      "tags": [],
+      "step": 3,
+      "counter": 30,
+      "tip_vi": "Một số cần bắt sống đặc biệt."
+    },
+    {
+      "id": "angling_for_a_bite",
+      "name": "Angling for a Bite",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Câu được cá một lần.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Mở qua nhiệm vụ của Kanya."
+    },
+    {
+      "id": "mmm_so_tasty",
+      "name": "Mmm, So Tasty!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nướng một miếng bít tết chín vừa (well-done).",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Canh đúng lúc bấm nút."
+    },
+    {
+      "id": "was_it_a_meal_to_remember",
+      "name": "Was It a Meal to Remember?",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Nấu một bữa trên vỉ nướng.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "the_bigger_they_are",
+      "name": "The Bigger They Are…",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Cưỡi lên một quái lớn.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Nhảy từ Seikret lên lưng quái."
+    },
+    {
+      "id": "hunter_assassin",
+      "name": "Hunter-Assassin",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đánh lén thành công.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Ngồi xuống hoặc dùng Ghillie Mantle."
+    },
+    {
+      "id": "hit_em_where_it_hurts",
+      "name": "Hit 'Em Where It Hurts!",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "50 đòn trúng vết thương ở Focus Mode.",
+      "tags": [],
+      "step": 1,
+      "counter": 50
+    },
+    {
+      "id": "a_prize_held_high",
+      "name": "A Prize Held High",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bắt một con Curioshell Crab.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Có ở mọi bản đồ."
+    },
+    {
+      "id": "i_caught_a_shooting_star",
+      "name": "I Caught a Shooting Star!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bắt Sandstar.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Ban đêm ở Windward Plains, tùy may mắn."
+    },
+    {
+      "id": "monster_squid_hunter",
+      "name": "Monster (Squid) Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Bắt một con Goliath Squid.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần mồi Tentacle Jig của Kanya và lúc mưa (Downpour)."
+    },
+    {
+      "id": "a_fish_ionado",
+      "name": "A-fish-ionado",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Câu 30 con cá lớn (Whopper).",
+      "tags": [],
+      "step": 3,
+      "counter": 30,
+      "tip_vi": "Dùng đúng mồi cho từng loại."
+    },
+    {
+      "id": "campmaster",
+      "name": "Campmaster",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Dựng 10 trại dã chiến.",
+      "tags": [],
+      "step": 1,
+      "counter": 10
+    },
+    {
+      "id": "glamper",
+      "name": "Glamper",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tùy chỉnh một trại dã chiến.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đổi màu trại ở Support Desk."
+    },
+    {
+      "id": "a_keen_eyed_observation",
+      "name": "A Keen-eyed Observation",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Thấy một vương miện vàng lớn bằng ống nhòm.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Nhìn từ khoảng 50 m."
+    },
+    {
+      "id": "ride_or_die_companion",
+      "name": "Ride-or-die Companion",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Tùy chỉnh Seikret.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Lều > Appearance Menu."
+    },
+    {
+      "id": "established_hunter",
+      "name": "Established Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Đạt Hunter Rank 100.",
+      "tags": [],
+      "step": 3,
+      "counter": 100,
+      "tip_vi": "Làm các nhiệm vụ kiểm tra tiến độ."
+    },
+    {
+      "id": "impregnable_defense",
+      "name": "Impregnable Defense",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Rèn 5 bộ giáp Rarity 7 trở lên.",
+      "tags": [],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "power_is_everything",
+      "name": "Power Is Everything",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Rèn 5 vũ khí Rarity 7 trở lên.",
+      "tags": [],
+      "step": 3,
+      "counter": 5
+    },
+    {
+      "id": "someone_worth_following",
+      "name": "Someone Worth Following",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 100 nhiệm vụ cùng Palico.",
+      "tags": [],
+      "step": 3,
+      "counter": 100,
+      "tip_vi": "Đừng bắn pháo SOS."
+    },
+    {
+      "id": "a_legacy_restored",
+      "name": "A Legacy Restored",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Có một vũ khí Artian Rarity 8.",
+      "tags": [],
+      "step": 3,
+      "tip_vi": "Linh kiện Rarity 8 từ quái Tempered."
+    },
+    {
+      "id": "bourgeois_hunter",
+      "name": "Bourgeois Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Giữ 1.000.000 zenny.",
+      "tags": [],
+      "step": 3,
+      "counter": 1000000,
+      "tip_vi": "Bán đồ trong lều."
+    },
+    {
+      "id": "explorer_of_the_eastlands",
+      "name": "Explorer of the Eastlands",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có 10 loại vật phẩm đặc biệt Rarity 6.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 3,
+      "counter": 10,
+      "glitch_vi": "Có báo vài món xuất hiện thất thường."
+    },
+    {
+      "id": "monster_ph_d",
+      "name": "Monster Ph.D.",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hạ đủ 29 loại quái lớn.",
+      "tags": [],
+      "step": 3,
+      "counter": 29
+    },
+    {
+      "id": "seasoned_hunter",
+      "name": "Seasoned Hunter",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Săn 50 quái Tempered.",
+      "tags": [],
+      "step": 3,
+      "counter": 50,
+      "tip_vi": "Mở sau Chương 4-3."
+    },
+    {
+      "id": "miniature_crown",
+      "name": "Miniature Crown",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có một vương miện nhỏ trong Hunting Log.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "miniature_crown_collector",
+      "name": "Miniature Crown Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vương miện nhỏ cho 10 loại quái trở lên.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "miniature_crown_master",
+      "name": "Miniature Crown Master",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Vương miện nhỏ cho nhiều loại quái.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "giant_crown",
+      "name": "Giant Crown",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Có vương miện bạc trở lên trong Hunting Log.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "giant_crown_collector",
+      "name": "Giant Crown Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Vương miện vàng cho 10 loại quái trở lên.",
+      "tags": [],
+      "step": 2,
+      "counter": 10
+    },
+    {
+      "id": "giant_crown_master",
+      "name": "Giant Crown Master",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Vương miện vàng cho nhiều loại quái.",
+      "tags": [
+        "grind"
+      ],
+      "step": 2
+    },
+    {
+      "id": "capture_pro",
+      "name": "Capture Pro",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Bắt sống 50 quái.",
+      "tags": [],
+      "step": 3,
+      "counter": 50,
+      "tip_vi": "Bẫy + Tranq Bomb."
+    },
+    {
+      "id": "monster_slayer",
+      "name": "Monster Slayer",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Săn 100 quái lớn.",
+      "tags": [],
+      "step": 3,
+      "counter": 100,
+      "tip_vi": "Giết hay bắt sống đều tính."
+    },
+    {
+      "id": "top_of_the_food_chain",
+      "name": "Top of the Food Chain",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Săn 50 quái apex.",
+      "tags": [],
+      "step": 3,
+      "counter": 50,
+      "tip_vi": "Chỉ 4 loại apex được tính."
+    },
+    {
+      "id": "hunters_united",
+      "name": "Hunters United",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành một nhiệm vụ nhiều người.",
+      "tags": [
+        "online"
+      ],
+      "step": 3
+    },
+    {
+      "id": "hunters_united_forever",
+      "name": "Hunters United Forever",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Hoàn thành 100 nhiệm vụ nhiều người.",
+      "tags": [
+        "online",
+        "grind"
+      ],
+      "step": 3,
+      "counter": 100,
+      "tip_vi": "Người giúp qua SOS phải là người chơi thật."
+    },
+    {
+      "id": "gossip_hunter",
+      "name": "Gossip Hunter",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Xem 30 hồ sơ thợ săn.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "counter": 30
+    },
+    {
+      "id": "newly_forged_bonds",
+      "name": "Newly Forged Bonds",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Follow một người chơi khác.",
+      "tags": [
+        "online"
+      ],
+      "step": 3,
+      "tip_vi": "Từ Member List."
+    }
+  ]
+}

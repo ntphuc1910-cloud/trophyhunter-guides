@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:04:50Z",
+  "updated_at": "2026-12-06T08:07:50Z",
   "games": [
     {
       "id": "007_first_light",
@@ -28,6 +28,34 @@
       "np_communication_id": null,
       "aliases": [
         "James Bond 007 First Light"
+      ]
+    },
+    {
+      "id": "ac_shadows",
+      "title": "Assassin's Creed Shadows",
+      "file": "guides/ac_shadows.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-03-20",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 1,
+        "silver": 11,
+        "bronze": 43,
+        "total": 56
+      },
+      "difficulty": 4,
+      "hours_estimate": 55,
+      "has_missable": false,
+      "online_required": true,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "AC Shadows"
       ]
     },
     {
@@ -367,6 +395,34 @@
       "aliases": [
         "Demon's Souls Remake",
         "Demon's Souls PS5"
+      ]
+    },
+    {
+      "id": "doom_dark_ages",
+      "title": "DOOM: The Dark Ages",
+      "file": "guides/doom_dark_ages.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-05-15",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 5,
+        "silver": 12,
+        "bronze": 11,
+        "total": 29
+      },
+      "difficulty": 3,
+      "hours_estimate": 20,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Doom Dark Ages"
       ]
     },
     {
@@ -751,6 +807,34 @@
       ]
     },
     {
+      "id": "mafia_old_country",
+      "title": "Mafia: The Old Country",
+      "file": "guides/mafia_old_country.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-08-08",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 10,
+        "bronze": 38,
+        "total": 51
+      },
+      "difficulty": 4,
+      "hours_estimate": 18,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "Mafia Old Country"
+      ]
+    },
+    {
       "id": "marvels_spider_man_2",
       "title": "Marvel's Spider-Man 2",
       "file": "guides/marvels_spider_man_2.json",
@@ -835,6 +919,65 @@
       "np_communication_id": null,
       "aliases": [
         "Wolverine"
+      ]
+    },
+    {
+      "id": "mgs_delta",
+      "title": "Metal Gear Solid Delta: Snake Eater",
+      "file": "guides/mgs_delta.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-08-28",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 5,
+        "silver": 4,
+        "bronze": 36,
+        "total": 46
+      },
+      "difficulty": 5,
+      "hours_estimate": 22,
+      "has_missable": true,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "MGS Delta",
+        "MGS3 Remake",
+        "Snake Eater"
+      ]
+    },
+    {
+      "id": "monster_hunter_wilds",
+      "title": "Monster Hunter Wilds",
+      "file": "guides/monster_hunter_wilds.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-02-28",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 2,
+        "silver": 11,
+        "bronze": 36,
+        "total": 50
+      },
+      "difficulty": 4,
+      "hours_estimate": 90,
+      "has_missable": false,
+      "online_required": true,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": [
+        "MH Wilds",
+        "Monster Hunter Wilds"
       ]
     },
     {
@@ -1145,6 +1288,32 @@
       "aliases": [
         "SILENT HILL f"
       ]
+    },
+    {
+      "id": "split_fiction",
+      "title": "Split Fiction",
+      "file": "guides/split_fiction.json",
+      "platforms": [
+        "PS5"
+      ],
+      "release_date": "2025-03-06",
+      "guide_version": "0.1",
+      "updated_at": "2026-12-05",
+      "trophy_count": {
+        "platinum": 1,
+        "gold": 8,
+        "silver": 5,
+        "bronze": 7,
+        "total": 21
+      },
+      "difficulty": 3,
+      "hours_estimate": 12,
+      "has_missable": false,
+      "online_required": false,
+      "verified": false,
+      "ai_generated": false,
+      "np_communication_id": null,
+      "aliases": []
     },
     {
       "id": "stellar_blade",

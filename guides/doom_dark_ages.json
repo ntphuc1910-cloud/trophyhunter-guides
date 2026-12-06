@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "game": {
+    "id": "doom_dark_ages",
+    "title": "DOOM: The Dark Ages",
+    "platforms": [
+      "PS5"
+    ],
+    "np_communication_id": null,
+    "release_date": "2025-05-15",
+    "guide_version": "0.1",
+    "updated_at": "2026-12-05",
+    "authors": [
+      "Trophy Hunter VN"
+    ],
+    "verified": false,
+    "references": [
+      "https://www.powerpyx.com/doom-the-dark-ages-trophy-guide-roadmap/"
+    ],
+    "aliases": [
+      "Doom Dark Ages"
+    ]
+  },
+  "platinum": {
+    "difficulty": 3,
+    "hours_estimate": 20,
+    "min_playthroughs": 1,
+    "online_required": false,
+    "difficulty_setting_required": false,
+    "summary_vi": "Dễ (2,5/10), khoảng 20 giờ. Không có trophy bỏ lỡ nhờ Chapter Select; độ khó không ảnh hưởng trophy.",
+    "warnings_vi": [
+      "Không save tay, chỉ một autosave.",
+      "Đừng khởi động lại checkpoint ngay sau khi nhặt Demonic Essence (dễ mất).",
+      "Berserker và Essentially Unstoppable có báo lỗi không mở; nên sao lưu save."
+    ],
+    "trophy_count": {
+      "platinum": 1,
+      "gold": 5,
+      "silver": 12,
+      "bronze": 11,
+      "total": 29
+    },
+    "hidden_count": 11,
+    "difficulty_source": "tham_khao",
+    "has_missable": false,
+    "has_glitch": true
+  },
+  "tags": {
+    "missable": {
+      "label_vi": "Có thể bỏ lỡ",
+      "icon": "warning",
+      "color": "#E5484D"
+    },
+    "glitch": {
+      "label_vi": "Có thể lỗi",
+      "icon": "bug",
+      "color": "#F5A524"
+    },
+    "online": {
+      "label_vi": "Cần online",
+      "icon": "globe",
+      "color": "#3E8EF7"
+    },
+    "story": {
+      "label_vi": "Cốt truyện",
+      "icon": "book",
+      "color": "#8E8E93"
+    },
+    "grind": {
+      "label_vi": "Cày dài",
+      "icon": "clock",
+      "color": "#A35CF5"
+    },
+    "partner": {
+      "label_vi": "Cần bạn đồng hành",
+      "icon": "people",
+      "color": "#30A46C"
+    },
+    "unconfirmed": {
+      "label_vi": "Chưa xác minh",
+      "icon": "help",
+      "color": "#6E6E73"
+    },
+    "difficulty": {
+      "label_vi": "Theo độ khó",
+      "icon": "skull",
+      "color": "#D6409F"
+    }
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title_vi": "Cốt truyện 100%",
+      "note_vi": "Mỗi chương đạt 100% (sưu tầm + 48 Mission Challenge), khoảng 20 giờ.",
+      "trophies": [
+        "a_dark_beginning",
+        "supersized_brawl",
+        "bringing_the_house_down",
+        "jailbreak",
+        "too_angry_to_die",
+        "argent_return",
+        "the_only_thing_they_fear",
+        "game_complete",
+        "vagary_down",
+        "agaddon_champion_down",
+        "komodo_champion_down",
+        "upgraded",
+        "gimme_that",
+        "ancestral_blessing",
+        "shield_adept",
+        "powerful_investment",
+        "melee_expert",
+        "berserker",
+        "essential_upgrade",
+        "essential_ammo",
+        "essential_armor",
+        "essential_health",
+        "essentially_unstoppable",
+        "challenge_completed",
+        "toy_collector",
+        "lore_nerd"
+      ]
+    },
+    {
+      "id": 2,
+      "title_vi": "Mastery vũ khí",
+      "note_vi": "Farm 11 Mastery Challenge, tốt nhất ở trận đầu Ch.20 (khoảng 2 giờ).",
+      "trophies": [
+        "trophy_master",
+        "fully_loaded",
+        "gunpletionist"
+      ]
+    }
+  ],
+  "trophies": [
+    {
+      "id": "trophy_master",
+      "name": "Trophy Master",
+      "grade": "platinum",
+      "hidden": false,
+      "desc_vi": "Mở khóa tất cả trophy còn lại.",
+      "tags": [],
+      "step": 2
+    },
+    {
+      "id": "a_dark_beginning",
+      "name": "A Dark Beginning",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Village of Khalim.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "supersized_brawl",
+      "name": "Supersized Brawl",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Barrier Core.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "bringing_the_house_down",
+      "name": "Bringing the House Down",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành The Holy City of Aratum.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "jailbreak",
+      "name": "Jailbreak",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Spire of Nerathul.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "too_angry_to_die",
+      "name": "Too Angry to Die",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Harbor of Souls.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "argent_return",
+      "name": "Argent Return",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Hoàn thành Resurrection.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "the_only_thing_they_fear",
+      "name": "The Only Thing They Fear",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Hạ The Old One và Enhanced Ahzrak.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Boss Ch.21."
+    },
+    {
+      "id": "game_complete",
+      "name": "Game Complete",
+      "grade": "gold",
+      "hidden": true,
+      "desc_vi": "Hoàn thành chiến dịch ở độ khó bất kỳ.",
+      "tags": [
+        "story"
+      ],
+      "step": 1
+    },
+    {
+      "id": "vagary_down",
+      "name": "Vagary Down!",
+      "grade": "silver",
+      "hidden": true,
+      "desc_vi": "Giết Vagary Champion.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Cuối Ch.4."
+    },
+    {
+      "id": "agaddon_champion_down",
+      "name": "Agaddon Champion Down!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giết một Agaddon Hunter.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Cuối Ch.8."
+    },
+    {
+      "id": "komodo_champion_down",
+      "name": "Komodo Champion Down!",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Giết một con Komodo.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Đầu Ch.14."
+    },
+    {
+      "id": "upgraded",
+      "name": "Upgraded",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua nâng cấp vũ khí đầu tiên.",
+      "tags": [],
+      "step": 1,
+      "tip_vi": "Sentinel Shrine màu xanh lá."
+    },
+    {
+      "id": "gimme_that",
+      "name": "Gimme That",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Có nỏ Ballistic Force Crossbow.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Ch.14."
+    },
+    {
+      "id": "ancestral_blessing",
+      "name": "Ancestral Blessing",
+      "grade": "bronze",
+      "hidden": true,
+      "desc_vi": "Có Shield Rune đầu tiên.",
+      "tags": [
+        "story"
+      ],
+      "step": 1,
+      "tip_vi": "Cuối Ch.9."
+    },
+    {
+      "id": "shield_adept",
+      "name": "Shield Adept",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp khiên cơ bản.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "powerful_investment",
+      "name": "Powerful Investment",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp của một shield rune.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "melee_expert",
+      "name": "Melee Expert",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp cận chiến.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp khiên, rune và cận chiến.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 1,
+      "glitch_vi": "Có thể không mở; giữ Gold đến khi mua đủ một lượt."
+    },
+    {
+      "id": "essential_upgrade",
+      "name": "Essential Upgrade",
+      "grade": "bronze",
+      "hidden": false,
+      "desc_vi": "Mua nâng cấp Demonic Essence đầu tiên.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "essential_ammo",
+      "name": "Essential Ammo",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp đạn từ Essence.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "essential_armor",
+      "name": "Essential Armor",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp giáp từ Essence.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "essential_health",
+      "name": "Essential Health",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp máu từ Essence.",
+      "tags": [],
+      "step": 1
+    },
+    {
+      "id": "essentially_unstoppable",
+      "name": "Essentially Unstoppable",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Mua mọi nâng cấp Essence.",
+      "tags": [
+        "glitch"
+      ],
+      "step": 1,
+      "counter": 32,
+      "glitch_vi": "Có báo không mở; đừng restart checkpoint ngay sau khi nhặt Essence."
+    },
+    {
+      "id": "challenge_completed",
+      "name": "Challenge Completed",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành cả 48 Mission Challenge.",
+      "tags": [],
+      "step": 1,
+      "counter": 48,
+      "tip_vi": "Ghim thử thách trong menu."
+    },
+    {
+      "id": "toy_collector",
+      "name": "Toy Collector",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thu thập đủ 24 đồ chơi quỷ.",
+      "tags": [],
+      "step": 1,
+      "counter": 24
+    },
+    {
+      "id": "lore_nerd",
+      "name": "Lore Nerd",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Thu thập đủ 26 trang Codex.",
+      "tags": [],
+      "step": 1,
+      "counter": 26
+    },
+    {
+      "id": "fully_loaded",
+      "name": "Fully Loaded",
+      "grade": "silver",
+      "hidden": false,
+      "desc_vi": "Hoàn thành Mastery Challenge của một vũ khí.",
+      "tags": [],
+      "step": 2,
+      "tip_vi": "Cần nâng cấp đầy đủ vũ khí."
+    },
+    {
+      "id": "gunpletionist",
+      "name": "Gunpletionist",
+      "grade": "gold",
+      "hidden": false,
+      "desc_vi": "Hoàn thành mọi Mastery Challenge vũ khí.",
+      "tags": [],
+      "step": 2,
+      "counter": 11,
+      "tip_vi": "Farm ở trận đầu Ch.20."
+    }
+  ]
+}
